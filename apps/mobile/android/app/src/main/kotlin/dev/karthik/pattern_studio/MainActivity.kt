@@ -57,7 +57,6 @@ class MainActivity : FlutterActivity() {
                         "requestNotificationPermission" -> requestNotificationPermission(result)
                         "loadProxySettings" -> runInBackground(result, proxySettings::load)
                         "accountStatus" -> runInBackground(result, database::accountStatus)
-                        "googleClientId" -> runInBackground(result, database::googleClientId)
                         "signIn" -> {
                             val method = requireNotNull(call.argument<String>("method"))
                             val payload = requireNotNull(call.argument<String>("payload"))
@@ -368,13 +367,8 @@ internal class RemotePracticeStorage(private val context: Context) : java.io.Clo
         }
     }
 
-    fun googleClientId(): String? {
-        val config = request("GET", "/api/pattern-studio/auth/config")
-        return if (config.isNull("googleClientId")) null else config.getString("googleClientId")
-    }
-
     fun signIn(method: String, payload: JSONObject) {
-        require(method in setOf("signup", "login", "google"))
+        require(method == "signup" || method == "login")
         val response = request("POST", "/api/pattern-studio/auth/$method", payload)
         ProxySettings(context).saveSession(response.getString("token"))
         loadedConnection = null

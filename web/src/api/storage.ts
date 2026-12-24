@@ -27,11 +27,7 @@ async function fetchJson<T>(url: string, init?: RequestInit, token?: string): Pr
   return response.status === 204 ? undefined as T : (await response.json()) as T;
 }
 
-export function googleSignInConfig() {
-  return fetchJson<{ googleClientId: string | null }>(`${API}/auth/config`);
-}
-
-export function signIn(method: 'signup' | 'login' | 'google', payload: Record<string, string>) {
+export function signIn(method: 'signup' | 'login', payload: Record<string, string>) {
   return fetchJson<{ token: string }>(`${API}/auth/${method}`, {
     method: 'POST',
     body: JSON.stringify(payload),

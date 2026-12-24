@@ -17,7 +17,7 @@ Open **Pattern Library â†’ Arrays â†’ Sliding window â†’ Multi-co
 
 ## Backend setup and Generate 10
 
-Deploy `D:/Expense Manager/cache-money-api` with the Pattern Studio migrations applied. Configure `DATABASE_URL`, `DIRECT_URL`, and `GEMINI_API_KEY` on the backend. The app defaults to `https://cache-money-api.vercel.app`. See [Pattern Studio accounts](docs/ACCOUNTS.md) for Google setup, testing, and porting legacy progress before deploying the authenticated backend.
+Deploy `D:/Expense Manager/cache-money-api` with the Pattern Studio migrations applied. Configure `DATABASE_URL`, `DIRECT_URL`, and `GEMINI_API_KEY` on the backend. The app defaults to `https://cache-money-api.vercel.app`. See [Pattern Studio accounts](docs/ACCOUNTS.md) for email/password setup, testing, and restoring legacy progress.
 
 Generate 10 uses `/api/pattern-studio/generate`; every returned problem includes three explained examples. All other app saves use `/api/pattern-studio/records/commit`. The previous optional `apps/api` proxy is a legacy tool and is not the app's persistence backend. Optional classification and source refresh require their matching services.
 

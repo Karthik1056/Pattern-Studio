@@ -2,11 +2,8 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:google_sign_in/google_sign_in.dart';
 
 import 'store.dart';
-
-Future<void>? _googleInitialization;
 
 class SignInPage extends StatefulWidget {
   const SignInPage({super.key, required this.onSignedIn});
@@ -32,52 +29,24 @@ class _SignInPageState extends State<SignInPage> {
     super.dispose();
   }
 
-  Future<void> submit({required bool google}) async {
-    if (busy || (!google && !form.currentState!.validate())) return;
+  Future<void> submit() async {
+    if (busy || !form.currentState!.validate()) return;
     setState(() {
       busy = true;
       error = null;
     });
     try {
-      final Map<String, String> payload;
-      final String method;
-      if (google) {
-        final clientId = await platform.invokeMethod<String>('googleClientId');
-        if (clientId == null || clientId.isEmpty) {
-          throw const FormatException(
-            'Google sign-in has not been configured.',
-          );
-        }
-        await (_googleInitialization ??= GoogleSignIn.instance.initialize(
-          serverClientId: clientId,
-        ));
-        final account = await GoogleSignIn.instance.authenticate();
-        final idToken = account.authentication.idToken;
-        if (idToken == null)
-          throw const FormatException('Google did not return an ID token.');
-        method = 'google';
-        payload = {'idToken': idToken};
-      } else {
-        method = creating ? 'signup' : 'login';
-        payload = {'email': email.text.trim(), 'password': password.text};
-      }
       await platform.invokeMethod<void>('signIn', {
-        'method': method,
-        'payload': jsonEncode(payload),
+        'method': creating ? 'signup' : 'login',
+        'payload': jsonEncode({
+          'email': email.text.trim(),
+          'password': password.text,
+        }),
       });
       if (mounted) widget.onSignedIn();
-    } on GoogleSignInException catch (failure) {
-      if (mounted && failure.code != GoogleSignInExceptionCode.canceled) {
-        setState(
-          () => error =
-              'Google sign-in failed. Check your account and try again.',
-        );
-      }
     } on PlatformException catch (failure) {
       if (mounted)
         setState(() => error = failure.message ?? 'Could not sign in.');
-    } on FormatException catch (failure) {
-      if (mounted) setState(() => error = failure.message);
     } finally {
       if (mounted) setState(() => busy = false);
     }
@@ -129,7 +98,7 @@ class _SignInPageState extends State<SignInPage> {
                       validator: (value) => (value?.length ?? 0) < 12
                           ? 'Use at least 12 characters.'
                           : null,
-                      onFieldSubmitted: (_) => submit(google: false),
+                      onFieldSubmitted: (_) => submit(),
                     ),
                     if (error != null) ...[
                       const SizedBox(height: 12),
@@ -145,7 +114,7 @@ class _SignInPageState extends State<SignInPage> {
                     ],
                     const SizedBox(height: 16),
                     FilledButton(
-                      onPressed: busy ? null : () => submit(google: false),
+                      onPressed: busy ? null : submit,
                       child: Text(
                         busy
                             ? 'Please wait…'
@@ -153,10 +122,6 @@ class _SignInPageState extends State<SignInPage> {
                             ? 'Create account'
                             : 'Sign in',
                       ),
-                    ),
-                    OutlinedButton(
-                      onPressed: busy ? null : () => submit(google: true),
-                      child: const Text('Continue with Google'),
                     ),
                     TextButton(
                       onPressed: busy

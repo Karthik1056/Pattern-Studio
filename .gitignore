@@ -6,6 +6,7 @@
 **/generation.sqlite*
 **/sources.sqlite*
 **/.gradle/
+**/.kotlin/
 **/local.properties
 **/__pycache__/
 **/flutter_export_environment.sh

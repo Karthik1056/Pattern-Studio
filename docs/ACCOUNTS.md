@@ -1,12 +1,10 @@
 # Pattern Studio accounts
 
-Pattern Studio supports email/password registration and Google sign-in. The API uses the authenticated account for attempts, solutions, custom patterns, sheet changes, and sync revisions. Bundled sheets and taxonomy are available to every account.
+Pattern Studio supports email/password registration and sign-in. The API uses the authenticated account for attempts, solutions, custom patterns, sheet changes, and sync revisions. Bundled sheets and taxonomy are available to every account.
 
 ## Configure the backend
 
-Apply the Pattern Studio Prisma migrations in the Cache Money API workspace before deploying the account routes. Configure `PATTERN_STUDIO_GOOGLE_CLIENT_ID` with a Google **Web application** OAuth client ID. Register the web app’s origins for that client. In the same Google Cloud project, create an **Android** OAuth client for `dev.karthik.pattern_studio` with the SHA-1 fingerprint of the signing certificate used for your APK. The Android app reads the Web client ID from the API. The API verifies tokens for that audience. [Google server setup](https://developers.google.com/identity/sign-in/android/backend-auth)
-
-Email/password signup works without Google credentials and requires a password of at least 12 characters. Use the same sign-in method for an existing account. Automatic account linking, email verification, and password reset are outside this implementation.
+Apply the Pattern Studio Prisma migrations in the Cache Money API workspace. Create an account with your email and a password of at least 12 characters. Email verification and password reset are outside this implementation.
 
 ## Try locally
 
