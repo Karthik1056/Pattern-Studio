@@ -5,7 +5,6 @@ import 'package:flutter/services.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 
 import 'store.dart';
-import 'studio.dart' show GenerationConfig, configureGeneration;
 
 Future<void>? _googleInitialization;
 
