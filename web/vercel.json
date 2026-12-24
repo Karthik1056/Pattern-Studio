@@ -1,8 +1,8 @@
 {
   "rewrites": [
     {
-      "source": "/api/:path*",
-      "destination": "https://cache-money-api.vercel.app/api/:path*"
+      "source": "/api/pattern-studio/:path*",
+      "destination": "/api/pattern-proxy?patternPath=:path*"
     },
     {
       "source": "/(.*)",

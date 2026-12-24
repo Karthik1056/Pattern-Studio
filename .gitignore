@@ -15,6 +15,9 @@
 .gradle-cache/
 graphify-out/
 **/dist/
+**/.vercel/
+**/.env.local
+**/.env.*.local
 **/*.tsbuildinfo
 **/*.jks
 **/*.keystore

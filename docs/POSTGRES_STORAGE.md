@@ -2,7 +2,7 @@
 
 The Android app now requires a network connection and the Cache Money API. Every app collection uses `/api/pattern-studio/records`: pasted problems, code, attempts, sheets, custom patterns, drafts, daily cards, recognition drills, revisions, reports, preferences, and prompt edits. SQLite is no longer opened or written. Runtime collections are held in memory after loading from PostgreSQL.
 
-The app defaults to `https://cache-money-api.vercel.app`. The updated backend requires an account session for practice data. Provider API keys and PostgreSQL credentials stay on the server. See [account setup and rollout](ACCOUNTS.md).
+The app uses its configured API origin. The backend requires an account session for practice data. Provider API keys and PostgreSQL credentials stay on the server. See [account setup and rollout](ACCOUNTS.md).
 
 Full mobile records are stored through Prisma in `pattern_studio.mobile_records` as JSONB keyed by owner, collection and ID. `mobile_state` tracks the owner's revision. These are the authoritative mobile records; the older typed endpoints retain their own records and are not a second synchronization path. A commit writes multiple collections atomically and checks the revision to reject stale devices. Reopen the app after a revision conflict or an ambiguous network failure. The app applies a change to memory only after the backend acknowledges it.
 
@@ -22,4 +22,4 @@ The app uses light mode only and has no theme selector. Existing dark preference
 
 ## Verification
 
-The migration is applied and the backend is deployed at `https://cache-money-api.vercel.app` (commit `974e859`). Live API tests verified authentication, round trips for ten pasted problems and their code attempts, large draft payloads, pagination, atomic deletion, invalid collection rejection, and stale-revision conflicts. Test data was removed. Backend production build and Android debug APK build passed. All 45 Flutter tests passed after correcting two test taps to wait for scrolling. Dart analysis reports lint warnings and notices, with no errors. Installation and interactive acceptance on a device remain separate from these build and API checks.
+Live API tests verified authentication, round trips for ten pasted problems and their code attempts, large draft payloads, pagination, atomic deletion, invalid collection rejection, and stale-revision conflicts. Test data was removed. Backend production build and Android debug APK build passed. All 45 Flutter tests passed after correcting two test taps to wait for scrolling. Dart analysis reports lint warnings and notices, with no errors. Installation and interactive acceptance on a device remain separate from these build and API checks.

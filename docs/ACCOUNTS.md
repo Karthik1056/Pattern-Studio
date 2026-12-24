@@ -9,6 +9,7 @@ Apply the Pattern Studio Prisma migrations in the Cache Money API workspace. Cre
 ## Try locally
 
 - Start the migrated Cache Money API. For an Android emulator and a debug APK, use **Connection settings** on the sign-in screen and enter `http://10.0.2.2:3000` if the API runs on host port 3000. Use a reachable HTTPS API for a physical device.
+- To bundle a default, set `PATTERN_STUDIO_ANDROID_API_URL` to the public HTTPS API or web proxy origin before building the Android app. Sign in again after changing the server.
 - For the web client, set `PATTERN_STUDIO_DEV_API` to the backend URL in the shell before running `npm run dev` in `web/`.
 - Create two accounts and solve the same problem in one. It should be marked solved only for that account. Sign out between accounts.
 

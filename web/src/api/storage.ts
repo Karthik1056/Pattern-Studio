@@ -1,9 +1,6 @@
 import type { ChangeRow, DataRecord, StoreSnapshot } from '../lib/types';
 
-// Dev uses Vite proxy (/api -> https://cache-money-api.vercel.app).
-// Production uses VITE_API_URL or same-origin /api rewrite (vercel.json).
-const API_BASE = (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/$/, '') ?? '';
-const API = `${API_BASE}/api/pattern-studio`;
+const API = '/api/pattern-studio';
 
 async function fetchJson<T>(url: string, init?: RequestInit, token?: string): Promise<T> {
   const response = await fetch(url, {
@@ -74,7 +71,7 @@ async function fetchRemoteRecords(token: string): Promise<{
       next_offset: number | null;
       items: Array<{ bucket: string; id: string; data: DataRecord }>;
     } = await fetchJson(
-      `${API_BASE}/api/pattern-studio/records?offset=${offset}&limit=3000`,
+      `${API}/records?offset=${offset}&limit=3000`,
       undefined,
       token,
     );
@@ -94,7 +91,7 @@ export async function commitChanges(
   changes: ChangeRow[],
 ): Promise<number> {
   const res = await fetchJson<{ revision: number }>(
-    `${API_BASE}/api/pattern-studio/records/commit`,
+    `${API}/records/commit`,
     {
       method: 'POST',
       body: JSON.stringify({ revision, changes }),
@@ -106,7 +103,7 @@ export async function commitChanges(
 
 export async function generatePatternBatch(token: string, patternId: string): Promise<DataRecord[]> {
   const payload = await fetchJson<{ items?: DataRecord[] }>(
-    `${API_BASE}/api/pattern-studio/generate`,
+    `${API}/generate`,
     {
       method: 'POST',
       body: JSON.stringify({ pattern_id: patternId, difficulty: 'Mixed' }),

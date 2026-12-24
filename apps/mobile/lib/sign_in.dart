@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'store.dart';
+import 'studio.dart' show GenerationConfig, configureGeneration;
 
 class SignInPage extends StatefulWidget {
   const SignInPage({super.key, required this.onSignedIn});
@@ -19,6 +20,7 @@ class _SignInPageState extends State<SignInPage> {
   final email = TextEditingController();
   final password = TextEditingController();
   bool creating = false;
+  bool showPassword = false;
   bool busy = false;
   String? error;
 
@@ -88,13 +90,30 @@ class _SignInPageState extends State<SignInPage> {
                     TextFormField(
                       controller: password,
                       enabled: !busy,
-                      obscureText: true,
+                      obscureText: !showPassword,
                       autofillHints: [
                         creating
                             ? AutofillHints.newPassword
                             : AutofillHints.password,
                       ],
-                      decoration: const InputDecoration(labelText: 'Password'),
+                      decoration: InputDecoration(
+                        labelText: 'Password',
+                        suffixIcon: IconButton(
+                          tooltip: showPassword
+                              ? 'Hide password'
+                              : 'Show password',
+                          icon: Icon(
+                            showPassword
+                                ? Icons.visibility_off_outlined
+                                : Icons.visibility_outlined,
+                          ),
+                          onPressed: busy
+                              ? null
+                              : () => setState(
+                                  () => showPassword = !showPassword,
+                                ),
+                        ),
+                      ),
                       validator: (value) => (value?.length ?? 0) < 12
                           ? 'Use at least 12 characters.'
                           : null,
@@ -133,6 +152,15 @@ class _SignInPageState extends State<SignInPage> {
                       child: Text(
                         creating ? 'Sign in instead' : 'Create an account',
                       ),
+                    ),
+                    TextButton(
+                      onPressed: busy
+                          ? null
+                          : () => configureGeneration(
+                              context,
+                              GenerationConfig(),
+                            ),
+                      child: const Text('Connection settings'),
                     ),
                   ],
                 ),

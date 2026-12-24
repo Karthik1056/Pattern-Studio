@@ -267,15 +267,20 @@ internal class ProxySettings(context: Context) {
         val uri = java.net.URI(endpoint)
         require(uri.userInfo == null && !uri.host.isNullOrBlank())
         require(uri.scheme == "https" || (uri.scheme == "http" && uri.host in setOf("10.0.2.2", "localhost")))
-        val edit = preferences.edit().putString("endpoint", endpoint).remove("token").remove("iv")
-        if (endpoint != endpoint()) edit.remove("session").remove("session_iv")
+        require(uri.path.orEmpty() in setOf("", "/") && uri.query == null && uri.fragment == null)
+        val origin = endpoint.trimEnd('/')
+        val edit = preferences.edit().putString("endpoint", origin).remove("token").remove("iv")
+        if (origin != endpoint()) edit.remove("session").remove("session_iv").remove("session_endpoint")
         check(edit.commit())
     }
-    private fun endpoint() = preferences.getString("endpoint", null) ?: "https://cache-money-api.vercel.app"
+    private fun endpoint() =
+        preferences.getString("endpoint", null)?.trimEnd('/') ?: BuildConfig.PATTERN_STUDIO_API_URL
 
     fun load(): Map<String, String> = buildMap {
-        put("endpoint", endpoint())
+        val origin = endpoint()
+        put("endpoint", origin)
         val token = runCatching {
+            if (preferences.getString("session_endpoint", null) != origin) return@runCatching null
             val data = preferences.getString("session", null) ?: return@runCatching null
             val iv = Base64.decode(preferences.getString("session_iv", null), Base64.NO_WRAP)
             val key = keyStore.getKey(sessionKeyAlias, null) as SecretKey
@@ -298,12 +303,13 @@ internal class ProxySettings(context: Context) {
         cipher.init(Cipher.ENCRYPT_MODE, key)
         val encrypted = cipher.doFinal(token.toByteArray(Charsets.UTF_8))
         check(preferences.edit()
+            .putString("session_endpoint", endpoint())
             .putString("session", Base64.encodeToString(encrypted, Base64.NO_WRAP))
             .putString("session_iv", Base64.encodeToString(cipher.iv, Base64.NO_WRAP)).commit())
     }
 
     fun clearSession() {
-        check(preferences.edit().remove("session").remove("session_iv").commit())
+        check(preferences.edit().remove("session").remove("session_iv").remove("session_endpoint").commit())
     }
 }
 
@@ -320,7 +326,9 @@ internal class RemotePracticeStorage(private val context: Context) : java.io.Clo
         body: JSONObject? = null,
         settings: Map<String, String> = ProxySettings(context).load()
     ): JSONObject {
-        val endpoint = java.net.URI(settings["endpoint"] ?: error("Connect your backend first."))
+        val origin = settings["endpoint"]?.takeIf { it.isNotBlank() }
+            ?: error("Set a backend URL in Connection settings.")
+        val endpoint = java.net.URI(origin)
         require(endpoint.scheme == "https" || (endpoint.scheme == "http" && endpoint.host in listOf("localhost", "10.0.2.2"))) { "Use an HTTPS backend URL." }
         require(endpoint.userInfo == null && !endpoint.host.isNullOrBlank())
         val connection = endpoint.resolve(path).toURL().openConnection() as java.net.HttpURLConnection
@@ -353,19 +361,7 @@ internal class RemotePracticeStorage(private val context: Context) : java.io.Clo
         } finally { connection.disconnect() }
     }
 
-    fun accountStatus(): Boolean {
-        val settings = ProxySettings(context)
-        if (settings.load()["token"] == null) return false
-        return try {
-            request("GET", "/api/pattern-studio/auth/session")
-            true
-        } catch (error: PracticeApiError) {
-            if (error.status != 401) throw error
-            settings.clearSession()
-            clearHttpCache()
-            false
-        }
-    }
+    fun accountStatus(): Boolean = ProxySettings(context).load()["token"] != null
 
     fun signIn(method: String, payload: JSONObject) {
         require(method == "signup" || method == "login")
@@ -463,14 +459,68 @@ internal class RemotePracticeStorage(private val context: Context) : java.io.Clo
         return JSONObject()
     }
 
+    private fun cacheKey(connection: Map<String, String>): String {
+        val token = connection["token"].orEmpty()
+        return connection["endpoint"].orEmpty() + "#" +
+            Base64.encodeToString(
+                java.security.MessageDigest.getInstance("SHA-256")
+                    .digest(token.toByteArray(Charsets.UTF_8)),
+                Base64.NO_WRAP
+            )
+    }
+
+    private fun patchHttpCache(
+        endpoint: String,
+        previousRev: Int,
+        newRev: Int,
+        changes: JSONArray
+    ) {
+        val cached = readHttpCache(endpoint)
+        if (cached == null || cached.first != previousRev) {
+            clearHttpCache()
+            return
+        }
+        try {
+            val existing = JSONArray(cached.second)
+            val byKey = LinkedHashMap<String, JSONObject>(existing.length() + changes.length())
+            for (index in 0 until existing.length()) {
+                val item = existing.getJSONObject(index)
+                byKey[item.getString("bucket") + "\u0000" + item.getString("id")] = item
+            }
+            for (index in 0 until changes.length()) {
+                val change = changes.getJSONObject(index)
+                val bucket = change.getString("bucket")
+                if (bucket == "taxonomy") continue
+                val key = bucket + "\u0000" + change.getString("id")
+                if (change.isNull("data")) {
+                    byKey.remove(key)
+                } else {
+                    byKey[key] = change
+                }
+            }
+            val merged = JSONArray()
+            for (item in byKey.values) merged.put(item)
+            writeHttpCache(endpoint, newRev, merged.toString())
+        } catch (error: Exception) {
+            Log.w("PatternStudioStorage", "Could not patch HTTP cache; clearing", error)
+            clearHttpCache()
+        }
+    }
+
+    private fun handleUnauthorized(error: PracticeApiError): Nothing {
+        ProxySettings(context).clearSession()
+        loadedConnection = null
+        revision = null
+        clearHttpCache()
+        throw error
+    }
+
     @Synchronized
     fun loadRaw(): Pair<String, JSONObject?> {
         val started = android.os.SystemClock.elapsedRealtime()
         val connection = ProxySettings(context).load()
-        val token = connection["token"] ?: throw PracticeApiError(401, "Sign in to Pattern Studio.")
-        val endpoint = connection["endpoint"].orEmpty() + "#" +
-            Base64.encodeToString(java.security.MessageDigest.getInstance("SHA-256")
-                .digest(token.toByteArray(Charsets.UTF_8)), Base64.NO_WRAP)
+        if (connection["token"] == null) throw PracticeApiError(401, "Sign in to Pattern Studio.")
+        val endpoint = cacheKey(connection)
         val cached = readHttpCache(endpoint)
         if (cached != null) {
             val (cachedRev, cachedPayload) = cached
@@ -492,6 +542,9 @@ internal class RemotePracticeStorage(private val context: Context) : java.io.Clo
                     )
                     return cachedPayload to settings
                 }
+            } catch (error: PracticeApiError) {
+                if (error.status == 401) handleUnauthorized(error)
+                Log.w("PatternStudioStorage", "Summary check failed, falling back to full load", error)
             } catch (error: Exception) {
                 Log.w("PatternStudioStorage", "Summary check failed, falling back to full load", error)
             }
@@ -502,7 +555,12 @@ internal class RemotePracticeStorage(private val context: Context) : java.io.Clo
         var offset = 0
         var snapshotRevision: Int? = null
         while (true) {
-            val page = request("GET", "/api/pattern-studio/records?offset=$offset&limit=3000&exclude=taxonomy", settings = connection)
+            val page = try {
+                request("GET", "/api/pattern-studio/records?offset=$offset&limit=3000&exclude=taxonomy", settings = connection)
+            } catch (error: PracticeApiError) {
+                if (error.status == 401) handleUnauthorized(error)
+                throw error
+            }
             val current = page.getInt("revision")
             check(snapshotRevision == null || snapshotRevision == current) { "Data changed while loading. Retry." }
             snapshotRevision = current
@@ -550,11 +608,13 @@ internal class RemotePracticeStorage(private val context: Context) : java.io.Clo
         val connection = ProxySettings(context).load()
         check(loadedConnection == connection) { "Connection settings changed. Reopen the app before saving." }
         val changes = JSONArray(encoded)
+        val previousRev = revision ?: error("Load your data before saving.")
         val response = request("POST", "/api/pattern-studio/records/commit", JSONObject()
-            .put("revision", revision ?: error("Load your data before saving."))
+            .put("revision", previousRev)
             .put("changes", changes), connection)
-        revision = response.getInt("revision")
-        clearHttpCache()
+        val nextRev = response.getInt("revision")
+        revision = nextRev
+        patchHttpCache(cacheKey(connection), previousRev, nextRev, changes)
         return (0 until changes.length()).any {
             val item = changes.getJSONObject(it)
             item.getString("bucket") == "daily_settings" && item.getString("id") == "practice"

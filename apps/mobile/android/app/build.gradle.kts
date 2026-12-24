@@ -1,13 +1,29 @@
+import java.net.URI
+
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
     id("dev.flutter.flutter-gradle-plugin")
 }
 
+val defaultApiUrl = providers.environmentVariable("PATTERN_STUDIO_ANDROID_API_URL")
+    .orElse("").get().trim().trimEnd('/')
+if (defaultApiUrl.isNotEmpty()) {
+    val address = URI.create(defaultApiUrl)
+    require(address.scheme == "https" && !address.host.isNullOrBlank() &&
+        address.userInfo == null && address.path.isNullOrEmpty() &&
+        address.query == null && address.fragment == null) {
+        "PATTERN_STUDIO_ANDROID_API_URL must be an HTTPS origin."
+    }
+}
+
 android {
     namespace = "dev.karthik.pattern_studio"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
+    buildFeatures {
+        buildConfig = true
+    }
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
@@ -27,6 +43,7 @@ android {
         // flag during build.
         versionCode = flutter.versionCode
         versionName = flutter.versionName
+        buildConfigField("String", "PATTERN_STUDIO_API_URL", "\"$defaultApiUrl\"")
     }
 
     buildTypes {

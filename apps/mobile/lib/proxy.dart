@@ -5,10 +5,7 @@ import 'paste.dart';
 import 'store.dart';
 
 class GenerationConfig {
-  String endpoint = const String.fromEnvironment(
-    'PATTERN_API_URL',
-    defaultValue: 'https://cache-money-api.vercel.app',
-  );
+  String endpoint = '';
   String token = '';
   bool _loaded = false;
 
@@ -40,6 +37,9 @@ class GenerationConfig {
     if (uri == null ||
         uri.host.isEmpty ||
         uri.userInfo.isNotEmpty ||
+        (uri.path.isNotEmpty && uri.path != '/') ||
+        uri.hasQuery ||
+        uri.hasFragment ||
         uri.scheme != 'https' && !(uri.scheme == 'http' && emulator)) {
       throw const FormatException('Set an HTTPS backend URL in Settings.');
     }

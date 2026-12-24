@@ -2,6 +2,8 @@
 
 An Android app for DSA pattern recognition, practice ladders, and solution logging. All app data is saved to PostgreSQL through Prisma in the Cache Money API. An internet connection is required. See [PostgreSQL storage and migration](docs/POSTGRES_STORAGE.md) for connection setup and moving existing data.
 
+[Open the web app](https://pattern-studio-lemon.vercel.app).
+
 ## Run the Android app
 
 Install Flutter with Dart 3.9 or newer, the Android SDK, and a JDK compatible with the checked-in Gradle wrapper. Connect an Android device or start an emulator.
@@ -17,7 +19,7 @@ Open **Pattern Library â†’ Arrays â†’ Sliding window â†’ Multi-co
 
 ## Backend setup and Generate 10
 
-Deploy `D:/Expense Manager/cache-money-api` with the Pattern Studio migrations applied. Configure `DATABASE_URL`, `DIRECT_URL`, and `GEMINI_API_KEY` on the backend. The app defaults to `https://cache-money-api.vercel.app`. See [Pattern Studio accounts](docs/ACCOUNTS.md) for email/password setup, testing, and restoring legacy progress.
+Deploy the Cache Money API with the Pattern Studio migrations applied. Configure `DATABASE_URL`, `DIRECT_URL`, and `GEMINI_API_KEY` on the backend. Set the app's public API origin in **Connection settings** or provide `PATTERN_STUDIO_ANDROID_API_URL` when building the APK. See [Pattern Studio accounts](docs/ACCOUNTS.md) for email/password setup and restoring legacy progress.
 
 Generate 10 uses `/api/pattern-studio/generate`; every returned problem includes three explained examples. All other app saves use `/api/pattern-studio/records/commit`. The previous optional `apps/api` proxy is a legacy tool and is not the app's persistence backend. Optional classification and source refresh require their matching services.
 

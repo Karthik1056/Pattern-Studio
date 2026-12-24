@@ -6,7 +6,7 @@ This workspace contains Pattern Studio, an Android DSA practice tracker backed b
 
 ## Storage & Backend (Important)
 
-- Pattern Studio **uses the remote backend** (`RemotePracticeStorage` in `apps/mobile/android/app/src/main/kotlin/dev/karthik/pattern_studio/MainActivity.kt` and `PracticeReminders.kt`) talking to `/api/pattern-studio/records` and `/api/pattern-studio/records/commit` (default proxy URL in `apps/mobile/lib/proxy.dart`: `https://cache-money-api.vercel.app`, access token stored with Android Keystore protection).
+- Pattern Studio **uses the remote backend** (`RemotePracticeStorage` in `apps/mobile/android/app/src/main/kotlin/dev/karthik/pattern_studio/MainActivity.kt` and `PracticeReminders.kt`) for practice records. The Android build can supply a default API origin through `PATTERN_STUDIO_ANDROID_API_URL`. Access tokens use Android Keystore protection.
 - **Do NOT replace `RemotePracticeStorage` with local SQLite (`SQLiteOpenHelper`) or remove the backend connection prompt / default URL.**
 
 The Flutter app, repository, parser, selection, and scheduling live in `apps/mobile/`. The backend/generation proxy lives in `apps/api/`. Keep taxonomy seed data in `data/taxonomy/`, sheet seeds in `data/sheets/`, and fixtures in `tests/fixtures/`.
