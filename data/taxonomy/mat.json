@@ -1,0 +1,3336 @@
+[
+  {
+    "id": "MAT",
+    "slug": "mat",
+    "name": "Math, number theory, combinatorics, geometry, bits and games",
+    "parent_id": null,
+    "kind": "domain",
+    "track": "core",
+    "active": true,
+    "definition": "Math, number theory, combinatorics, geometry, bits and games",
+    "signals": [
+      "Math, number theory, combinatorics, geometry, bits and games"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "legacy_name": "Math, number theory, combinatorics, geometry, bits and games",
+    "short_title": "Math, number theory, combinatorics, geometry, bits and games",
+    "see_also": [],
+    "summary": "Domain grouping for math, number theory, combinatorics, geometry, bits and games.",
+    "explain_md": "Think of Math, number theory, combinatorics, geometry, bits and games as a focused rule that replaces guesswork with structure. Domain grouping for math, number theory, combinatorics, geometry, bits and games. Remember this rule while scanning clues: Use the numbered roadmap stages to move from easy to hard. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid studying an entire domain flat; follow stage order.",
+    "key_insight": "Follow roadmap stages from easy to hard.",
+    "when_not_to_use": "Do not tackle Pro patterns before Basic and Core prerequisites.",
+    "viz": "concept",
+    "animation_level": "C"
+  },
+  {
+    "id": "MAT.NT",
+    "slug": "mat-nt",
+    "name": "Number theory",
+    "parent_id": "MAT",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Number theory",
+    "signals": [
+      "Number theory"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Number theory",
+    "short_title": "Number theory",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5900,
+    "summary": "Work with divisibility, primes and modular arithmetic.",
+    "key_insight": "Reduce with gcd and modulus.",
+    "when_not_to_use": "Avoid floating-point division when modular inverse is required.",
+    "viz": "array",
+    "explain_md": "Think of Number theory as a focused rule that replaces guesswork with structure. Work with divisibility, primes and modular arithmetic. Remember this rule while scanning clues: Reduce with gcd and modulus. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid floating-point division when modular inverse is required.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Number theory"
+    }
+  },
+  {
+    "id": "MAT.NT.1",
+    "slug": "mat-nt-1",
+    "name": "gcd/lcm and Euclid (extended Euclid, Diophantine)",
+    "parent_id": "MAT.NT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "gcd/lcm and Euclid (extended Euclid, Diophantine)",
+    "signals": [
+      "gcd/lcm and Euclid (extended Euclid, Diophantine)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow before mod; negative modulo"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "gcd/lcm and Euclid (extended Euclid, Diophantine)",
+    "short_title": "gcd/lcm and Euclid (extended Euclid, Diophantine)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5957,
+    "summary": "Variant of gcd/lcm and euclid (extended euclid, diophantine) for recognizing and solving structured cases.",
+    "key_insight": "Reduce with gcd and modulus.",
+    "when_not_to_use": "Avoid floating-point division when modular inverse is required.",
+    "viz": "array",
+    "example_input": {
+      "note": "gcd/lcm and Euclid (extended Euclid, Diophantine)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of gcd/lcm and Euclid (extended Euclid, Diophantine) as a focused rule that replaces guesswork with structure. Variant of gcd/lcm and euclid (extended euclid, diophantine) for recognizing and solving structured cases. Remember this rule while scanning clues: Reduce with gcd and modulus. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid floating-point division when modular inverse is required."
+  },
+  {
+    "id": "MAT.NT.2",
+    "slug": "mat-nt-2",
+    "name": "primes and sieves (Eratosthenes, linear, segmented)",
+    "parent_id": "MAT.NT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "primes and sieves (Eratosthenes, linear, segmented)",
+    "signals": [
+      "primes and sieves (Eratosthenes, linear, segmented)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow before mod; negative modulo"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "primes and sieves (Eratosthenes, linear, segmented)",
+    "short_title": "primes and sieves (Eratosthenes, linear, segmented)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5958,
+    "summary": "Variant of primes and sieves (eratosthenes, linear, segmented) for recognizing and solving structured cases.",
+    "key_insight": "Reduce with gcd and modulus.",
+    "when_not_to_use": "Avoid floating-point division when modular inverse is required.",
+    "viz": "array",
+    "example_input": {
+      "note": "primes and sieves (Eratosthenes, linear, segmented)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of primes and sieves (Eratosthenes, linear, segmented) as a focused rule that replaces guesswork with structure. Variant of primes and sieves (eratosthenes, linear, segmented) for recognizing and solving structured cases. Remember this rule while scanning clues: Reduce with gcd and modulus. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid floating-point division when modular inverse is required."
+  },
+  {
+    "id": "MAT.NT.3",
+    "slug": "mat-nt-3",
+    "name": "primality tests and factorization (trial division, Miller-Rabin, Pollard rho)",
+    "parent_id": "MAT.NT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "primality tests and factorization (trial division, Miller-Rabin, Pollard rho)",
+    "signals": [
+      "primality tests and factorization (trial division, Miller-Rabin, Pollard rho)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow before mod; negative modulo"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "primality tests and factorization (trial division, Miller-Rabin, Pollard rho)",
+    "short_title": "primality tests and factorization (trial division, Miller...",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5959,
+    "summary": "Variant of primality tests and factorization (trial division, miller... for recognizing and solving structured cases.",
+    "key_insight": "Reduce with gcd and modulus.",
+    "when_not_to_use": "Avoid floating-point division when modular inverse is required.",
+    "viz": "array",
+    "example_input": {
+      "note": "primality tests and factorization (trial division, Miller..."
+    },
+    "animation_level": "C",
+    "explain_md": "Think of primality tests and factorization (trial division, Miller... as a focused rule that replaces guesswork with structure. Variant of primality tests and factorization (trial division, miller... for recognizing and solving structured cases. Remember this rule while scanning clues: Reduce with gcd and modulus. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid floating-point division when modular inverse is required."
+  },
+  {
+    "id": "MAT.NT.4",
+    "slug": "mat-nt-4",
+    "name": "modular arithmetic (inverse, exponentiation, CRT, discrete log, primitive roots)",
+    "parent_id": "MAT.NT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "modular arithmetic (inverse, exponentiation, CRT, discrete log, primitive roots)",
+    "signals": [
+      "modular arithmetic (inverse, exponentiation, CRT, discrete log, primitive roots)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow before mod; negative modulo"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "modular arithmetic (inverse, exponentiation, CRT, discrete log, primitive roots)",
+    "short_title": "modular arithmetic (inverse, exponentiation, CRT, discret...",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5960,
+    "summary": "Variant of modular arithmetic (inverse, exponentiation, crt, discret... for recognizing and solving structured cases.",
+    "key_insight": "Reduce with gcd and modulus.",
+    "when_not_to_use": "Avoid floating-point division when modular inverse is required.",
+    "viz": "array",
+    "example_input": {
+      "note": "modular arithmetic (inverse, exponentiation, CRT, discret..."
+    },
+    "animation_level": "C",
+    "explain_md": "Think of modular arithmetic (inverse, exponentiation, CRT, discret... as a focused rule that replaces guesswork with structure. Variant of modular arithmetic (inverse, exponentiation, crt, discret... for recognizing and solving structured cases. Remember this rule while scanning clues: Reduce with gcd and modulus. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid floating-point division when modular inverse is required."
+  },
+  {
+    "id": "MAT.NT.5",
+    "slug": "mat-nt-5",
+    "name": "divisors and multiplicative functions (phi, Mobius, divisor sums)",
+    "parent_id": "MAT.NT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "divisors and multiplicative functions (phi, Mobius, divisor sums)",
+    "signals": [
+      "divisors and multiplicative functions (phi, Mobius, divisor sums)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow before mod; negative modulo"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "divisors and multiplicative functions (phi, Mobius, divisor sums)",
+    "short_title": "divisors and multiplicative functions (phi, Mobius, divis...",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5961,
+    "summary": "Variant of divisors and multiplicative functions (phi, mobius, divis... for recognizing and solving structured cases.",
+    "key_insight": "Reduce with gcd and modulus.",
+    "when_not_to_use": "Avoid floating-point division when modular inverse is required.",
+    "viz": "array",
+    "example_input": {
+      "note": "divisors and multiplicative functions (phi, Mobius, divis..."
+    },
+    "animation_level": "C",
+    "explain_md": "Think of divisors and multiplicative functions (phi, Mobius, divis... as a focused rule that replaces guesswork with structure. Variant of divisors and multiplicative functions (phi, mobius, divis... for recognizing and solving structured cases. Remember this rule while scanning clues: Reduce with gcd and modulus. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid floating-point division when modular inverse is required."
+  },
+  {
+    "id": "MAT.NT.6",
+    "slug": "mat-nt-6",
+    "name": "base conversion and digit sums",
+    "parent_id": "MAT.NT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "base conversion and digit sums",
+    "signals": [
+      "base conversion and digit sums"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow before mod; negative modulo"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "base conversion and digit sums",
+    "short_title": "base conversion and digit sums",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5962,
+    "summary": "Variant of base conversion and digit sums for recognizing and solving structured cases.",
+    "key_insight": "Reduce with gcd and modulus.",
+    "when_not_to_use": "Avoid floating-point division when modular inverse is required.",
+    "viz": "array",
+    "example_input": {
+      "note": "base conversion and digit sums"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of base conversion and digit sums as a focused rule that replaces guesswork with structure. Variant of base conversion and digit sums for recognizing and solving structured cases. Remember this rule while scanning clues: Reduce with gcd and modulus. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid floating-point division when modular inverse is required."
+  },
+  {
+    "id": "MAT.NT.7",
+    "slug": "mat-nt-7",
+    "name": "Fibonacci and fast doubling",
+    "parent_id": "MAT.NT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Fibonacci and fast doubling",
+    "signals": [
+      "Fibonacci and fast doubling"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow before mod; negative modulo"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Fibonacci and fast doubling",
+    "short_title": "Fibonacci and fast doubling",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5963,
+    "summary": "Variant of fibonacci and fast doubling for recognizing and solving structured cases.",
+    "key_insight": "Reduce with gcd and modulus.",
+    "when_not_to_use": "Avoid floating-point division when modular inverse is required.",
+    "viz": "array",
+    "example_input": {
+      "note": "Fibonacci and fast doubling"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Fibonacci and fast doubling as a focused rule that replaces guesswork with structure. Variant of fibonacci and fast doubling for recognizing and solving structured cases. Remember this rule while scanning clues: Reduce with gcd and modulus. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid floating-point division when modular inverse is required."
+  },
+  {
+    "id": "MAT.CB",
+    "slug": "mat-cb",
+    "name": "Combinatorics",
+    "parent_id": "MAT",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Combinatorics",
+    "signals": [
+      "Combinatorics"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Combinatorics",
+    "short_title": "Combinatorics",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6000,
+    "summary": "Count selections and arrangements without enumerating them.",
+    "key_insight": "Use choose formulas and symmetry.",
+    "when_not_to_use": "Guard factorials and inverses carefully against overflow.",
+    "viz": "dp_table",
+    "explain_md": "Think of Combinatorics as a focused rule that replaces guesswork with structure. Count selections and arrangements without enumerating them. Remember this rule while scanning clues: Use choose formulas and symmetry. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard factorials and inverses carefully against overflow.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Combinatorics"
+    }
+  },
+  {
+    "id": "MAT.CB.1",
+    "slug": "mat-cb-1",
+    "name": "binomial coefficients mod p (factorials, Lucas)",
+    "parent_id": "MAT.CB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "binomial coefficients mod p (factorials, Lucas)",
+    "signals": [
+      "binomial coefficients mod p (factorials, Lucas)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "precompute inverse factorials"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "binomial coefficients mod p (factorials, Lucas)",
+    "short_title": "binomial coefficients mod p (factorials, Lucas)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6064,
+    "summary": "Variant of binomial coefficients mod p (factorials, lucas) for recognizing and solving structured cases.",
+    "key_insight": "Use choose formulas and symmetry.",
+    "when_not_to_use": "Guard factorials and inverses carefully against overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "binomial coefficients mod p (factorials, Lucas)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of binomial coefficients mod p (factorials, Lucas) as a focused rule that replaces guesswork with structure. Variant of binomial coefficients mod p (factorials, lucas) for recognizing and solving structured cases. Remember this rule while scanning clues: Use choose formulas and symmetry. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard factorials and inverses carefully against overflow."
+  },
+  {
+    "id": "MAT.CB.2",
+    "slug": "mat-cb-2",
+    "name": "Catalan numbers and bracket sequences",
+    "parent_id": "MAT.CB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Catalan numbers and bracket sequences",
+    "signals": [
+      "Catalan numbers and bracket sequences"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "precompute inverse factorials"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Catalan numbers and bracket sequences",
+    "short_title": "Catalan numbers and bracket sequences",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6065,
+    "summary": "Variant of catalan numbers and bracket sequences for recognizing and solving structured cases.",
+    "key_insight": "Use choose formulas and symmetry.",
+    "when_not_to_use": "Guard factorials and inverses carefully against overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "Catalan numbers and bracket sequences"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Catalan numbers and bracket sequences as a focused rule that replaces guesswork with structure. Variant of catalan numbers and bracket sequences for recognizing and solving structured cases. Remember this rule while scanning clues: Use choose formulas and symmetry. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard factorials and inverses carefully against overflow."
+  },
+  {
+    "id": "MAT.CB.3",
+    "slug": "mat-cb-3",
+    "name": "stars and bars",
+    "parent_id": "MAT.CB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "stars and bars",
+    "signals": [
+      "stars and bars"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "precompute inverse factorials"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "stars and bars",
+    "short_title": "stars and bars",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6066,
+    "summary": "Variant of stars and bars for recognizing and solving structured cases.",
+    "key_insight": "Use choose formulas and symmetry.",
+    "when_not_to_use": "Guard factorials and inverses carefully against overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "stars and bars"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of stars and bars as a focused rule that replaces guesswork with structure. Variant of stars and bars for recognizing and solving structured cases. Remember this rule while scanning clues: Use choose formulas and symmetry. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard factorials and inverses carefully against overflow."
+  },
+  {
+    "id": "MAT.CB.4",
+    "slug": "mat-cb-4",
+    "name": "inclusion-exclusion",
+    "parent_id": "MAT.CB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "inclusion-exclusion",
+    "signals": [
+      "inclusion-exclusion"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "precompute inverse factorials"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "inclusion-exclusion",
+    "short_title": "inclusion-exclusion",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6067,
+    "summary": "Variant of inclusion-exclusion for recognizing and solving structured cases.",
+    "key_insight": "Use choose formulas and symmetry.",
+    "when_not_to_use": "Guard factorials and inverses carefully against overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "inclusion-exclusion"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of inclusion-exclusion as a focused rule that replaces guesswork with structure. Variant of inclusion-exclusion for recognizing and solving structured cases. Remember this rule while scanning clues: Use choose formulas and symmetry. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard factorials and inverses carefully against overflow."
+  },
+  {
+    "id": "MAT.CB.5",
+    "slug": "mat-cb-5",
+    "name": "Burnside / Polya",
+    "parent_id": "MAT.CB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Burnside / Polya",
+    "signals": [
+      "Burnside / Polya"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "precompute inverse factorials"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Burnside / Polya",
+    "short_title": "Burnside / Polya",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6068,
+    "summary": "Variant of burnside / polya for recognizing and solving structured cases.",
+    "key_insight": "Use choose formulas and symmetry.",
+    "when_not_to_use": "Guard factorials and inverses carefully against overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "Burnside / Polya"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Burnside / Polya as a focused rule that replaces guesswork with structure. Variant of burnside / polya for recognizing and solving structured cases. Remember this rule while scanning clues: Use choose formulas and symmetry. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard factorials and inverses carefully against overflow."
+  },
+  {
+    "id": "MAT.CB.6",
+    "slug": "mat-cb-6",
+    "name": "derangements and Stirling numbers",
+    "parent_id": "MAT.CB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "derangements and Stirling numbers",
+    "signals": [
+      "derangements and Stirling numbers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "precompute inverse factorials"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "derangements and Stirling numbers",
+    "short_title": "derangements and Stirling numbers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6069,
+    "summary": "Variant of derangements and stirling numbers for recognizing and solving structured cases.",
+    "key_insight": "Use choose formulas and symmetry.",
+    "when_not_to_use": "Guard factorials and inverses carefully against overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "derangements and Stirling numbers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of derangements and Stirling numbers as a focused rule that replaces guesswork with structure. Variant of derangements and stirling numbers for recognizing and solving structured cases. Remember this rule while scanning clues: Use choose formulas and symmetry. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard factorials and inverses carefully against overflow."
+  },
+  {
+    "id": "MAT.CB.7",
+    "slug": "mat-cb-7",
+    "name": "generating combinations/permutations",
+    "parent_id": "MAT.CB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "generating combinations/permutations",
+    "signals": [
+      "generating combinations/permutations"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "precompute inverse factorials"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "generating combinations/permutations",
+    "short_title": "generating combinations/permutations",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6070,
+    "summary": "Variant of generating combinations/permutations for recognizing and solving structured cases.",
+    "key_insight": "Use choose formulas and symmetry.",
+    "when_not_to_use": "Guard factorials and inverses carefully against overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "generating combinations/permutations"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of generating combinations/permutations as a focused rule that replaces guesswork with structure. Variant of generating combinations/permutations for recognizing and solving structured cases. Remember this rule while scanning clues: Use choose formulas and symmetry. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard factorials and inverses carefully against overflow."
+  },
+  {
+    "id": "MAT.CB.8",
+    "slug": "mat-cb-8",
+    "name": "pigeonhole",
+    "parent_id": "MAT.CB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "pigeonhole",
+    "signals": [
+      "pigeonhole"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "precompute inverse factorials"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "pigeonhole",
+    "short_title": "pigeonhole",
+    "see_also": [
+      "FND.PRF.5"
+    ],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6071,
+    "summary": "Variant of pigeonhole for recognizing and solving structured cases.",
+    "key_insight": "Use choose formulas and symmetry.",
+    "when_not_to_use": "Guard factorials and inverses carefully against overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "pigeonhole"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of pigeonhole as a focused rule that replaces guesswork with structure. Variant of pigeonhole for recognizing and solving structured cases. Remember this rule while scanning clues: Use choose formulas and symmetry. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard factorials and inverses carefully against overflow."
+  },
+  {
+    "id": "MAT.CB.9",
+    "slug": "mat-cb-9",
+    "name": "counting with symmetry",
+    "parent_id": "MAT.CB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "counting with symmetry",
+    "signals": [
+      "counting with symmetry"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "precompute inverse factorials"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "counting with symmetry",
+    "short_title": "counting with symmetry",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6072,
+    "summary": "Variant of counting with symmetry for recognizing and solving structured cases.",
+    "key_insight": "Use choose formulas and symmetry.",
+    "when_not_to_use": "Guard factorials and inverses carefully against overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "counting with symmetry"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of counting with symmetry as a focused rule that replaces guesswork with structure. Variant of counting with symmetry for recognizing and solving structured cases. Remember this rule while scanning clues: Use choose formulas and symmetry. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard factorials and inverses carefully against overflow."
+  },
+  {
+    "id": "MAT.PR",
+    "slug": "mat-pr",
+    "name": "Probability and sampling",
+    "parent_id": "MAT",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Probability and sampling",
+    "signals": [
+      "Probability and sampling"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Probability and sampling",
+    "short_title": "Probability and sampling",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6200,
+    "summary": "Reason with probabilities, expectation and fair sampling.",
+    "key_insight": "Expectation adds even for dependent events.",
+    "when_not_to_use": "Double-check independence assumptions before multiplying probabilities.",
+    "viz": "array",
+    "explain_md": "Think of Probability and sampling as a focused rule that replaces guesswork with structure. Reason with probabilities, expectation and fair sampling. Remember this rule while scanning clues: Expectation adds even for dependent events. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Double-check independence assumptions before multiplying probabilities.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Probability and sampling"
+    }
+  },
+  {
+    "id": "MAT.PR.1",
+    "slug": "mat-pr-1",
+    "name": "expectation and linearity of expectation",
+    "parent_id": "MAT.PR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "expectation and linearity of expectation",
+    "signals": [
+      "expectation and linearity of expectation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "bias in naive shuffle"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "expectation and linearity of expectation",
+    "short_title": "expectation and linearity of expectation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6273,
+    "summary": "Variant of expectation and linearity of expectation for recognizing and solving structured cases.",
+    "key_insight": "Expectation adds even for dependent events.",
+    "when_not_to_use": "Double-check independence assumptions before multiplying probabilities.",
+    "viz": "array",
+    "example_input": {
+      "note": "expectation and linearity of expectation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of expectation and linearity of expectation as a focused rule that replaces guesswork with structure. Variant of expectation and linearity of expectation for recognizing and solving structured cases. Remember this rule while scanning clues: Expectation adds even for dependent events. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Double-check independence assumptions before multiplying probabilities."
+  },
+  {
+    "id": "MAT.PR.2",
+    "slug": "mat-pr-2",
+    "name": "reservoir sampling",
+    "parent_id": "MAT.PR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "reservoir sampling",
+    "signals": [
+      "reservoir sampling"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "bias in naive shuffle"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "reservoir sampling",
+    "short_title": "reservoir sampling",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6274,
+    "summary": "Variant of reservoir sampling for recognizing and solving structured cases.",
+    "key_insight": "Expectation adds even for dependent events.",
+    "when_not_to_use": "Double-check independence assumptions before multiplying probabilities.",
+    "viz": "array",
+    "example_input": {
+      "note": "reservoir sampling"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of reservoir sampling as a focused rule that replaces guesswork with structure. Variant of reservoir sampling for recognizing and solving structured cases. Remember this rule while scanning clues: Expectation adds even for dependent events. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Double-check independence assumptions before multiplying probabilities."
+  },
+  {
+    "id": "MAT.PR.3",
+    "slug": "mat-pr-3",
+    "name": "rejection sampling",
+    "parent_id": "MAT.PR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "rejection sampling",
+    "signals": [
+      "rejection sampling"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "bias in naive shuffle"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "rejection sampling",
+    "short_title": "rejection sampling",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6275,
+    "summary": "Variant of rejection sampling for recognizing and solving structured cases.",
+    "key_insight": "Expectation adds even for dependent events.",
+    "when_not_to_use": "Double-check independence assumptions before multiplying probabilities.",
+    "viz": "array",
+    "example_input": {
+      "note": "rejection sampling"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of rejection sampling as a focused rule that replaces guesswork with structure. Variant of rejection sampling for recognizing and solving structured cases. Remember this rule while scanning clues: Expectation adds even for dependent events. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Double-check independence assumptions before multiplying probabilities."
+  },
+  {
+    "id": "MAT.PR.4",
+    "slug": "mat-pr-4",
+    "name": "shuffle correctness (Fisher-Yates)",
+    "parent_id": "MAT.PR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "shuffle correctness (Fisher-Yates)",
+    "signals": [
+      "shuffle correctness (Fisher-Yates)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "bias in naive shuffle"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "shuffle correctness (Fisher-Yates)",
+    "short_title": "shuffle correctness (Fisher-Yates)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6276,
+    "summary": "Variant of shuffle correctness (fisher-yates) for recognizing and solving structured cases.",
+    "key_insight": "Expectation adds even for dependent events.",
+    "when_not_to_use": "Double-check independence assumptions before multiplying probabilities.",
+    "viz": "array",
+    "example_input": {
+      "note": "shuffle correctness (Fisher-Yates)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of shuffle correctness (Fisher-Yates) as a focused rule that replaces guesswork with structure. Variant of shuffle correctness (fisher-yates) for recognizing and solving structured cases. Remember this rule while scanning clues: Expectation adds even for dependent events. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Double-check independence assumptions before multiplying probabilities."
+  },
+  {
+    "id": "MAT.PR.5",
+    "slug": "mat-pr-5",
+    "name": "weighted random pick",
+    "parent_id": "MAT.PR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "weighted random pick",
+    "signals": [
+      "weighted random pick"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "bias in naive shuffle"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "weighted random pick",
+    "short_title": "weighted random pick",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6277,
+    "summary": "Variant of weighted random pick for recognizing and solving structured cases.",
+    "key_insight": "Expectation adds even for dependent events.",
+    "when_not_to_use": "Double-check independence assumptions before multiplying probabilities.",
+    "viz": "array",
+    "example_input": {
+      "note": "weighted random pick"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of weighted random pick as a focused rule that replaces guesswork with structure. Variant of weighted random pick for recognizing and solving structured cases. Remember this rule while scanning clues: Expectation adds even for dependent events. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Double-check independence assumptions before multiplying probabilities."
+  },
+  {
+    "id": "MAT.GE",
+    "slug": "mat-ge",
+    "name": "Geometry",
+    "parent_id": "MAT",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Geometry",
+    "signals": [
+      "Geometry"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Geometry",
+    "short_title": "Geometry",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9200,
+    "summary": "Use cross products and sorting for point and shape queries.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "explain_md": "Think of Geometry as a focused rule that replaces guesswork with structure. Use cross products and sorting for point and shape queries. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Geometry"
+    }
+  },
+  {
+    "id": "MAT.GE.1",
+    "slug": "mat-ge-1",
+    "name": "vectors, cross/dot products, orientation",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "vectors, cross/dot products, orientation",
+    "signals": [
+      "vectors, cross/dot products, orientation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "vectors, cross/dot products, orientation",
+    "short_title": "vectors, cross/dot products, orientation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9278,
+    "summary": "Variant of vectors, cross/dot products, orientation for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "vectors, cross/dot products, orientation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of vectors, cross/dot products, orientation as a focused rule that replaces guesswork with structure. Variant of vectors, cross/dot products, orientation for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.2",
+    "slug": "mat-ge-2",
+    "name": "segment intersection",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "segment intersection",
+    "signals": [
+      "segment intersection"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "segment intersection",
+    "short_title": "segment intersection",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9279,
+    "summary": "Variant of segment intersection for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "segment intersection"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of segment intersection as a focused rule that replaces guesswork with structure. Variant of segment intersection for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.3",
+    "slug": "mat-ge-3",
+    "name": "polygon area and point in polygon",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "polygon area and point in polygon",
+    "signals": [
+      "polygon area and point in polygon"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "polygon area and point in polygon",
+    "short_title": "polygon area and point in polygon",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9280,
+    "summary": "Variant of polygon area and point in polygon for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "polygon area and point in polygon"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of polygon area and point in polygon as a focused rule that replaces guesswork with structure. Variant of polygon area and point in polygon for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.4",
+    "slug": "mat-ge-4",
+    "name": "convex hull (Andrew, Graham)",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "convex hull (Andrew, Graham)",
+    "signals": [
+      "convex hull (Andrew, Graham)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "convex hull (Andrew, Graham)",
+    "short_title": "convex hull (Andrew, Graham)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9281,
+    "summary": "Variant of convex hull (andrew, graham) for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "convex hull (Andrew, Graham)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of convex hull (Andrew, Graham) as a focused rule that replaces guesswork with structure. Variant of convex hull (andrew, graham) for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.5",
+    "slug": "mat-ge-5",
+    "name": "rotating calipers",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "rotating calipers",
+    "signals": [
+      "rotating calipers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "rotating calipers",
+    "short_title": "rotating calipers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9282,
+    "summary": "Variant of rotating calipers for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "rotating calipers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of rotating calipers as a focused rule that replaces guesswork with structure. Variant of rotating calipers for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.6",
+    "slug": "mat-ge-6",
+    "name": "closest pair",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "closest pair",
+    "signals": [
+      "closest pair"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "closest pair",
+    "short_title": "closest pair",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9283,
+    "summary": "Variant of closest pair for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "closest pair"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of closest pair as a focused rule that replaces guesswork with structure. Variant of closest pair for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.7",
+    "slug": "mat-ge-7",
+    "name": "sweep line geometry",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "sweep line geometry",
+    "signals": [
+      "sweep line geometry"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "sweep line geometry",
+    "short_title": "sweep line geometry",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9284,
+    "summary": "Variant of sweep line geometry for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "sweep line geometry"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of sweep line geometry as a focused rule that replaces guesswork with structure. Variant of sweep line geometry for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.8",
+    "slug": "mat-ge-8",
+    "name": "Pick's theorem and lattice points",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Pick's theorem and lattice points",
+    "signals": [
+      "Pick's theorem and lattice points"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Pick's theorem and lattice points",
+    "short_title": "Pick's theorem and lattice points",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9285,
+    "summary": "Variant of pick's theorem and lattice points for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "Pick's theorem and lattice points"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Pick's theorem and lattice points as a focused rule that replaces guesswork with structure. Variant of pick's theorem and lattice points for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.9",
+    "slug": "mat-ge-9",
+    "name": "circles and tangents",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "circles and tangents",
+    "signals": [
+      "circles and tangents"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "circles and tangents",
+    "short_title": "circles and tangents",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9286,
+    "summary": "Variant of circles and tangents for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "circles and tangents"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of circles and tangents as a focused rule that replaces guesswork with structure. Variant of circles and tangents for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.10",
+    "slug": "mat-ge-10",
+    "name": "half-plane intersection",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "half-plane intersection",
+    "signals": [
+      "half-plane intersection"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "half-plane intersection",
+    "short_title": "half-plane intersection",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9287,
+    "summary": "Variant of half-plane intersection for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "half-plane intersection"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of half-plane intersection as a focused rule that replaces guesswork with structure. Variant of half-plane intersection for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.11",
+    "slug": "mat-ge-11",
+    "name": "Manhattan distance transforms",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Manhattan distance transforms",
+    "signals": [
+      "Manhattan distance transforms"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Manhattan distance transforms",
+    "short_title": "Manhattan distance transforms",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9288,
+    "summary": "Variant of manhattan distance transforms for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "Manhattan distance transforms"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Manhattan distance transforms as a focused rule that replaces guesswork with structure. Variant of manhattan distance transforms for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.12",
+    "slug": "mat-ge-12",
+    "name": "minimum enclosing circle",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "minimum enclosing circle",
+    "signals": [
+      "minimum enclosing circle"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "minimum enclosing circle",
+    "short_title": "minimum enclosing circle",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9289,
+    "summary": "Variant of minimum enclosing circle for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "minimum enclosing circle"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of minimum enclosing circle as a focused rule that replaces guesswork with structure. Variant of minimum enclosing circle for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.GE.13",
+    "slug": "mat-ge-13",
+    "name": "Delaunay/Voronoi",
+    "parent_id": "MAT.GE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Delaunay/Voronoi",
+    "signals": [
+      "Delaunay/Voronoi"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "floating point; use integer cross products"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Delaunay/Voronoi",
+    "short_title": "Delaunay/Voronoi",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9290,
+    "summary": "Variant of delaunay/voronoi for recognizing and solving structured cases.",
+    "key_insight": "Cross product sign gives turn direction.",
+    "when_not_to_use": "Prefer integer cross products to avoid floating-point rounding bugs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "Delaunay/Voronoi"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Delaunay/Voronoi as a focused rule that replaces guesswork with structure. Variant of delaunay/voronoi for recognizing and solving structured cases. Remember this rule while scanning clues: Cross product sign gives turn direction. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer integer cross products to avoid floating-point rounding bugs."
+  },
+  {
+    "id": "MAT.NM",
+    "slug": "mat-nm",
+    "name": "Numerical methods and linear algebra",
+    "parent_id": "MAT",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Numerical methods and linear algebra",
+    "signals": [
+      "Numerical methods and linear algebra"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Numerical methods and linear algebra",
+    "short_title": "Numerical methods and linear algebra",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9300,
+    "summary": "Refine estimates repeatedly or transform values numerically.",
+    "key_insight": "Narrow or transform until accurate.",
+    "when_not_to_use": "Always bound iterations or epsilon tolerance for convergence.",
+    "viz": "number_line",
+    "explain_md": "Think of Numerical methods and linear algebra as a focused rule that replaces guesswork with structure. Refine estimates repeatedly or transform values numerically. Remember this rule while scanning clues: Narrow or transform until accurate. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Always bound iterations or epsilon tolerance for convergence.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Numerical methods and linear algebra"
+    }
+  },
+  {
+    "id": "MAT.NM.1",
+    "slug": "mat-nm-1",
+    "name": "Gaussian elimination and determinants",
+    "parent_id": "MAT.NM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Gaussian elimination and determinants",
+    "signals": [
+      "Gaussian elimination and determinants"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "modulus must support NTT"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Gaussian elimination and determinants",
+    "short_title": "Gaussian elimination and determinants",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9391,
+    "summary": "Variant of gaussian elimination and determinants for recognizing and solving structured cases.",
+    "key_insight": "Narrow or transform until accurate.",
+    "when_not_to_use": "Always bound iterations or epsilon tolerance for convergence.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Gaussian elimination and determinants"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Gaussian elimination and determinants as a focused rule that replaces guesswork with structure. Variant of gaussian elimination and determinants for recognizing and solving structured cases. Remember this rule while scanning clues: Narrow or transform until accurate. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Always bound iterations or epsilon tolerance for convergence."
+  },
+  {
+    "id": "MAT.NM.2",
+    "slug": "mat-nm-2",
+    "name": "matrix exponentiation",
+    "parent_id": "MAT.NM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "matrix exponentiation",
+    "signals": [
+      "matrix exponentiation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "modulus must support NTT"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "matrix exponentiation",
+    "short_title": "matrix exponentiation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9392,
+    "summary": "Variant of matrix exponentiation for recognizing and solving structured cases.",
+    "key_insight": "Narrow or transform until accurate.",
+    "when_not_to_use": "Always bound iterations or epsilon tolerance for convergence.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "matrix exponentiation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of matrix exponentiation as a focused rule that replaces guesswork with structure. Variant of matrix exponentiation for recognizing and solving structured cases. Remember this rule while scanning clues: Narrow or transform until accurate. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Always bound iterations or epsilon tolerance for convergence."
+  },
+  {
+    "id": "MAT.NM.3",
+    "slug": "mat-nm-3",
+    "name": "linear recurrences",
+    "parent_id": "MAT.NM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "linear recurrences",
+    "signals": [
+      "linear recurrences"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "modulus must support NTT"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "linear recurrences",
+    "short_title": "linear recurrences",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9393,
+    "summary": "Variant of linear recurrences for recognizing and solving structured cases.",
+    "key_insight": "Narrow or transform until accurate.",
+    "when_not_to_use": "Always bound iterations or epsilon tolerance for convergence.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "linear recurrences"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of linear recurrences as a focused rule that replaces guesswork with structure. Variant of linear recurrences for recognizing and solving structured cases. Remember this rule while scanning clues: Narrow or transform until accurate. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Always bound iterations or epsilon tolerance for convergence."
+  },
+  {
+    "id": "MAT.NM.4",
+    "slug": "mat-nm-4",
+    "name": "FFT / NTT and polynomial operations",
+    "parent_id": "MAT.NM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "FFT / NTT and polynomial operations",
+    "signals": [
+      "FFT / NTT and polynomial operations"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "modulus must support NTT"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "FFT / NTT and polynomial operations",
+    "short_title": "FFT / NTT and polynomial operations",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9394,
+    "summary": "Variant of fft / ntt and polynomial operations for recognizing and solving structured cases.",
+    "key_insight": "Narrow or transform until accurate.",
+    "when_not_to_use": "Always bound iterations or epsilon tolerance for convergence.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "FFT / NTT and polynomial operations"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of FFT / NTT and polynomial operations as a focused rule that replaces guesswork with structure. Variant of fft / ntt and polynomial operations for recognizing and solving structured cases. Remember this rule while scanning clues: Narrow or transform until accurate. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Always bound iterations or epsilon tolerance for convergence."
+  },
+  {
+    "id": "MAT.NM.5",
+    "slug": "mat-nm-5",
+    "name": "Newton's method",
+    "parent_id": "MAT.NM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Newton's method",
+    "signals": [
+      "Newton's method"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "modulus must support NTT"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Newton's method",
+    "short_title": "Newton's method",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9395,
+    "summary": "Variant of newton's method for recognizing and solving structured cases.",
+    "key_insight": "Narrow or transform until accurate.",
+    "when_not_to_use": "Always bound iterations or epsilon tolerance for convergence.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Newton's method"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Newton's method as a focused rule that replaces guesswork with structure. Variant of newton's method for recognizing and solving structured cases. Remember this rule while scanning clues: Narrow or transform until accurate. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Always bound iterations or epsilon tolerance for convergence."
+  },
+  {
+    "id": "MAT.NM.6",
+    "slug": "mat-nm-6",
+    "name": "Simpson integration",
+    "parent_id": "MAT.NM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Simpson integration",
+    "signals": [
+      "Simpson integration"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "modulus must support NTT"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Simpson integration",
+    "short_title": "Simpson integration",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9396,
+    "summary": "Variant of simpson integration for recognizing and solving structured cases.",
+    "key_insight": "Narrow or transform until accurate.",
+    "when_not_to_use": "Always bound iterations or epsilon tolerance for convergence.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Simpson integration"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Simpson integration as a focused rule that replaces guesswork with structure. Variant of simpson integration for recognizing and solving structured cases. Remember this rule while scanning clues: Narrow or transform until accurate. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Always bound iterations or epsilon tolerance for convergence."
+  },
+  {
+    "id": "MAT.NM.7",
+    "slug": "mat-nm-7",
+    "name": "big integer arithmetic",
+    "parent_id": "MAT.NM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "big integer arithmetic",
+    "signals": [
+      "big integer arithmetic"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "modulus must support NTT"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "big integer arithmetic",
+    "short_title": "big integer arithmetic",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9397,
+    "summary": "Variant of big integer arithmetic for recognizing and solving structured cases.",
+    "key_insight": "Narrow or transform until accurate.",
+    "when_not_to_use": "Always bound iterations or epsilon tolerance for convergence.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "big integer arithmetic"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of big integer arithmetic as a focused rule that replaces guesswork with structure. Variant of big integer arithmetic for recognizing and solving structured cases. Remember this rule while scanning clues: Narrow or transform until accurate. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Always bound iterations or epsilon tolerance for convergence."
+  },
+  {
+    "id": "MAT.BT",
+    "slug": "mat-bt",
+    "name": "Bit manipulation",
+    "parent_id": "MAT",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Bit manipulation",
+    "signals": [
+      "Bit manipulation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Bit manipulation",
+    "short_title": "Bit manipulation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2300,
+    "summary": "Treat numbers as rows of bits using AND, OR, XOR and shifts.",
+    "key_insight": "XOR cancels equal pairs.",
+    "when_not_to_use": "Watch operator precedence between bitwise and comparison operators.",
+    "viz": "bits",
+    "explain_md": "Think of Bit manipulation as a focused rule that replaces guesswork with structure. Treat numbers as rows of bits using AND, OR, XOR and shifts. Remember this rule while scanning clues: XOR cancels equal pairs. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch operator precedence between bitwise and comparison operators.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Bit manipulation"
+    }
+  },
+  {
+    "id": "MAT.BT.1",
+    "slug": "mat-bt-1",
+    "name": "basic ops (set/clear/toggle/check, lowbit)",
+    "parent_id": "MAT.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "basic ops (set/clear/toggle/check, lowbit)",
+    "signals": [
+      "basic ops (set/clear/toggle/check, lowbit)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sign bits and shifts of negative numbers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "basic ops (set/clear/toggle/check, lowbit)",
+    "short_title": "basic ops (set/clear/toggle/check, lowbit)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2398,
+    "summary": "Variant of basic ops (set/clear/toggle/check, lowbit) for recognizing and solving structured cases.",
+    "key_insight": "XOR cancels equal pairs.",
+    "when_not_to_use": "Watch operator precedence between bitwise and comparison operators.",
+    "viz": "bits",
+    "example_input": {
+      "note": "basic ops (set/clear/toggle/check, lowbit)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of basic ops (set/clear/toggle/check, lowbit) as a focused rule that replaces guesswork with structure. Variant of basic ops (set/clear/toggle/check, lowbit) for recognizing and solving structured cases. Remember this rule while scanning clues: XOR cancels equal pairs. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch operator precedence between bitwise and comparison operators."
+  },
+  {
+    "id": "MAT.BT.2",
+    "slug": "mat-bt-2",
+    "name": "XOR properties (single number, swap, parity)",
+    "parent_id": "MAT.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "XOR properties (single number, swap, parity)",
+    "signals": [
+      "XOR properties (single number, swap, parity)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sign bits and shifts of negative numbers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "XOR properties (single number, swap, parity)",
+    "short_title": "XOR properties (single number, swap, parity)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2300,
+    "summary": "Variant of xor properties (single number, swap, parity) for recognizing and solving structured cases.",
+    "key_insight": "XOR cancels equal pairs.",
+    "when_not_to_use": "Watch operator precedence between bitwise and comparison operators.",
+    "viz": "bits",
+    "example_input": {
+      "note": "XOR properties (single number, swap, parity)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of XOR properties (single number, swap, parity) as a focused rule that replaces guesswork with structure. Variant of xor properties (single number, swap, parity) for recognizing and solving structured cases. Remember this rule while scanning clues: XOR cancels equal pairs. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch operator precedence between bitwise and comparison operators."
+  },
+  {
+    "id": "MAT.BT.3",
+    "slug": "mat-bt-3",
+    "name": "counting bits and popcount DP",
+    "parent_id": "MAT.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "counting bits and popcount DP",
+    "signals": [
+      "counting bits and popcount DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sign bits and shifts of negative numbers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "counting bits and popcount DP",
+    "short_title": "counting bits and popcount DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2301,
+    "summary": "Variant of counting bits and popcount dp for recognizing and solving structured cases.",
+    "key_insight": "XOR cancels equal pairs.",
+    "when_not_to_use": "Watch operator precedence between bitwise and comparison operators.",
+    "viz": "bits",
+    "example_input": {
+      "note": "counting bits and popcount DP"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of counting bits and popcount DP as a focused rule that replaces guesswork with structure. Variant of counting bits and popcount dp for recognizing and solving structured cases. Remember this rule while scanning clues: XOR cancels equal pairs. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch operator precedence between bitwise and comparison operators."
+  },
+  {
+    "id": "MAT.BT.4",
+    "slug": "mat-bt-4",
+    "name": "submask and subset enumeration",
+    "parent_id": "MAT.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "submask and subset enumeration",
+    "signals": [
+      "submask and subset enumeration"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sign bits and shifts of negative numbers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "submask and subset enumeration",
+    "short_title": "submask and subset enumeration",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2302,
+    "summary": "Variant of submask and subset enumeration for recognizing and solving structured cases.",
+    "key_insight": "XOR cancels equal pairs.",
+    "when_not_to_use": "Watch operator precedence between bitwise and comparison operators.",
+    "viz": "bits",
+    "example_input": {
+      "note": "submask and subset enumeration"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of submask and subset enumeration as a focused rule that replaces guesswork with structure. Variant of submask and subset enumeration for recognizing and solving structured cases. Remember this rule while scanning clues: XOR cancels equal pairs. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch operator precedence between bitwise and comparison operators."
+  },
+  {
+    "id": "MAT.BT.5",
+    "slug": "mat-bt-5",
+    "name": "bitwise AND/OR range tricks",
+    "parent_id": "MAT.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "bitwise AND/OR range tricks",
+    "signals": [
+      "bitwise AND/OR range tricks"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sign bits and shifts of negative numbers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "bitwise AND/OR range tricks",
+    "short_title": "bitwise AND/OR range tricks",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2303,
+    "summary": "Variant of bitwise and/or range tricks for recognizing and solving structured cases.",
+    "key_insight": "XOR cancels equal pairs.",
+    "when_not_to_use": "Watch operator precedence between bitwise and comparison operators.",
+    "viz": "bits",
+    "example_input": {
+      "note": "bitwise AND/OR range tricks"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of bitwise AND/OR range tricks as a focused rule that replaces guesswork with structure. Variant of bitwise and/or range tricks for recognizing and solving structured cases. Remember this rule while scanning clues: XOR cancels equal pairs. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch operator precedence between bitwise and comparison operators."
+  },
+  {
+    "id": "MAT.BT.6",
+    "slug": "mat-bt-6",
+    "name": "Gray code",
+    "parent_id": "MAT.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Gray code",
+    "signals": [
+      "Gray code"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sign bits and shifts of negative numbers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Gray code",
+    "short_title": "Gray code",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2304,
+    "summary": "Variant of gray code for recognizing and solving structured cases.",
+    "key_insight": "XOR cancels equal pairs.",
+    "when_not_to_use": "Watch operator precedence between bitwise and comparison operators.",
+    "viz": "bits",
+    "example_input": {
+      "note": "Gray code"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Gray code as a focused rule that replaces guesswork with structure. Variant of gray code for recognizing and solving structured cases. Remember this rule while scanning clues: XOR cancels equal pairs. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch operator precedence between bitwise and comparison operators."
+  },
+  {
+    "id": "MAT.BT.7",
+    "slug": "mat-bt-7",
+    "name": "bitset optimization",
+    "parent_id": "MAT.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "bitset optimization",
+    "signals": [
+      "bitset optimization"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sign bits and shifts of negative numbers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "bitset optimization",
+    "short_title": "bitset optimization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2305,
+    "summary": "Variant of bitset optimization for recognizing and solving structured cases.",
+    "key_insight": "XOR cancels equal pairs.",
+    "when_not_to_use": "Watch operator precedence between bitwise and comparison operators.",
+    "viz": "bits",
+    "example_input": {
+      "note": "bitset optimization"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of bitset optimization as a focused rule that replaces guesswork with structure. Variant of bitset optimization for recognizing and solving structured cases. Remember this rule while scanning clues: XOR cancels equal pairs. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch operator precedence between bitwise and comparison operators."
+  },
+  {
+    "id": "MAT.BT.8",
+    "slug": "mat-bt-8",
+    "name": "XOR basis (linear basis)",
+    "parent_id": "MAT.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "XOR basis (linear basis)",
+    "signals": [
+      "XOR basis (linear basis)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sign bits and shifts of negative numbers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "XOR basis (linear basis)",
+    "short_title": "XOR basis (linear basis)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2306,
+    "summary": "Variant of xor basis (linear basis) for recognizing and solving structured cases.",
+    "key_insight": "XOR cancels equal pairs.",
+    "when_not_to_use": "Watch operator precedence between bitwise and comparison operators.",
+    "viz": "bits",
+    "example_input": {
+      "note": "XOR basis (linear basis)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of XOR basis (linear basis) as a focused rule that replaces guesswork with structure. Variant of xor basis (linear basis) for recognizing and solving structured cases. Remember this rule while scanning clues: XOR cancels equal pairs. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch operator precedence between bitwise and comparison operators."
+  },
+  {
+    "id": "MAT.BT.9",
+    "slug": "mat-bt-9",
+    "name": "bitwise tries",
+    "parent_id": "MAT.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "bitwise tries",
+    "signals": [
+      "bitwise tries"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sign bits and shifts of negative numbers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "bitwise tries",
+    "short_title": "bitwise tries",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2307,
+    "summary": "Variant of bitwise tries for recognizing and solving structured cases.",
+    "key_insight": "XOR cancels equal pairs.",
+    "when_not_to_use": "Watch operator precedence between bitwise and comparison operators.",
+    "viz": "bits",
+    "example_input": {
+      "note": "bitwise tries"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of bitwise tries as a focused rule that replaces guesswork with structure. Variant of bitwise tries for recognizing and solving structured cases. Remember this rule while scanning clues: XOR cancels equal pairs. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch operator precedence between bitwise and comparison operators."
+  },
+  {
+    "id": "MAT.BT.10",
+    "slug": "mat-bt-10",
+    "name": "bitmask as set state (see DP.BM)",
+    "parent_id": "MAT.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "bitmask as set state (see DP.BM)",
+    "signals": [
+      "bitmask as set state (see DP.BM)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sign bits and shifts of negative numbers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "bitmask as set state (see DP.BM)",
+    "short_title": "bitmask as set state",
+    "see_also": [
+      "DP.BM"
+    ],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2308,
+    "summary": "Variant of bitmask as set state for recognizing and solving structured cases.",
+    "key_insight": "XOR cancels equal pairs.",
+    "when_not_to_use": "Watch operator precedence between bitwise and comparison operators.",
+    "viz": "bits",
+    "example_input": {
+      "note": "bitmask as set state"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of bitmask as set state as a focused rule that replaces guesswork with structure. Variant of bitmask as set state for recognizing and solving structured cases. Remember this rule while scanning clues: XOR cancels equal pairs. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch operator precedence between bitwise and comparison operators."
+  },
+  {
+    "id": "MAT.GT",
+    "slug": "mat-gt",
+    "name": "Game theory",
+    "parent_id": "MAT",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Game theory",
+    "signals": [
+      "Game theory"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Game theory",
+    "short_title": "Game theory",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8800,
+    "summary": "Find optimal play winners using invariants or Grundy numbers.",
+    "key_insight": "Losing positions share special structure.",
+    "when_not_to_use": "Verify whether the game is impartial before applying Nim/Grundy.",
+    "viz": "array",
+    "explain_md": "Think of Game theory as a focused rule that replaces guesswork with structure. Find optimal play winners using invariants or Grundy numbers. Remember this rule while scanning clues: Losing positions share special structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether the game is impartial before applying Nim/Grundy.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Game theory"
+    }
+  },
+  {
+    "id": "MAT.GT.1",
+    "slug": "mat-gt-1",
+    "name": "Nim and Nim variants",
+    "parent_id": "MAT.GT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Nim and Nim variants",
+    "signals": [
+      "Nim and Nim variants"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "misere differs from normal play"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Nim and Nim variants",
+    "short_title": "Nim and Nim variants",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8809,
+    "summary": "Variant of nim and nim variants for recognizing and solving structured cases.",
+    "key_insight": "Losing positions share special structure.",
+    "when_not_to_use": "Verify whether the game is impartial before applying Nim/Grundy.",
+    "viz": "array",
+    "example_input": {
+      "note": "Nim and Nim variants"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Nim and Nim variants as a focused rule that replaces guesswork with structure. Variant of nim and nim variants for recognizing and solving structured cases. Remember this rule while scanning clues: Losing positions share special structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether the game is impartial before applying Nim/Grundy."
+  },
+  {
+    "id": "MAT.GT.2",
+    "slug": "mat-gt-2",
+    "name": "Sprague-Grundy numbers",
+    "parent_id": "MAT.GT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sprague-Grundy numbers",
+    "signals": [
+      "Sprague-Grundy numbers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "misere differs from normal play"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Sprague-Grundy numbers",
+    "short_title": "Sprague-Grundy numbers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8810,
+    "summary": "Variant of sprague-grundy numbers for recognizing and solving structured cases.",
+    "key_insight": "Losing positions share special structure.",
+    "when_not_to_use": "Verify whether the game is impartial before applying Nim/Grundy.",
+    "viz": "array",
+    "example_input": {
+      "note": "Sprague-Grundy numbers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Sprague-Grundy numbers as a focused rule that replaces guesswork with structure. Variant of sprague-grundy numbers for recognizing and solving structured cases. Remember this rule while scanning clues: Losing positions share special structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether the game is impartial before applying Nim/Grundy."
+  },
+  {
+    "id": "MAT.GT.3",
+    "slug": "mat-gt-3",
+    "name": "minimax and alpha-beta",
+    "parent_id": "MAT.GT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "minimax and alpha-beta",
+    "signals": [
+      "minimax and alpha-beta"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "misere differs from normal play"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "minimax and alpha-beta",
+    "short_title": "minimax and alpha-beta",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8811,
+    "summary": "Variant of minimax and alpha-beta for recognizing and solving structured cases.",
+    "key_insight": "Losing positions share special structure.",
+    "when_not_to_use": "Verify whether the game is impartial before applying Nim/Grundy.",
+    "viz": "array",
+    "example_input": {
+      "note": "minimax and alpha-beta"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of minimax and alpha-beta as a focused rule that replaces guesswork with structure. Variant of minimax and alpha-beta for recognizing and solving structured cases. Remember this rule while scanning clues: Losing positions share special structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether the game is impartial before applying Nim/Grundy."
+  },
+  {
+    "id": "MAT.GT.4",
+    "slug": "mat-gt-4",
+    "name": "parity and symmetry strategies",
+    "parent_id": "MAT.GT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "parity and symmetry strategies",
+    "signals": [
+      "parity and symmetry strategies"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "misere differs from normal play"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "parity and symmetry strategies",
+    "short_title": "parity and symmetry strategies",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8812,
+    "summary": "Variant of parity and symmetry strategies for recognizing and solving structured cases.",
+    "key_insight": "Losing positions share special structure.",
+    "when_not_to_use": "Verify whether the game is impartial before applying Nim/Grundy.",
+    "viz": "array",
+    "example_input": {
+      "note": "parity and symmetry strategies"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of parity and symmetry strategies as a focused rule that replaces guesswork with structure. Variant of parity and symmetry strategies for recognizing and solving structured cases. Remember this rule while scanning clues: Losing positions share special structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether the game is impartial before applying Nim/Grundy."
+  },
+  {
+    "id": "MAT.GT.5",
+    "slug": "mat-gt-5",
+    "name": "misere games",
+    "parent_id": "MAT.GT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "misere games",
+    "signals": [
+      "misere games"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "misere differs from normal play"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "misere games",
+    "short_title": "misere games",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8813,
+    "summary": "Variant of misere games for recognizing and solving structured cases.",
+    "key_insight": "Losing positions share special structure.",
+    "when_not_to_use": "Verify whether the game is impartial before applying Nim/Grundy.",
+    "viz": "array",
+    "example_input": {
+      "note": "misere games"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of misere games as a focused rule that replaces guesswork with structure. Variant of misere games for recognizing and solving structured cases. Remember this rule while scanning clues: Losing positions share special structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether the game is impartial before applying Nim/Grundy."
+  },
+  {
+    "id": "MAT.GT.6",
+    "slug": "mat-gt-6",
+    "name": "games on graphs",
+    "parent_id": "MAT.GT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "games on graphs",
+    "signals": [
+      "games on graphs"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "misere differs from normal play"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "games on graphs",
+    "short_title": "games on graphs",
+    "see_also": [
+      "DP.GM"
+    ],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8814,
+    "summary": "Variant of games on graphs for recognizing and solving structured cases.",
+    "key_insight": "Losing positions share special structure.",
+    "when_not_to_use": "Verify whether the game is impartial before applying Nim/Grundy.",
+    "viz": "array",
+    "example_input": {
+      "note": "games on graphs"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of games on graphs as a focused rule that replaces guesswork with structure. Variant of games on graphs for recognizing and solving structured cases. Remember this rule while scanning clues: Losing positions share special structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether the game is impartial before applying Nim/Grundy."
+  },
+  {
+    "id": "MAT.GT.7",
+    "slug": "mat-gt-7",
+    "name": "DP games (see DP.GM)",
+    "parent_id": "MAT.GT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "DP games (see DP.GM)",
+    "signals": [
+      "DP games (see DP.GM)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "misere differs from normal play"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "DP games (see DP.GM)",
+    "short_title": "DP games",
+    "see_also": [
+      "MAT.GT.2"
+    ],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8815,
+    "summary": "Variant of dp games for recognizing and solving structured cases.",
+    "key_insight": "Losing positions share special structure.",
+    "when_not_to_use": "Verify whether the game is impartial before applying Nim/Grundy.",
+    "viz": "array",
+    "example_input": {
+      "note": "DP games"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of DP games as a focused rule that replaces guesswork with structure. Variant of dp games for recognizing and solving structured cases. Remember this rule while scanning clues: Losing positions share special structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether the game is impartial before applying Nim/Grundy."
+  },
+  {
+    "id": "MAT.SC",
+    "slug": "mat-sc",
+    "name": "Scheduling theory",
+    "parent_id": "MAT",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Scheduling theory",
+    "signals": [
+      "Scheduling theory"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Scheduling theory",
+    "short_title": "Scheduling theory",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8700,
+    "summary": "Order jobs to minimize waiting or completion time.",
+    "key_insight": "Sort by a provably optimal key.",
+    "when_not_to_use": "Check release times and preemption rules before sorting statically.",
+    "viz": "intervals",
+    "explain_md": "Think of Scheduling theory as a focused rule that replaces guesswork with structure. Order jobs to minimize waiting or completion time. Remember this rule while scanning clues: Sort by a provably optimal key. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check release times and preemption rules before sorting statically.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Scheduling theory"
+    }
+  },
+  {
+    "id": "MAT.SC.1",
+    "slug": "mat-sc-1",
+    "name": "one machine ordering",
+    "parent_id": "MAT.SC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "one machine ordering",
+    "signals": [
+      "one machine ordering"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "one machine ordering",
+    "short_title": "one machine ordering",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8716,
+    "summary": "Variant of one machine ordering for recognizing and solving structured cases.",
+    "key_insight": "Sort by a provably optimal key.",
+    "when_not_to_use": "Check release times and preemption rules before sorting statically.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "one machine ordering"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of one machine ordering as a focused rule that replaces guesswork with structure. Variant of one machine ordering for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by a provably optimal key. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check release times and preemption rules before sorting statically."
+  },
+  {
+    "id": "MAT.SC.2",
+    "slug": "mat-sc-2",
+    "name": "two machines (Johnson's rule)",
+    "parent_id": "MAT.SC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "two machines (Johnson's rule)",
+    "signals": [
+      "two machines (Johnson's rule)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "two machines (Johnson's rule)",
+    "short_title": "two machines (Johnson's rule)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8717,
+    "summary": "Variant of two machines (johnson's rule) for recognizing and solving structured cases.",
+    "key_insight": "Sort by a provably optimal key.",
+    "when_not_to_use": "Check release times and preemption rules before sorting statically.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "two machines (Johnson's rule)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of two machines (Johnson's rule) as a focused rule that replaces guesswork with structure. Variant of two machines (johnson's rule) for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by a provably optimal key. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check release times and preemption rules before sorting statically."
+  },
+  {
+    "id": "MAT.SC.3",
+    "slug": "mat-sc-3",
+    "name": "deadlines and durations",
+    "parent_id": "MAT.SC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "deadlines and durations",
+    "signals": [
+      "deadlines and durations"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "deadlines and durations",
+    "short_title": "deadlines and durations",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8718,
+    "summary": "Variant of deadlines and durations for recognizing and solving structured cases.",
+    "key_insight": "Sort by a provably optimal key.",
+    "when_not_to_use": "Check release times and preemption rules before sorting statically.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "deadlines and durations"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of deadlines and durations as a focused rule that replaces guesswork with structure. Variant of deadlines and durations for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by a provably optimal key. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check release times and preemption rules before sorting statically."
+  },
+  {
+    "id": "MAT.EX",
+    "slug": "mat-ex",
+    "name": "Expression parsing",
+    "parent_id": "MAT",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Expression parsing",
+    "signals": [
+      "Expression parsing"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Expression parsing",
+    "short_title": "Expression parsing",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6100,
+    "summary": "Evaluate formulas using stacks of numbers and operators.",
+    "key_insight": "Higher-precedence operators wait on the stack.",
+    "when_not_to_use": "Handle unary minus and whitespace cleanly while tokenizing.",
+    "viz": "stack_queue",
+    "explain_md": "Think of Expression parsing as a focused rule that replaces guesswork with structure. Evaluate formulas using stacks of numbers and operators. Remember this rule while scanning clues: Higher-precedence operators wait on the stack. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Handle unary minus and whitespace cleanly while tokenizing.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Expression parsing"
+    }
+  },
+  {
+    "id": "MAT.EX.1",
+    "slug": "mat-ex-1",
+    "name": "shunting-yard",
+    "parent_id": "MAT.EX",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "shunting-yard",
+    "signals": [
+      "shunting-yard"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "unary minus"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "shunting-yard",
+    "short_title": "shunting-yard",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6119,
+    "summary": "Variant of shunting-yard for recognizing and solving structured cases.",
+    "key_insight": "Higher-precedence operators wait on the stack.",
+    "when_not_to_use": "Handle unary minus and whitespace cleanly while tokenizing.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "shunting-yard"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of shunting-yard as a focused rule that replaces guesswork with structure. Variant of shunting-yard for recognizing and solving structured cases. Remember this rule while scanning clues: Higher-precedence operators wait on the stack. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Handle unary minus and whitespace cleanly while tokenizing."
+  },
+  {
+    "id": "MAT.EX.2",
+    "slug": "mat-ex-2",
+    "name": "recursive descent",
+    "parent_id": "MAT.EX",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "recursive descent",
+    "signals": [
+      "recursive descent"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "unary minus"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "recursive descent",
+    "short_title": "recursive descent",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6120,
+    "summary": "Variant of recursive descent for recognizing and solving structured cases.",
+    "key_insight": "Higher-precedence operators wait on the stack.",
+    "when_not_to_use": "Handle unary minus and whitespace cleanly while tokenizing.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "recursive descent"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of recursive descent as a focused rule that replaces guesswork with structure. Variant of recursive descent for recognizing and solving structured cases. Remember this rule while scanning clues: Higher-precedence operators wait on the stack. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Handle unary minus and whitespace cleanly while tokenizing."
+  },
+  {
+    "id": "MAT.EX.3",
+    "slug": "mat-ex-3",
+    "name": "calculators",
+    "parent_id": "MAT.EX",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "calculators",
+    "signals": [
+      "calculators"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "unary minus"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "calculators",
+    "short_title": "calculators",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6121,
+    "summary": "Variant of calculators for recognizing and solving structured cases.",
+    "key_insight": "Higher-precedence operators wait on the stack.",
+    "when_not_to_use": "Handle unary minus and whitespace cleanly while tokenizing.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "calculators"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of calculators as a focused rule that replaces guesswork with structure. Variant of calculators for recognizing and solving structured cases. Remember this rule while scanning clues: Higher-precedence operators wait on the stack. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Handle unary minus and whitespace cleanly while tokenizing."
+  },
+  {
+    "id": "MAT.IN",
+    "slug": "mat-in",
+    "name": "Math tricks in interviews",
+    "parent_id": "MAT",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Math tricks in interviews",
+    "signals": [
+      "Math tricks in interviews"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Math tricks in interviews",
+    "short_title": "Math tricks in interviews",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 1000,
+    "summary": "Solve digit and number puzzles with division, remainder and carries.",
+    "key_insight": "Peel digits with mod and div by 10.",
+    "when_not_to_use": "Guard against overflow when reversing or multiplying digits.",
+    "viz": "array",
+    "explain_md": "Think of Math tricks in interviews as a focused rule that replaces guesswork with structure. Solve digit and number puzzles with division, remainder and carries. Remember this rule while scanning clues: Peel digits with mod and div by 10. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard against overflow when reversing or multiplying digits.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Math tricks in interviews"
+    }
+  },
+  {
+    "id": "MAT.IN.1",
+    "slug": "mat-in-1",
+    "name": "digit manipulation",
+    "parent_id": "MAT.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "digit manipulation",
+    "signals": [
+      "digit manipulation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow checks"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "digit manipulation",
+    "short_title": "digit manipulation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 1022,
+    "summary": "Variant of digit manipulation for recognizing and solving structured cases.",
+    "key_insight": "Peel digits with mod and div by 10.",
+    "when_not_to_use": "Guard against overflow when reversing or multiplying digits.",
+    "viz": "array",
+    "example_input": {
+      "note": "digit manipulation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of digit manipulation as a focused rule that replaces guesswork with structure. Variant of digit manipulation for recognizing and solving structured cases. Remember this rule while scanning clues: Peel digits with mod and div by 10. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard against overflow when reversing or multiplying digits."
+  },
+  {
+    "id": "MAT.IN.2",
+    "slug": "mat-in-2",
+    "name": "palindromic numbers",
+    "parent_id": "MAT.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "palindromic numbers",
+    "signals": [
+      "palindromic numbers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow checks"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "palindromic numbers",
+    "short_title": "palindromic numbers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 1023,
+    "summary": "Variant of palindromic numbers for recognizing and solving structured cases.",
+    "key_insight": "Peel digits with mod and div by 10.",
+    "when_not_to_use": "Guard against overflow when reversing or multiplying digits.",
+    "viz": "array",
+    "example_input": {
+      "note": "palindromic numbers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of palindromic numbers as a focused rule that replaces guesswork with structure. Variant of palindromic numbers for recognizing and solving structured cases. Remember this rule while scanning clues: Peel digits with mod and div by 10. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard against overflow when reversing or multiplying digits."
+  },
+  {
+    "id": "MAT.IN.3",
+    "slug": "mat-in-3",
+    "name": "happy numbers",
+    "parent_id": "MAT.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "happy numbers",
+    "signals": [
+      "happy numbers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow checks"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "happy numbers",
+    "short_title": "happy numbers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 1024,
+    "summary": "Variant of happy numbers for recognizing and solving structured cases.",
+    "key_insight": "Peel digits with mod and div by 10.",
+    "when_not_to_use": "Guard against overflow when reversing or multiplying digits.",
+    "viz": "array",
+    "example_input": {
+      "note": "happy numbers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of happy numbers as a focused rule that replaces guesswork with structure. Variant of happy numbers for recognizing and solving structured cases. Remember this rule while scanning clues: Peel digits with mod and div by 10. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard against overflow when reversing or multiplying digits."
+  },
+  {
+    "id": "MAT.IN.4",
+    "slug": "mat-in-4",
+    "name": "roman numerals",
+    "parent_id": "MAT.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "roman numerals",
+    "signals": [
+      "roman numerals"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow checks"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "roman numerals",
+    "short_title": "roman numerals",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 1025,
+    "summary": "Variant of roman numerals for recognizing and solving structured cases.",
+    "key_insight": "Peel digits with mod and div by 10.",
+    "when_not_to_use": "Guard against overflow when reversing or multiplying digits.",
+    "viz": "array",
+    "example_input": {
+      "note": "roman numerals"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of roman numerals as a focused rule that replaces guesswork with structure. Variant of roman numerals for recognizing and solving structured cases. Remember this rule while scanning clues: Peel digits with mod and div by 10. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard against overflow when reversing or multiplying digits."
+  },
+  {
+    "id": "MAT.IN.5",
+    "slug": "mat-in-5",
+    "name": "excel columns",
+    "parent_id": "MAT.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "excel columns",
+    "signals": [
+      "excel columns"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow checks"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "excel columns",
+    "short_title": "excel columns",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 1026,
+    "summary": "Variant of excel columns for recognizing and solving structured cases.",
+    "key_insight": "Peel digits with mod and div by 10.",
+    "when_not_to_use": "Guard against overflow when reversing or multiplying digits.",
+    "viz": "array",
+    "example_input": {
+      "note": "excel columns"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of excel columns as a focused rule that replaces guesswork with structure. Variant of excel columns for recognizing and solving structured cases. Remember this rule while scanning clues: Peel digits with mod and div by 10. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard against overflow when reversing or multiplying digits."
+  },
+  {
+    "id": "MAT.IN.6",
+    "slug": "mat-in-6",
+    "name": "trailing zeros of factorial",
+    "parent_id": "MAT.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "trailing zeros of factorial",
+    "signals": [
+      "trailing zeros of factorial"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow checks"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "trailing zeros of factorial",
+    "short_title": "trailing zeros of factorial",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 1027,
+    "summary": "Variant of trailing zeros of factorial for recognizing and solving structured cases.",
+    "key_insight": "Peel digits with mod and div by 10.",
+    "when_not_to_use": "Guard against overflow when reversing or multiplying digits.",
+    "viz": "array",
+    "example_input": {
+      "note": "trailing zeros of factorial"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of trailing zeros of factorial as a focused rule that replaces guesswork with structure. Variant of trailing zeros of factorial for recognizing and solving structured cases. Remember this rule while scanning clues: Peel digits with mod and div by 10. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard against overflow when reversing or multiplying digits."
+  },
+  {
+    "id": "MAT.IN.7",
+    "slug": "mat-in-7",
+    "name": "reverse integer with overflow",
+    "parent_id": "MAT.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "reverse integer with overflow",
+    "signals": [
+      "reverse integer with overflow"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow checks"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "reverse integer with overflow",
+    "short_title": "reverse integer with overflow",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 1028,
+    "summary": "Variant of reverse integer with overflow for recognizing and solving structured cases.",
+    "key_insight": "Peel digits with mod and div by 10.",
+    "when_not_to_use": "Guard against overflow when reversing or multiplying digits.",
+    "viz": "array",
+    "example_input": {
+      "note": "reverse integer with overflow"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of reverse integer with overflow as a focused rule that replaces guesswork with structure. Variant of reverse integer with overflow for recognizing and solving structured cases. Remember this rule while scanning clues: Peel digits with mod and div by 10. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard against overflow when reversing or multiplying digits."
+  },
+  {
+    "id": "MAT.CN",
+    "slug": "mat-cn",
+    "name": "Constructive and parity reasoning",
+    "parent_id": "MAT",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Constructive and parity reasoning",
+    "signals": [
+      "Constructive and parity reasoning"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Constructive and parity reasoning",
+    "short_title": "Constructive and parity reasoning",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8900,
+    "summary": "Prove or construct answers using invariants like parity and colouring.",
+    "key_insight": "Find what cannot change.",
+    "when_not_to_use": "Invariants prove impossibility fast, but construction still needs a rule.",
+    "viz": "grid",
+    "explain_md": "Think of Constructive and parity reasoning as a focused rule that replaces guesswork with structure. Prove or construct answers using invariants like parity and colouring. Remember this rule while scanning clues: Find what cannot change. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Invariants prove impossibility fast, but construction still needs a rule.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Constructive and parity reasoning"
+    }
+  },
+  {
+    "id": "MAT.CN.1",
+    "slug": "mat-cn-1",
+    "name": "invariants",
+    "parent_id": "MAT.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "invariants",
+    "signals": [
+      "invariants"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "invariants",
+    "short_title": "invariants",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8929,
+    "summary": "Variant of invariants for recognizing and solving structured cases.",
+    "key_insight": "Find what cannot change.",
+    "when_not_to_use": "Invariants prove impossibility fast, but construction still needs a rule.",
+    "viz": "grid",
+    "example_input": {
+      "note": "invariants"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of invariants as a focused rule that replaces guesswork with structure. Variant of invariants for recognizing and solving structured cases. Remember this rule while scanning clues: Find what cannot change. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Invariants prove impossibility fast, but construction still needs a rule."
+  },
+  {
+    "id": "MAT.CN.2",
+    "slug": "mat-cn-2",
+    "name": "coloring arguments",
+    "parent_id": "MAT.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "coloring arguments",
+    "signals": [
+      "coloring arguments"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "coloring arguments",
+    "short_title": "coloring arguments",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8930,
+    "summary": "Variant of coloring arguments for recognizing and solving structured cases.",
+    "key_insight": "Find what cannot change.",
+    "when_not_to_use": "Invariants prove impossibility fast, but construction still needs a rule.",
+    "viz": "grid",
+    "example_input": {
+      "note": "coloring arguments"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of coloring arguments as a focused rule that replaces guesswork with structure. Variant of coloring arguments for recognizing and solving structured cases. Remember this rule while scanning clues: Find what cannot change. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Invariants prove impossibility fast, but construction still needs a rule."
+  },
+  {
+    "id": "MAT.CN.3",
+    "slug": "mat-cn-3",
+    "name": "parity",
+    "parent_id": "MAT.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "parity",
+    "signals": [
+      "parity"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "parity",
+    "short_title": "parity",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8931,
+    "summary": "Variant of parity for recognizing and solving structured cases.",
+    "key_insight": "Find what cannot change.",
+    "when_not_to_use": "Invariants prove impossibility fast, but construction still needs a rule.",
+    "viz": "grid",
+    "example_input": {
+      "note": "parity"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of parity as a focused rule that replaces guesswork with structure. Variant of parity for recognizing and solving structured cases. Remember this rule while scanning clues: Find what cannot change. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Invariants prove impossibility fast, but construction still needs a rule."
+  },
+  {
+    "id": "MAT.CN.4",
+    "slug": "mat-cn-4",
+    "name": "pigeonhole",
+    "parent_id": "MAT.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "pigeonhole",
+    "signals": [
+      "pigeonhole"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "pigeonhole",
+    "short_title": "pigeonhole",
+    "see_also": [
+      "FND.PRF.5"
+    ],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8932,
+    "summary": "Variant of pigeonhole for recognizing and solving structured cases.",
+    "key_insight": "Find what cannot change.",
+    "when_not_to_use": "Invariants prove impossibility fast, but construction still needs a rule.",
+    "viz": "grid",
+    "example_input": {
+      "note": "pigeonhole"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of pigeonhole as a focused rule that replaces guesswork with structure. Variant of pigeonhole for recognizing and solving structured cases. Remember this rule while scanning clues: Find what cannot change. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Invariants prove impossibility fast, but construction still needs a rule."
+  },
+  {
+    "id": "MAT.CN.5",
+    "slug": "mat-cn-5",
+    "name": "extremal principle",
+    "parent_id": "MAT.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "extremal principle",
+    "signals": [
+      "extremal principle"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "extremal principle",
+    "short_title": "extremal principle",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8933,
+    "summary": "Variant of extremal principle for recognizing and solving structured cases.",
+    "key_insight": "Find what cannot change.",
+    "when_not_to_use": "Invariants prove impossibility fast, but construction still needs a rule.",
+    "viz": "grid",
+    "example_input": {
+      "note": "extremal principle"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of extremal principle as a focused rule that replaces guesswork with structure. Variant of extremal principle for recognizing and solving structured cases. Remember this rule while scanning clues: Find what cannot change. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Invariants prove impossibility fast, but construction still needs a rule."
+  }
+]

@@ -1,0 +1,5071 @@
+[
+  {
+    "id": "DP",
+    "slug": "dp",
+    "name": "Dynamic programming",
+    "parent_id": null,
+    "kind": "domain",
+    "track": "core",
+    "active": true,
+    "definition": "Dynamic programming",
+    "signals": [
+      "Dynamic programming"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "legacy_name": "Dynamic programming",
+    "short_title": "Dynamic programming",
+    "see_also": [],
+    "summary": "Domain grouping for dynamic programming.",
+    "explain_md": "Think of Dynamic programming as a focused rule that replaces guesswork with structure. Domain grouping for dynamic programming. Remember this rule while scanning clues: Use the numbered roadmap stages to move from easy to hard. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid studying an entire domain flat; follow stage order.",
+    "key_insight": "Follow roadmap stages from easy to hard.",
+    "when_not_to_use": "Do not tackle Pro patterns before Basic and Core prerequisites.",
+    "viz": "concept",
+    "animation_level": "C"
+  },
+  {
+    "id": "DP.LN",
+    "slug": "dp-ln",
+    "name": "Linear / 1D",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Linear / 1D",
+    "signals": [
+      "Linear / 1D"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Linear / 1D",
+    "short_title": "Linear / 1D",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4100,
+    "summary": "Build the answer for position i from a few earlier positions.",
+    "key_insight": "The last decision depends on earlier answers.",
+    "when_not_to_use": "If greedy safely picks the best step without looking back, skip the DP table.",
+    "viz": "dp_table",
+    "explain_md": "Think of Linear / 1D as a focused rule that replaces guesswork with structure. Build the answer for position i from a few earlier positions. Remember this rule while scanning clues: The last decision depends on earlier answers. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If greedy safely picks the best step without looking back, skip the DP table.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Linear / 1D"
+    }
+  },
+  {
+    "id": "DP.LN.1",
+    "slug": "dp-ln-1",
+    "name": "Fibonacci-style",
+    "parent_id": "DP.LN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Fibonacci-style",
+    "signals": [
+      "Fibonacci-style"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "circular constraint needs two runs (213)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "70",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "509",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "746",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Fibonacci-style",
+    "short_title": "Fibonacci-style",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4187,
+    "summary": "Variant of fibonacci-style for recognizing and solving structured cases.",
+    "key_insight": "The last decision depends on earlier answers.",
+    "when_not_to_use": "If greedy safely picks the best step without looking back, skip the DP table.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "Fibonacci-style"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Fibonacci-style as a focused rule that replaces guesswork with structure. Variant of fibonacci-style for recognizing and solving structured cases. Remember this rule while scanning clues: The last decision depends on earlier answers. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If greedy safely picks the best step without looking back, skip the DP table."
+  },
+  {
+    "id": "DP.LN.2",
+    "slug": "dp-ln-2",
+    "name": "house robber family",
+    "parent_id": "DP.LN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "house robber family",
+    "signals": [
+      "house robber family"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "circular constraint needs two runs (213)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "198",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "213",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "740",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "house robber family",
+    "short_title": "house robber family",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4188,
+    "summary": "Variant of house robber family for recognizing and solving structured cases.",
+    "key_insight": "The last decision depends on earlier answers.",
+    "when_not_to_use": "If greedy safely picks the best step without looking back, skip the DP table.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "house robber family"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of house robber family as a focused rule that replaces guesswork with structure. Variant of house robber family for recognizing and solving structured cases. Remember this rule while scanning clues: The last decision depends on earlier answers. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If greedy safely picks the best step without looking back, skip the DP table."
+  },
+  {
+    "id": "DP.LN.3",
+    "slug": "dp-ln-3",
+    "name": "decode ways / counting strings",
+    "parent_id": "DP.LN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "decode ways / counting strings",
+    "signals": [
+      "decode ways / counting strings"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "circular constraint needs two runs (213)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "91",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "decode ways / counting strings",
+    "short_title": "decode ways / counting strings",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4189,
+    "summary": "Variant of decode ways / counting strings for recognizing and solving structured cases.",
+    "key_insight": "The last decision depends on earlier answers.",
+    "when_not_to_use": "If greedy safely picks the best step without looking back, skip the DP table.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "decode ways / counting strings"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of decode ways / counting strings as a focused rule that replaces guesswork with structure. Variant of decode ways / counting strings for recognizing and solving structured cases. Remember this rule while scanning clues: The last decision depends on earlier answers. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If greedy safely picks the best step without looking back, skip the DP table."
+  },
+  {
+    "id": "DP.LN.4",
+    "slug": "dp-ln-4",
+    "name": "word break and partition feasibility",
+    "parent_id": "DP.LN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "word break and partition feasibility",
+    "signals": [
+      "word break and partition feasibility"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "circular constraint needs two runs (213)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "139",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "word break and partition feasibility",
+    "short_title": "word break and partition feasibility",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4190,
+    "summary": "Variant of word break and partition feasibility for recognizing and solving structured cases.",
+    "key_insight": "The last decision depends on earlier answers.",
+    "when_not_to_use": "If greedy safely picks the best step without looking back, skip the DP table.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "word break and partition feasibility"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of word break and partition feasibility as a focused rule that replaces guesswork with structure. Variant of word break and partition feasibility for recognizing and solving structured cases. Remember this rule while scanning clues: The last decision depends on earlier answers. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If greedy safely picks the best step without looking back, skip the DP table."
+  },
+  {
+    "id": "DP.LN.5",
+    "slug": "dp-ln-5",
+    "name": "max product / sign-tracking",
+    "parent_id": "DP.LN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "max product / sign-tracking",
+    "signals": [
+      "max product / sign-tracking"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "circular constraint needs two runs (213)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "152",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "max product / sign-tracking",
+    "short_title": "max product / sign-tracking",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4191,
+    "summary": "Variant of max product / sign-tracking for recognizing and solving structured cases.",
+    "key_insight": "The last decision depends on earlier answers.",
+    "when_not_to_use": "If greedy safely picks the best step without looking back, skip the DP table.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "max product / sign-tracking"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of max product / sign-tracking as a focused rule that replaces guesswork with structure. Variant of max product / sign-tracking for recognizing and solving structured cases. Remember this rule while scanning clues: The last decision depends on earlier answers. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If greedy safely picks the best step without looking back, skip the DP table."
+  },
+  {
+    "id": "DP.LN.6",
+    "slug": "dp-ln-6",
+    "name": "integer break, ugly numbers",
+    "parent_id": "DP.LN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "integer break, ugly numbers",
+    "signals": [
+      "integer break, ugly numbers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "circular constraint needs two runs (213)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "264",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "343",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "integer break, ugly numbers",
+    "short_title": "integer break, ugly numbers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4192,
+    "summary": "Variant of integer break, ugly numbers for recognizing and solving structured cases.",
+    "key_insight": "The last decision depends on earlier answers.",
+    "when_not_to_use": "If greedy safely picks the best step without looking back, skip the DP table.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "integer break, ugly numbers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of integer break, ugly numbers as a focused rule that replaces guesswork with structure. Variant of integer break, ugly numbers for recognizing and solving structured cases. Remember this rule while scanning clues: The last decision depends on earlier answers. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If greedy safely picks the best step without looking back, skip the DP table."
+  },
+  {
+    "id": "DP.LN.7",
+    "slug": "dp-ln-7",
+    "name": "min-cost with k-step jumps",
+    "parent_id": "DP.LN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "min-cost with k-step jumps",
+    "signals": [
+      "min-cost with k-step jumps"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "circular constraint needs two runs (213)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1696",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "min-cost with k-step jumps",
+    "short_title": "min-cost with k-step jumps",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4193,
+    "summary": "Variant of min-cost with k-step jumps for recognizing and solving structured cases.",
+    "key_insight": "The last decision depends on earlier answers.",
+    "when_not_to_use": "If greedy safely picks the best step without looking back, skip the DP table.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "min-cost with k-step jumps"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of min-cost with k-step jumps as a focused rule that replaces guesswork with structure. Variant of min-cost with k-step jumps for recognizing and solving structured cases. Remember this rule while scanning clues: The last decision depends on earlier answers. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If greedy safely picks the best step without looking back, skip the DP table."
+  },
+  {
+    "id": "DP.GD",
+    "slug": "dp-gd",
+    "name": "Grid / 2D path",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Grid / 2D path",
+    "signals": [
+      "Grid / 2D path"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Grid / 2D path",
+    "short_title": "Grid / 2D path",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4200,
+    "summary": "Count or optimize paths across a grid from neighbouring cells.",
+    "key_insight": "Each cell depends on two neighbours.",
+    "when_not_to_use": "If movement can go in all four directions with cycles, use BFS or Dijkstra.",
+    "viz": "dp_table",
+    "explain_md": "Think of Grid / 2D path as a focused rule that replaces guesswork with structure. Count or optimize paths across a grid from neighbouring cells. Remember this rule while scanning clues: Each cell depends on two neighbours. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If movement can go in all four directions with cycles, use BFS or Dijkstra.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Grid / 2D path"
+    }
+  },
+  {
+    "id": "DP.GD.1",
+    "slug": "dp-gd-1",
+    "name": "unique paths and obstacles",
+    "parent_id": "DP.GD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "unique paths and obstacles",
+    "signals": [
+      "unique paths and obstacles"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "direction of iteration (reverse for 174)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "62",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "63",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "unique paths and obstacles",
+    "short_title": "unique paths and obstacles",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4294,
+    "summary": "Variant of unique paths and obstacles for recognizing and solving structured cases.",
+    "key_insight": "Each cell depends on two neighbours.",
+    "when_not_to_use": "If movement can go in all four directions with cycles, use BFS or Dijkstra.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "unique paths and obstacles"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of unique paths and obstacles as a focused rule that replaces guesswork with structure. Variant of unique paths and obstacles for recognizing and solving structured cases. Remember this rule while scanning clues: Each cell depends on two neighbours. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If movement can go in all four directions with cycles, use BFS or Dijkstra."
+  },
+  {
+    "id": "DP.GD.2",
+    "slug": "dp-gd-2",
+    "name": "min path sum, triangle",
+    "parent_id": "DP.GD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "min path sum, triangle",
+    "signals": [
+      "min path sum, triangle"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "direction of iteration (reverse for 174)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "64",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "120",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "min path sum, triangle",
+    "short_title": "min path sum, triangle",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4295,
+    "summary": "Variant of min path sum, triangle for recognizing and solving structured cases.",
+    "key_insight": "Each cell depends on two neighbours.",
+    "when_not_to_use": "If movement can go in all four directions with cycles, use BFS or Dijkstra.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "min path sum, triangle"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of min path sum, triangle as a focused rule that replaces guesswork with structure. Variant of min path sum, triangle for recognizing and solving structured cases. Remember this rule while scanning clues: Each cell depends on two neighbours. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If movement can go in all four directions with cycles, use BFS or Dijkstra."
+  },
+  {
+    "id": "DP.GD.3",
+    "slug": "dp-gd-3",
+    "name": "maximal square/rectangle",
+    "parent_id": "DP.GD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "maximal square/rectangle",
+    "signals": [
+      "maximal square/rectangle"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "direction of iteration (reverse for 174)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "85",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "221",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "maximal square/rectangle",
+    "short_title": "maximal square/rectangle",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4296,
+    "summary": "Variant of maximal square/rectangle for recognizing and solving structured cases.",
+    "key_insight": "Each cell depends on two neighbours.",
+    "when_not_to_use": "If movement can go in all four directions with cycles, use BFS or Dijkstra.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "maximal square/rectangle"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of maximal square/rectangle as a focused rule that replaces guesswork with structure. Variant of maximal square/rectangle for recognizing and solving structured cases. Remember this rule while scanning clues: Each cell depends on two neighbours. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If movement can go in all four directions with cycles, use BFS or Dijkstra."
+  },
+  {
+    "id": "DP.GD.4",
+    "slug": "dp-gd-4",
+    "name": "dungeon game (reverse DP, LC 174)",
+    "parent_id": "DP.GD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "dungeon game (reverse DP, LC 174)",
+    "signals": [
+      "dungeon game (reverse DP, LC 174)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "direction of iteration (reverse for 174)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "174",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "dungeon game (reverse DP, LC 174)",
+    "short_title": "Dungeon game (reverse DP)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4297,
+    "summary": "Variant of dungeon game (reverse dp) for recognizing and solving structured cases.",
+    "key_insight": "Each cell depends on two neighbours.",
+    "when_not_to_use": "If movement can go in all four directions with cycles, use BFS or Dijkstra.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "Dungeon game (reverse DP)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Dungeon game (reverse DP) as a focused rule that replaces guesswork with structure. Variant of dungeon game (reverse dp) for recognizing and solving structured cases. Remember this rule while scanning clues: Each cell depends on two neighbours. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If movement can go in all four directions with cycles, use BFS or Dijkstra."
+  },
+  {
+    "id": "DP.GD.5",
+    "slug": "dp-gd-5",
+    "name": "two-walker DP",
+    "parent_id": "DP.GD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "two-walker DP",
+    "signals": [
+      "two-walker DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "direction of iteration (reverse for 174)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "741",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "two-walker DP",
+    "short_title": "two-walker DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4298,
+    "summary": "Variant of two-walker dp for recognizing and solving structured cases.",
+    "key_insight": "Each cell depends on two neighbours.",
+    "when_not_to_use": "If movement can go in all four directions with cycles, use BFS or Dijkstra.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "two-walker DP"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of two-walker DP as a focused rule that replaces guesswork with structure. Variant of two-walker dp for recognizing and solving structured cases. Remember this rule while scanning clues: Each cell depends on two neighbours. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If movement can go in all four directions with cycles, use BFS or Dijkstra."
+  },
+  {
+    "id": "DP.GD.6",
+    "slug": "dp-gd-6",
+    "name": "falling path",
+    "parent_id": "DP.GD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "falling path",
+    "signals": [
+      "falling path"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "direction of iteration (reverse for 174)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "931",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "falling path",
+    "short_title": "falling path",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4200,
+    "summary": "Variant of falling path for recognizing and solving structured cases.",
+    "key_insight": "Each cell depends on two neighbours.",
+    "when_not_to_use": "If movement can go in all four directions with cycles, use BFS or Dijkstra.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "falling path"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of falling path as a focused rule that replaces guesswork with structure. Variant of falling path for recognizing and solving structured cases. Remember this rule while scanning clues: Each cell depends on two neighbours. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If movement can go in all four directions with cycles, use BFS or Dijkstra."
+  },
+  {
+    "id": "DP.KN",
+    "slug": "dp-kn",
+    "name": "Knapsack family",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Knapsack family",
+    "signals": [
+      "Knapsack family"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Knapsack family",
+    "short_title": "Knapsack family",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4300,
+    "summary": "Decide item by item whether to take it, tracking best value per capacity.",
+    "key_insight": "State is items considered and capacity left.",
+    "when_not_to_use": "If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "viz": "dp_table",
+    "explain_md": "Think of Knapsack family as a focused rule that replaces guesswork with structure. Decide item by item whether to take it, tracking best value per capacity. Remember this rule while scanning clues: State is items considered and capacity left. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Knapsack family"
+    }
+  },
+  {
+    "id": "DP.KN.1",
+    "slug": "dp-kn-1",
+    "name": "0/1 knapsack",
+    "parent_id": "DP.KN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "0/1 knapsack",
+    "signals": [
+      "0/1 knapsack"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "loop order decides combinations vs permutations (518 vs 377); iterate capacity downward for 0/1 in 1D"
+    ],
+    "canonical": [
+      {
+        "source": "cses",
+        "source_id": "1158",
+        "title": "Book Shop",
+        "url": "https://cses.fi/problemset/task/1158/",
+        "verified": true
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "0/1 knapsack",
+    "short_title": "0/1 knapsack",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4301,
+    "summary": "Variant of 0/1 knapsack for recognizing and solving structured cases.",
+    "key_insight": "State is items considered and capacity left.",
+    "when_not_to_use": "If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "0/1 knapsack"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of 0/1 knapsack as a focused rule that replaces guesswork with structure. Variant of 0/1 knapsack for recognizing and solving structured cases. Remember this rule while scanning clues: State is items considered and capacity left. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If capacity reaches 10^9, the capacity-indexed table is too big."
+  },
+  {
+    "id": "DP.KN.2",
+    "slug": "dp-kn-2",
+    "name": "subset sum and partition equal",
+    "parent_id": "DP.KN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "subset sum and partition equal",
+    "signals": [
+      "subset sum and partition equal"
+    ],
+    "aliases": [
+      "sum of subset",
+      "sum of subsets",
+      "equal subset partition"
+    ],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "loop order decides combinations vs permutations (518 vs 377); iterate capacity downward for 0/1 in 1D"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "416",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "subset sum and partition equal",
+    "short_title": "subset sum and partition equal",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4302,
+    "summary": "Variant of subset sum and partition equal for recognizing and solving structured cases.",
+    "key_insight": "State is items considered and capacity left.",
+    "when_not_to_use": "If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "subset sum and partition equal"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of subset sum and partition equal as a focused rule that replaces guesswork with structure. Variant of subset sum and partition equal for recognizing and solving structured cases. Remember this rule while scanning clues: State is items considered and capacity left. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If capacity reaches 10^9, the capacity-indexed table is too big."
+  },
+  {
+    "id": "DP.KN.3",
+    "slug": "dp-kn-3",
+    "name": "target sum",
+    "parent_id": "DP.KN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "target sum",
+    "signals": [
+      "target sum"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "loop order decides combinations vs permutations (518 vs 377); iterate capacity downward for 0/1 in 1D"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "494",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "target sum",
+    "short_title": "target sum",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4303,
+    "summary": "Variant of target sum for recognizing and solving structured cases.",
+    "key_insight": "State is items considered and capacity left.",
+    "when_not_to_use": "If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "target sum"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of target sum as a focused rule that replaces guesswork with structure. Variant of target sum for recognizing and solving structured cases. Remember this rule while scanning clues: State is items considered and capacity left. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If capacity reaches 10^9, the capacity-indexed table is too big."
+  },
+  {
+    "id": "DP.KN.4",
+    "slug": "dp-kn-4",
+    "name": "unbounded / coin change min",
+    "parent_id": "DP.KN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "unbounded / coin change min",
+    "signals": [
+      "unbounded / coin change min"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "loop order decides combinations vs permutations (518 vs 377); iterate capacity downward for 0/1 in 1D"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "322",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "unbounded / coin change min",
+    "short_title": "unbounded / coin change min",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4304,
+    "summary": "Variant of unbounded / coin change min for recognizing and solving structured cases.",
+    "key_insight": "State is items considered and capacity left.",
+    "when_not_to_use": "If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "unbounded / coin change min"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of unbounded / coin change min as a focused rule that replaces guesswork with structure. Variant of unbounded / coin change min for recognizing and solving structured cases. Remember this rule while scanning clues: State is items considered and capacity left. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If capacity reaches 10^9, the capacity-indexed table is too big."
+  },
+  {
+    "id": "DP.KN.5",
+    "slug": "dp-kn-5",
+    "name": "coin change ways",
+    "parent_id": "DP.KN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "coin change ways",
+    "signals": [
+      "coin change ways"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "loop order decides combinations vs permutations (518 vs 377); iterate capacity downward for 0/1 in 1D"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "518",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "coin change ways",
+    "short_title": "coin change ways",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4305,
+    "summary": "Variant of coin change ways for recognizing and solving structured cases.",
+    "key_insight": "State is items considered and capacity left.",
+    "when_not_to_use": "If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "coin change ways"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of coin change ways as a focused rule that replaces guesswork with structure. Variant of coin change ways for recognizing and solving structured cases. Remember this rule while scanning clues: State is items considered and capacity left. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If capacity reaches 10^9, the capacity-indexed table is too big."
+  },
+  {
+    "id": "DP.KN.6",
+    "slug": "dp-kn-6",
+    "name": "combination sum IV order matters",
+    "parent_id": "DP.KN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "combination sum IV order matters",
+    "signals": [
+      "combination sum IV order matters"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "loop order decides combinations vs permutations (518 vs 377); iterate capacity downward for 0/1 in 1D"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "377",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "combination sum IV order matters",
+    "short_title": "combination sum IV order matters",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4306,
+    "summary": "Variant of combination sum iv order matters for recognizing and solving structured cases.",
+    "key_insight": "State is items considered and capacity left.",
+    "when_not_to_use": "If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "combination sum IV order matters"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of combination sum IV order matters as a focused rule that replaces guesswork with structure. Variant of combination sum iv order matters for recognizing and solving structured cases. Remember this rule while scanning clues: State is items considered and capacity left. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If capacity reaches 10^9, the capacity-indexed table is too big."
+  },
+  {
+    "id": "DP.KN.7",
+    "slug": "dp-kn-7",
+    "name": "multi-dimension",
+    "parent_id": "DP.KN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "multi-dimension",
+    "signals": [
+      "multi-dimension"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "loop order decides combinations vs permutations (518 vs 377); iterate capacity downward for 0/1 in 1D"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "474",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "multi-dimension",
+    "short_title": "multi-dimension",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4307,
+    "summary": "Variant of multi-dimension for recognizing and solving structured cases.",
+    "key_insight": "State is items considered and capacity left.",
+    "when_not_to_use": "If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "multi-dimension"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of multi-dimension as a focused rule that replaces guesswork with structure. Variant of multi-dimension for recognizing and solving structured cases. Remember this rule while scanning clues: State is items considered and capacity left. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If capacity reaches 10^9, the capacity-indexed table is too big."
+  },
+  {
+    "id": "DP.KN.8",
+    "slug": "dp-kn-8",
+    "name": "bounded knapsack with binary splitting",
+    "parent_id": "DP.KN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "bounded knapsack with binary splitting",
+    "signals": [
+      "bounded knapsack with binary splitting"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "loop order decides combinations vs permutations (518 vs 377); iterate capacity downward for 0/1 in 1D"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "bounded knapsack with binary splitting",
+    "short_title": "bounded knapsack with binary splitting",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4308,
+    "summary": "Variant of bounded knapsack with binary splitting for recognizing and solving structured cases.",
+    "key_insight": "State is items considered and capacity left.",
+    "when_not_to_use": "If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "bounded knapsack with binary splitting"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of bounded knapsack with binary splitting as a focused rule that replaces guesswork with structure. Variant of bounded knapsack with binary splitting for recognizing and solving structured cases. Remember this rule while scanning clues: State is items considered and capacity left. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If capacity reaches 10^9, the capacity-indexed table is too big."
+  },
+  {
+    "id": "DP.KN.9",
+    "slug": "dp-kn-9",
+    "name": "group knapsack",
+    "parent_id": "DP.KN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "group knapsack",
+    "signals": [
+      "group knapsack"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "loop order decides combinations vs permutations (518 vs 377); iterate capacity downward for 0/1 in 1D"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "group knapsack",
+    "short_title": "group knapsack",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4309,
+    "summary": "Variant of group knapsack for recognizing and solving structured cases.",
+    "key_insight": "State is items considered and capacity left.",
+    "when_not_to_use": "If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "group knapsack"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of group knapsack as a focused rule that replaces guesswork with structure. Variant of group knapsack for recognizing and solving structured cases. Remember this rule while scanning clues: State is items considered and capacity left. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If capacity reaches 10^9, the capacity-indexed table is too big."
+  },
+  {
+    "id": "DP.KN.10",
+    "slug": "dp-kn-10",
+    "name": "perfect squares",
+    "parent_id": "DP.KN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "perfect squares",
+    "signals": [
+      "perfect squares"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "loop order decides combinations vs permutations (518 vs 377); iterate capacity downward for 0/1 in 1D"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "279",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "perfect squares",
+    "short_title": "perfect squares",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4310,
+    "summary": "Variant of perfect squares for recognizing and solving structured cases.",
+    "key_insight": "State is items considered and capacity left.",
+    "when_not_to_use": "If capacity reaches 10^9, the capacity-indexed table is too big.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "perfect squares"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of perfect squares as a focused rule that replaces guesswork with structure. Variant of perfect squares for recognizing and solving structured cases. Remember this rule while scanning clues: State is items considered and capacity left. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If capacity reaches 10^9, the capacity-indexed table is too big."
+  },
+  {
+    "id": "DP.SQ",
+    "slug": "dp-sq",
+    "name": "Two-sequence DP",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Two-sequence DP",
+    "signals": [
+      "Two-sequence DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Two-sequence DP",
+    "short_title": "Two-sequence DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4400,
+    "summary": "Compare two sequences using a table built from smaller prefixes.",
+    "key_insight": "A match uses the diagonal; mismatch uses the best neighbour.",
+    "when_not_to_use": "When only exact substring search is needed, KMP or rolling hash is linear.",
+    "viz": "dp_table",
+    "explain_md": "Think of Two-sequence DP as a focused rule that replaces guesswork with structure. Compare two sequences using a table built from smaller prefixes. Remember this rule while scanning clues: A match uses the diagonal; mismatch uses the best neighbour. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When only exact substring search is needed, KMP or rolling hash is linear.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Two-sequence DP"
+    }
+  },
+  {
+    "id": "DP.SQ.1",
+    "slug": "dp-sq-1",
+    "name": "LCS",
+    "parent_id": "DP.SQ",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "LCS",
+    "signals": [
+      "LCS"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "base rows for empty strings"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1143",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "LCS",
+    "short_title": "LCS",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4411,
+    "summary": "Variant of lcs for recognizing and solving structured cases.",
+    "key_insight": "A match uses the diagonal; mismatch uses the best neighbour.",
+    "when_not_to_use": "When only exact substring search is needed, KMP or rolling hash is linear.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "LCS"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of LCS as a focused rule that replaces guesswork with structure. Variant of lcs for recognizing and solving structured cases. Remember this rule while scanning clues: A match uses the diagonal; mismatch uses the best neighbour. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When only exact substring search is needed, KMP or rolling hash is linear."
+  },
+  {
+    "id": "DP.SQ.2",
+    "slug": "dp-sq-2",
+    "name": "edit distance",
+    "parent_id": "DP.SQ",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "edit distance",
+    "signals": [
+      "edit distance"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "base rows for empty strings"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "72",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "edit distance",
+    "short_title": "edit distance",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4412,
+    "summary": "Variant of edit distance for recognizing and solving structured cases.",
+    "key_insight": "A match uses the diagonal; mismatch uses the best neighbour.",
+    "when_not_to_use": "When only exact substring search is needed, KMP or rolling hash is linear.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "edit distance"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of edit distance as a focused rule that replaces guesswork with structure. Variant of edit distance for recognizing and solving structured cases. Remember this rule while scanning clues: A match uses the diagonal; mismatch uses the best neighbour. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When only exact substring search is needed, KMP or rolling hash is linear."
+  },
+  {
+    "id": "DP.SQ.3",
+    "slug": "dp-sq-3",
+    "name": "distinct subsequences",
+    "parent_id": "DP.SQ",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "distinct subsequences",
+    "signals": [
+      "distinct subsequences"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "base rows for empty strings"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "115",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "distinct subsequences",
+    "short_title": "distinct subsequences",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4413,
+    "summary": "Variant of distinct subsequences for recognizing and solving structured cases.",
+    "key_insight": "A match uses the diagonal; mismatch uses the best neighbour.",
+    "when_not_to_use": "When only exact substring search is needed, KMP or rolling hash is linear.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "distinct subsequences"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of distinct subsequences as a focused rule that replaces guesswork with structure. Variant of distinct subsequences for recognizing and solving structured cases. Remember this rule while scanning clues: A match uses the diagonal; mismatch uses the best neighbour. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When only exact substring search is needed, KMP or rolling hash is linear."
+  },
+  {
+    "id": "DP.SQ.4",
+    "slug": "dp-sq-4",
+    "name": "interleaving strings",
+    "parent_id": "DP.SQ",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "interleaving strings",
+    "signals": [
+      "interleaving strings"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "base rows for empty strings"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "97",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "interleaving strings",
+    "short_title": "interleaving strings",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4414,
+    "summary": "Variant of interleaving strings for recognizing and solving structured cases.",
+    "key_insight": "A match uses the diagonal; mismatch uses the best neighbour.",
+    "when_not_to_use": "When only exact substring search is needed, KMP or rolling hash is linear.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "interleaving strings"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of interleaving strings as a focused rule that replaces guesswork with structure. Variant of interleaving strings for recognizing and solving structured cases. Remember this rule while scanning clues: A match uses the diagonal; mismatch uses the best neighbour. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When only exact substring search is needed, KMP or rolling hash is linear."
+  },
+  {
+    "id": "DP.SQ.5",
+    "slug": "dp-sq-5",
+    "name": "regex / wildcard matching",
+    "parent_id": "DP.SQ",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "regex / wildcard matching",
+    "signals": [
+      "regex / wildcard matching"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "base rows for empty strings"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "10",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "44",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "regex / wildcard matching",
+    "short_title": "regex / wildcard matching",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4415,
+    "summary": "Variant of regex / wildcard matching for recognizing and solving structured cases.",
+    "key_insight": "A match uses the diagonal; mismatch uses the best neighbour.",
+    "when_not_to_use": "When only exact substring search is needed, KMP or rolling hash is linear.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "regex / wildcard matching"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of regex / wildcard matching as a focused rule that replaces guesswork with structure. Variant of regex / wildcard matching for recognizing and solving structured cases. Remember this rule while scanning clues: A match uses the diagonal; mismatch uses the best neighbour. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When only exact substring search is needed, KMP or rolling hash is linear."
+  },
+  {
+    "id": "DP.SQ.6",
+    "slug": "dp-sq-6",
+    "name": "shortest common supersequence",
+    "parent_id": "DP.SQ",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "shortest common supersequence",
+    "signals": [
+      "shortest common supersequence"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "base rows for empty strings"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "shortest common supersequence",
+    "short_title": "shortest common supersequence",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4416,
+    "summary": "Variant of shortest common supersequence for recognizing and solving structured cases.",
+    "key_insight": "A match uses the diagonal; mismatch uses the best neighbour.",
+    "when_not_to_use": "When only exact substring search is needed, KMP or rolling hash is linear.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "shortest common supersequence"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of shortest common supersequence as a focused rule that replaces guesswork with structure. Variant of shortest common supersequence for recognizing and solving structured cases. Remember this rule while scanning clues: A match uses the diagonal; mismatch uses the best neighbour. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When only exact substring search is needed, KMP or rolling hash is linear."
+  },
+  {
+    "id": "DP.SQ.7",
+    "slug": "dp-sq-7",
+    "name": "delete operations",
+    "parent_id": "DP.SQ",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "delete operations",
+    "signals": [
+      "delete operations"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "base rows for empty strings"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "583",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "delete operations",
+    "short_title": "delete operations",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4417,
+    "summary": "Variant of delete operations for recognizing and solving structured cases.",
+    "key_insight": "A match uses the diagonal; mismatch uses the best neighbour.",
+    "when_not_to_use": "When only exact substring search is needed, KMP or rolling hash is linear.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "delete operations"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of delete operations as a focused rule that replaces guesswork with structure. Variant of delete operations for recognizing and solving structured cases. Remember this rule while scanning clues: A match uses the diagonal; mismatch uses the best neighbour. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When only exact substring search is needed, KMP or rolling hash is linear."
+  },
+  {
+    "id": "DP.LS",
+    "slug": "dp-ls",
+    "name": "Longest increasing subsequence",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Longest increasing subsequence",
+    "signals": [
+      "Longest increasing subsequence"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Longest increasing subsequence",
+    "short_title": "Longest increasing subsequence",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4500,
+    "summary": "Track the best increasing chain ending at each element.",
+    "key_insight": "Each element extends the best earlier smaller one.",
+    "when_not_to_use": "For O(n log n) length only, use patience sorting tails with binary search.",
+    "viz": "array",
+    "explain_md": "Think of Longest increasing subsequence as a focused rule that replaces guesswork with structure. Track the best increasing chain ending at each element. Remember this rule while scanning clues: Each element extends the best earlier smaller one. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For O(n log n) length only, use patience sorting tails with binary search.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Longest increasing subsequence"
+    }
+  },
+  {
+    "id": "DP.LS.1",
+    "slug": "dp-ls-1",
+    "name": "O(n^2) LIS",
+    "parent_id": "DP.LS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "O(n^2) LIS",
+    "signals": [
+      "O(n^2) LIS"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sort tie-break for 354 (descending second key)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "300",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "O(n^2) LIS",
+    "short_title": "O(n^2) LIS",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4518,
+    "summary": "Variant of o(n^2) lis for recognizing and solving structured cases.",
+    "key_insight": "Each element extends the best earlier smaller one.",
+    "when_not_to_use": "For O(n log n) length only, use patience sorting tails with binary search.",
+    "viz": "array",
+    "example_input": {
+      "note": "O(n^2) LIS"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of O(n^2) LIS as a focused rule that replaces guesswork with structure. Variant of o(n^2) lis for recognizing and solving structured cases. Remember this rule while scanning clues: Each element extends the best earlier smaller one. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For O(n log n) length only, use patience sorting tails with binary search."
+  },
+  {
+    "id": "DP.LS.2",
+    "slug": "dp-ls-2",
+    "name": "O(n log n) with patience tails",
+    "parent_id": "DP.LS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "O(n log n) with patience tails",
+    "signals": [
+      "O(n log n) with patience tails"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sort tie-break for 354 (descending second key)"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "O(n log n) with patience tails",
+    "short_title": "O(n log n) with patience tails",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4519,
+    "summary": "Variant of o(n log n) with patience tails for recognizing and solving structured cases.",
+    "key_insight": "Each element extends the best earlier smaller one.",
+    "when_not_to_use": "For O(n log n) length only, use patience sorting tails with binary search.",
+    "viz": "array",
+    "example_input": {
+      "note": "O(n log n) with patience tails"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of O(n log n) with patience tails as a focused rule that replaces guesswork with structure. Variant of o(n log n) with patience tails for recognizing and solving structured cases. Remember this rule while scanning clues: Each element extends the best earlier smaller one. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For O(n log n) length only, use patience sorting tails with binary search."
+  },
+  {
+    "id": "DP.LS.3",
+    "slug": "dp-ls-3",
+    "name": "count LIS",
+    "parent_id": "DP.LS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "count LIS",
+    "signals": [
+      "count LIS"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sort tie-break for 354 (descending second key)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "673",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "count LIS",
+    "short_title": "count LIS",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4520,
+    "summary": "Variant of count lis for recognizing and solving structured cases.",
+    "key_insight": "Each element extends the best earlier smaller one.",
+    "when_not_to_use": "For O(n log n) length only, use patience sorting tails with binary search.",
+    "viz": "array",
+    "example_input": {
+      "note": "count LIS"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of count LIS as a focused rule that replaces guesswork with structure. Variant of count lis for recognizing and solving structured cases. Remember this rule while scanning clues: Each element extends the best earlier smaller one. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For O(n log n) length only, use patience sorting tails with binary search."
+  },
+  {
+    "id": "DP.LS.4",
+    "slug": "dp-ls-4",
+    "name": "Russian doll",
+    "parent_id": "DP.LS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Russian doll",
+    "signals": [
+      "Russian doll"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sort tie-break for 354 (descending second key)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "354",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Russian doll",
+    "short_title": "Russian doll",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4521,
+    "summary": "Variant of russian doll for recognizing and solving structured cases.",
+    "key_insight": "Each element extends the best earlier smaller one.",
+    "when_not_to_use": "For O(n log n) length only, use patience sorting tails with binary search.",
+    "viz": "array",
+    "example_input": {
+      "note": "Russian doll"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Russian doll as a focused rule that replaces guesswork with structure. Variant of russian doll for recognizing and solving structured cases. Remember this rule while scanning clues: Each element extends the best earlier smaller one. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For O(n log n) length only, use patience sorting tails with binary search."
+  },
+  {
+    "id": "DP.LS.5",
+    "slug": "dp-ls-5",
+    "name": "largest divisible subset",
+    "parent_id": "DP.LS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "largest divisible subset",
+    "signals": [
+      "largest divisible subset"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sort tie-break for 354 (descending second key)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "368",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "largest divisible subset",
+    "short_title": "largest divisible subset",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4522,
+    "summary": "Variant of largest divisible subset for recognizing and solving structured cases.",
+    "key_insight": "Each element extends the best earlier smaller one.",
+    "when_not_to_use": "For O(n log n) length only, use patience sorting tails with binary search.",
+    "viz": "array",
+    "example_input": {
+      "note": "largest divisible subset"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of largest divisible subset as a focused rule that replaces guesswork with structure. Variant of largest divisible subset for recognizing and solving structured cases. Remember this rule while scanning clues: Each element extends the best earlier smaller one. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For O(n log n) length only, use patience sorting tails with binary search."
+  },
+  {
+    "id": "DP.LS.6",
+    "slug": "dp-ls-6",
+    "name": "bitonic and LIS with data structure",
+    "parent_id": "DP.LS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "bitonic and LIS with data structure",
+    "signals": [
+      "bitonic and LIS with data structure"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sort tie-break for 354 (descending second key)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "2407",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "bitonic and LIS with data structure",
+    "short_title": "bitonic and LIS with data structure",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4523,
+    "summary": "Variant of bitonic and lis with data structure for recognizing and solving structured cases.",
+    "key_insight": "Each element extends the best earlier smaller one.",
+    "when_not_to_use": "For O(n log n) length only, use patience sorting tails with binary search.",
+    "viz": "array",
+    "example_input": {
+      "note": "bitonic and LIS with data structure"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of bitonic and LIS with data structure as a focused rule that replaces guesswork with structure. Variant of bitonic and lis with data structure for recognizing and solving structured cases. Remember this rule while scanning clues: Each element extends the best earlier smaller one. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For O(n log n) length only, use patience sorting tails with binary search."
+  },
+  {
+    "id": "DP.IN",
+    "slug": "dp-in",
+    "name": "Interval DP",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Interval DP",
+    "signals": [
+      "Interval DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Interval DP",
+    "short_title": "Interval DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4900,
+    "summary": "Solve every sub-range of a sequence from smaller sub-ranges.",
+    "key_insight": "Small ranges first, then grow.",
+    "when_not_to_use": "Cubic interval DP times out past n around 500.",
+    "viz": "dp_table",
+    "explain_md": "Think of Interval DP as a focused rule that replaces guesswork with structure. Solve every sub-range of a sequence from smaller sub-ranges. Remember this rule while scanning clues: Small ranges first, then grow. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Cubic interval DP times out past n around 500.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Interval DP"
+    }
+  },
+  {
+    "id": "DP.IN.1",
+    "slug": "dp-in-1",
+    "name": "burst balloons",
+    "parent_id": "DP.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "burst balloons",
+    "signals": [
+      "burst balloons"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "iterate by length, not by start"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "312",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "burst balloons",
+    "short_title": "burst balloons",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4924,
+    "summary": "Variant of burst balloons for recognizing and solving structured cases.",
+    "key_insight": "Small ranges first, then grow.",
+    "when_not_to_use": "Cubic interval DP times out past n around 500.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "burst balloons"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of burst balloons as a focused rule that replaces guesswork with structure. Variant of burst balloons for recognizing and solving structured cases. Remember this rule while scanning clues: Small ranges first, then grow. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Cubic interval DP times out past n around 500."
+  },
+  {
+    "id": "DP.IN.2",
+    "slug": "dp-in-2",
+    "name": "matrix-chain multiplication",
+    "parent_id": "DP.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "matrix-chain multiplication",
+    "signals": [
+      "matrix-chain multiplication"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "iterate by length, not by start"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "matrix-chain multiplication",
+    "short_title": "matrix-chain multiplication",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4925,
+    "summary": "Variant of matrix-chain multiplication for recognizing and solving structured cases.",
+    "key_insight": "Small ranges first, then grow.",
+    "when_not_to_use": "Cubic interval DP times out past n around 500.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "matrix-chain multiplication"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of matrix-chain multiplication as a focused rule that replaces guesswork with structure. Variant of matrix-chain multiplication for recognizing and solving structured cases. Remember this rule while scanning clues: Small ranges first, then grow. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Cubic interval DP times out past n around 500."
+  },
+  {
+    "id": "DP.IN.3",
+    "slug": "dp-in-3",
+    "name": "palindromic substrings/partition",
+    "parent_id": "DP.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "palindromic substrings/partition",
+    "signals": [
+      "palindromic substrings/partition"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "iterate by length, not by start"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "132",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "516",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "647",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "palindromic substrings/partition",
+    "short_title": "palindromic substrings/partition",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4926,
+    "summary": "Variant of palindromic substrings/partition for recognizing and solving structured cases.",
+    "key_insight": "Small ranges first, then grow.",
+    "when_not_to_use": "Cubic interval DP times out past n around 500.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "palindromic substrings/partition"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of palindromic substrings/partition as a focused rule that replaces guesswork with structure. Variant of palindromic substrings/partition for recognizing and solving structured cases. Remember this rule while scanning clues: Small ranges first, then grow. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Cubic interval DP times out past n around 500."
+  },
+  {
+    "id": "DP.IN.4",
+    "slug": "dp-in-4",
+    "name": "min cost to cut a stick",
+    "parent_id": "DP.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "min cost to cut a stick",
+    "signals": [
+      "min cost to cut a stick"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "iterate by length, not by start"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1547",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "min cost to cut a stick",
+    "short_title": "min cost to cut a stick",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4927,
+    "summary": "Variant of min cost to cut a stick for recognizing and solving structured cases.",
+    "key_insight": "Small ranges first, then grow.",
+    "when_not_to_use": "Cubic interval DP times out past n around 500.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "min cost to cut a stick"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of min cost to cut a stick as a focused rule that replaces guesswork with structure. Variant of min cost to cut a stick for recognizing and solving structured cases. Remember this rule while scanning clues: Small ranges first, then grow. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Cubic interval DP times out past n around 500."
+  },
+  {
+    "id": "DP.IN.5",
+    "slug": "dp-in-5",
+    "name": "triangulation",
+    "parent_id": "DP.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "triangulation",
+    "signals": [
+      "triangulation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "iterate by length, not by start"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1039",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "triangulation",
+    "short_title": "triangulation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4928,
+    "summary": "Variant of triangulation for recognizing and solving structured cases.",
+    "key_insight": "Small ranges first, then grow.",
+    "when_not_to_use": "Cubic interval DP times out past n around 500.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "triangulation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of triangulation as a focused rule that replaces guesswork with structure. Variant of triangulation for recognizing and solving structured cases. Remember this rule while scanning clues: Small ranges first, then grow. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Cubic interval DP times out past n around 500."
+  },
+  {
+    "id": "DP.IN.6",
+    "slug": "dp-in-6",
+    "name": "stone merging",
+    "parent_id": "DP.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "stone merging",
+    "signals": [
+      "stone merging"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "iterate by length, not by start"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1000",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "stone merging",
+    "short_title": "stone merging",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4929,
+    "summary": "Variant of stone merging for recognizing and solving structured cases.",
+    "key_insight": "Small ranges first, then grow.",
+    "when_not_to_use": "Cubic interval DP times out past n around 500.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "stone merging"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of stone merging as a focused rule that replaces guesswork with structure. Variant of stone merging for recognizing and solving structured cases. Remember this rule while scanning clues: Small ranges first, then grow. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Cubic interval DP times out past n around 500."
+  },
+  {
+    "id": "DP.IN.7",
+    "slug": "dp-in-7",
+    "name": "strange printer / remove boxes",
+    "parent_id": "DP.IN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "strange printer / remove boxes",
+    "signals": [
+      "strange printer / remove boxes"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "iterate by length, not by start"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "546",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "664",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "strange printer / remove boxes",
+    "short_title": "strange printer / remove boxes",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4930,
+    "summary": "Variant of strange printer / remove boxes for recognizing and solving structured cases.",
+    "key_insight": "Small ranges first, then grow.",
+    "when_not_to_use": "Cubic interval DP times out past n around 500.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "strange printer / remove boxes"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of strange printer / remove boxes as a focused rule that replaces guesswork with structure. Variant of strange printer / remove boxes for recognizing and solving structured cases. Remember this rule while scanning clues: Small ranges first, then grow. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Cubic interval DP times out past n around 500."
+  },
+  {
+    "id": "DP.TR",
+    "slug": "dp-tr",
+    "name": "Tree DP",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Tree DP",
+    "signals": [
+      "Tree DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Tree DP",
+    "short_title": "Tree DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5000,
+    "summary": "Compute each tree node answer from its children answers.",
+    "key_insight": "Post-order combines child results.",
+    "when_not_to_use": "If the graph has cycles, tree DP cannot run directly.",
+    "viz": "tree",
+    "explain_md": "Think of Tree DP as a focused rule that replaces guesswork with structure. Compute each tree node answer from its children answers. Remember this rule while scanning clues: Post-order combines child results. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the graph has cycles, tree DP cannot run directly.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Tree DP"
+    }
+  },
+  {
+    "id": "DP.TR.1",
+    "slug": "dp-tr-1",
+    "name": "rob on tree",
+    "parent_id": "DP.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "rob on tree",
+    "signals": [
+      "rob on tree"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "double counting in rerooting"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "337",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "rob on tree",
+    "short_title": "rob on tree",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5031,
+    "summary": "Variant of rob on tree for recognizing and solving structured cases.",
+    "key_insight": "Post-order combines child results.",
+    "when_not_to_use": "If the graph has cycles, tree DP cannot run directly.",
+    "viz": "tree",
+    "example_input": {
+      "note": "rob on tree"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of rob on tree as a focused rule that replaces guesswork with structure. Variant of rob on tree for recognizing and solving structured cases. Remember this rule while scanning clues: Post-order combines child results. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the graph has cycles, tree DP cannot run directly."
+  },
+  {
+    "id": "DP.TR.2",
+    "slug": "dp-tr-2",
+    "name": "diameter and max path sum",
+    "parent_id": "DP.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "diameter and max path sum",
+    "signals": [
+      "diameter and max path sum"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "double counting in rerooting"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "124",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "543",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "diameter and max path sum",
+    "short_title": "diameter and max path sum",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5032,
+    "summary": "Variant of diameter and max path sum for recognizing and solving structured cases.",
+    "key_insight": "Post-order combines child results.",
+    "when_not_to_use": "If the graph has cycles, tree DP cannot run directly.",
+    "viz": "tree",
+    "example_input": {
+      "note": "diameter and max path sum"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of diameter and max path sum as a focused rule that replaces guesswork with structure. Variant of diameter and max path sum for recognizing and solving structured cases. Remember this rule while scanning clues: Post-order combines child results. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the graph has cycles, tree DP cannot run directly."
+  },
+  {
+    "id": "DP.TR.3",
+    "slug": "dp-tr-3",
+    "name": "subtree knapsack",
+    "parent_id": "DP.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "subtree knapsack",
+    "signals": [
+      "subtree knapsack"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "double counting in rerooting"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "subtree knapsack",
+    "short_title": "subtree knapsack",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5033,
+    "summary": "Variant of subtree knapsack for recognizing and solving structured cases.",
+    "key_insight": "Post-order combines child results.",
+    "when_not_to_use": "If the graph has cycles, tree DP cannot run directly.",
+    "viz": "tree",
+    "example_input": {
+      "note": "subtree knapsack"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of subtree knapsack as a focused rule that replaces guesswork with structure. Variant of subtree knapsack for recognizing and solving structured cases. Remember this rule while scanning clues: Post-order combines child results. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the graph has cycles, tree DP cannot run directly."
+  },
+  {
+    "id": "DP.TR.4",
+    "slug": "dp-tr-4",
+    "name": "rerooting (sum of distances)",
+    "parent_id": "DP.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "rerooting (sum of distances)",
+    "signals": [
+      "rerooting (sum of distances)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "double counting in rerooting"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "rerooting (sum of distances)",
+    "short_title": "rerooting (sum of distances)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5034,
+    "summary": "Variant of rerooting (sum of distances) for recognizing and solving structured cases.",
+    "key_insight": "Post-order combines child results.",
+    "when_not_to_use": "If the graph has cycles, tree DP cannot run directly.",
+    "viz": "tree",
+    "example_input": {
+      "note": "rerooting (sum of distances)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of rerooting (sum of distances) as a focused rule that replaces guesswork with structure. Variant of rerooting (sum of distances) for recognizing and solving structured cases. Remember this rule while scanning clues: Post-order combines child results. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the graph has cycles, tree DP cannot run directly."
+  },
+  {
+    "id": "DP.TR.5",
+    "slug": "dp-tr-5",
+    "name": "tree matching / independent set",
+    "parent_id": "DP.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "tree matching / independent set",
+    "signals": [
+      "tree matching / independent set"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "double counting in rerooting"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "tree matching / independent set",
+    "short_title": "tree matching / independent set",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5035,
+    "summary": "Variant of tree matching / independent set for recognizing and solving structured cases.",
+    "key_insight": "Post-order combines child results.",
+    "when_not_to_use": "If the graph has cycles, tree DP cannot run directly.",
+    "viz": "tree",
+    "example_input": {
+      "note": "tree matching / independent set"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of tree matching / independent set as a focused rule that replaces guesswork with structure. Variant of tree matching / independent set for recognizing and solving structured cases. Remember this rule while scanning clues: Post-order combines child results. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the graph has cycles, tree DP cannot run directly."
+  },
+  {
+    "id": "DP.TR.6",
+    "slug": "dp-tr-6",
+    "name": "camera placement",
+    "parent_id": "DP.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "camera placement",
+    "signals": [
+      "camera placement"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "double counting in rerooting"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "968",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "camera placement",
+    "short_title": "camera placement",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5036,
+    "summary": "Variant of camera placement for recognizing and solving structured cases.",
+    "key_insight": "Post-order combines child results.",
+    "when_not_to_use": "If the graph has cycles, tree DP cannot run directly.",
+    "viz": "tree",
+    "example_input": {
+      "note": "camera placement"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of camera placement as a focused rule that replaces guesswork with structure. Variant of camera placement for recognizing and solving structured cases. Remember this rule while scanning clues: Post-order combines child results. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the graph has cycles, tree DP cannot run directly."
+  },
+  {
+    "id": "DP.BM",
+    "slug": "dp-bm",
+    "name": "Bitmask DP",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Bitmask DP",
+    "signals": [
+      "Bitmask DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Bitmask DP",
+    "short_title": "Bitmask DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6500,
+    "summary": "Use bits of a number to remember which items are already used.",
+    "key_insight": "A subset is just a bit pattern.",
+    "when_not_to_use": "Bitmask states explode once n passes about 20.",
+    "viz": "bits",
+    "explain_md": "Think of Bitmask DP as a focused rule that replaces guesswork with structure. Use bits of a number to remember which items are already used. Remember this rule while scanning clues: A subset is just a bit pattern. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Bitmask states explode once n passes about 20.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Bitmask DP"
+    }
+  },
+  {
+    "id": "DP.BM.1",
+    "slug": "dp-bm-1",
+    "name": "travelling salesman",
+    "parent_id": "DP.BM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "travelling salesman",
+    "signals": [
+      "travelling salesman"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory 2^n  n"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "847",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "943",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "travelling salesman",
+    "short_title": "travelling salesman",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6537,
+    "summary": "Variant of travelling salesman for recognizing and solving structured cases.",
+    "key_insight": "A subset is just a bit pattern.",
+    "when_not_to_use": "Bitmask states explode once n passes about 20.",
+    "viz": "bits",
+    "example_input": {
+      "note": "travelling salesman"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of travelling salesman as a focused rule that replaces guesswork with structure. Variant of travelling salesman for recognizing and solving structured cases. Remember this rule while scanning clues: A subset is just a bit pattern. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Bitmask states explode once n passes about 20."
+  },
+  {
+    "id": "DP.BM.2",
+    "slug": "dp-bm-2",
+    "name": "assignment / team selection",
+    "parent_id": "DP.BM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "assignment / team selection",
+    "signals": [
+      "assignment / team selection"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory 2^n  n"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1125",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "assignment / team selection",
+    "short_title": "assignment / team selection",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6538,
+    "summary": "Variant of assignment / team selection for recognizing and solving structured cases.",
+    "key_insight": "A subset is just a bit pattern.",
+    "when_not_to_use": "Bitmask states explode once n passes about 20.",
+    "viz": "bits",
+    "example_input": {
+      "note": "assignment / team selection"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of assignment / team selection as a focused rule that replaces guesswork with structure. Variant of assignment / team selection for recognizing and solving structured cases. Remember this rule while scanning clues: A subset is just a bit pattern. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Bitmask states explode once n passes about 20."
+  },
+  {
+    "id": "DP.BM.3",
+    "slug": "dp-bm-3",
+    "name": "game on subsets",
+    "parent_id": "DP.BM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "game on subsets",
+    "signals": [
+      "game on subsets"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory 2^n  n"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "464",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "game on subsets",
+    "short_title": "game on subsets",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6539,
+    "summary": "Variant of game on subsets for recognizing and solving structured cases.",
+    "key_insight": "A subset is just a bit pattern.",
+    "when_not_to_use": "Bitmask states explode once n passes about 20.",
+    "viz": "bits",
+    "example_input": {
+      "note": "game on subsets"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of game on subsets as a focused rule that replaces guesswork with structure. Variant of game on subsets for recognizing and solving structured cases. Remember this rule while scanning clues: A subset is just a bit pattern. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Bitmask states explode once n passes about 20."
+  },
+  {
+    "id": "DP.BM.4",
+    "slug": "dp-bm-4",
+    "name": "SOS DP (subset sums)",
+    "parent_id": "DP.BM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "SOS DP (subset sums)",
+    "signals": [
+      "SOS DP (subset sums)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory 2^n  n"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "SOS DP (subset sums)",
+    "short_title": "SOS DP (subset sums)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6540,
+    "summary": "Variant of sos dp (subset sums) for recognizing and solving structured cases.",
+    "key_insight": "A subset is just a bit pattern.",
+    "when_not_to_use": "Bitmask states explode once n passes about 20.",
+    "viz": "bits",
+    "example_input": {
+      "note": "SOS DP (subset sums)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of SOS DP (subset sums) as a focused rule that replaces guesswork with structure. Variant of sos dp (subset sums) for recognizing and solving structured cases. Remember this rule while scanning clues: A subset is just a bit pattern. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Bitmask states explode once n passes about 20."
+  },
+  {
+    "id": "DP.BM.5",
+    "slug": "dp-bm-5",
+    "name": "broken-profile / tiling DP (cp-algorithms Parquet)",
+    "parent_id": "DP.BM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "broken-profile / tiling DP (cp-algorithms Parquet)",
+    "signals": [
+      "broken-profile / tiling DP (cp-algorithms Parquet)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory 2^n  n"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "broken-profile / tiling DP (cp-algorithms Parquet)",
+    "short_title": "broken-profile / tiling DP (cp-algorithms Parquet)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6541,
+    "summary": "Variant of broken-profile / tiling dp (cp-algorithms parquet) for recognizing and solving structured cases.",
+    "key_insight": "A subset is just a bit pattern.",
+    "when_not_to_use": "Bitmask states explode once n passes about 20.",
+    "viz": "bits",
+    "example_input": {
+      "note": "broken-profile / tiling DP (cp-algorithms Parquet)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of broken-profile / tiling DP (cp-algorithms Parquet) as a focused rule that replaces guesswork with structure. Variant of broken-profile / tiling dp (cp-algorithms parquet) for recognizing and solving structured cases. Remember this rule while scanning clues: A subset is just a bit pattern. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Bitmask states explode once n passes about 20."
+  },
+  {
+    "id": "DP.BM.6",
+    "slug": "dp-bm-6",
+    "name": "partition into k groups",
+    "parent_id": "DP.BM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "partition into k groups",
+    "signals": [
+      "partition into k groups"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory 2^n  n"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "698",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1723",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "partition into k groups",
+    "short_title": "partition into k groups",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6542,
+    "summary": "Variant of partition into k groups for recognizing and solving structured cases.",
+    "key_insight": "A subset is just a bit pattern.",
+    "when_not_to_use": "Bitmask states explode once n passes about 20.",
+    "viz": "bits",
+    "example_input": {
+      "note": "partition into k groups"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of partition into k groups as a focused rule that replaces guesswork with structure. Variant of partition into k groups for recognizing and solving structured cases. Remember this rule while scanning clues: A subset is just a bit pattern. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Bitmask states explode once n passes about 20."
+  },
+  {
+    "id": "DP.DG",
+    "slug": "dp-dg",
+    "name": "Digit DP",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Digit DP",
+    "signals": [
+      "Digit DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Digit DP",
+    "short_title": "Digit DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6600,
+    "summary": "Count numbers up to N by building digits left to right with a tight flag.",
+    "key_insight": "Carry a tight flag.",
+    "when_not_to_use": "Simple digit loops work for tiny N; digit DP is for huge upper bounds.",
+    "viz": "string",
+    "explain_md": "Think of Digit DP as a focused rule that replaces guesswork with structure. Count numbers up to N by building digits left to right with a tight flag. Remember this rule while scanning clues: Carry a tight flag. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Simple digit loops work for tiny N; digit DP is for huge upper bounds.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Digit DP"
+    }
+  },
+  {
+    "id": "DP.DG.1",
+    "slug": "dp-dg-1",
+    "name": "count numbers <= N with property",
+    "parent_id": "DP.DG",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "count numbers <= N with property",
+    "signals": [
+      "count numbers <= N with property"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "leading zeros"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "233",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "902",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "2376",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "count numbers <= N with property",
+    "short_title": "count numbers <= N with property",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6643,
+    "summary": "Variant of count numbers <= n with property for recognizing and solving structured cases.",
+    "key_insight": "Carry a tight flag.",
+    "when_not_to_use": "Simple digit loops work for tiny N; digit DP is for huge upper bounds.",
+    "viz": "string",
+    "example_input": {
+      "note": "count numbers <= N with property"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of count numbers <= N with property as a focused rule that replaces guesswork with structure. Variant of count numbers <= n with property for recognizing and solving structured cases. Remember this rule while scanning clues: Carry a tight flag. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Simple digit loops work for tiny N; digit DP is for huge upper bounds."
+  },
+  {
+    "id": "DP.DG.2",
+    "slug": "dp-dg-2",
+    "name": "tight / leading-zero / mask states",
+    "parent_id": "DP.DG",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "tight / leading-zero / mask states",
+    "signals": [
+      "tight / leading-zero / mask states"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "leading zeros"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "tight / leading-zero / mask states",
+    "short_title": "tight / leading-zero / mask states",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6644,
+    "summary": "Variant of tight / leading-zero / mask states for recognizing and solving structured cases.",
+    "key_insight": "Carry a tight flag.",
+    "when_not_to_use": "Simple digit loops work for tiny N; digit DP is for huge upper bounds.",
+    "viz": "string",
+    "example_input": {
+      "note": "tight / leading-zero / mask states"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of tight / leading-zero / mask states as a focused rule that replaces guesswork with structure. Variant of tight / leading-zero / mask states for recognizing and solving structured cases. Remember this rule while scanning clues: Carry a tight flag. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Simple digit loops work for tiny N; digit DP is for huge upper bounds."
+  },
+  {
+    "id": "DP.ST",
+    "slug": "dp-st",
+    "name": "State-machine DP",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "State-machine DP",
+    "signals": [
+      "State-machine DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "State-machine DP",
+    "short_title": "State-machine DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4600,
+    "summary": "Model the problem as a few states transitioning each step.",
+    "key_insight": "Today's states come from yesterday's.",
+    "when_not_to_use": "Keep the state count minimal so transitions stay clear and bug-free.",
+    "viz": "graph",
+    "explain_md": "Think of State-machine DP as a focused rule that replaces guesswork with structure. Model the problem as a few states transitioning each step. Remember this rule while scanning clues: Today's states come from yesterday's. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep the state count minimal so transitions stay clear and bug-free.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "State-machine DP"
+    }
+  },
+  {
+    "id": "DP.ST.1",
+    "slug": "dp-st-1",
+    "name": "stock buy/sell with cooldown/fee/k transactions",
+    "parent_id": "DP.ST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "stock buy/sell with cooldown/fee/k transactions",
+    "signals": [
+      "stock buy/sell with cooldown/fee/k transactions"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "k larger than n/2"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "121",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "122",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "123",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "188",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "309",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "714",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "stock buy/sell with cooldown/fee/k transactions",
+    "short_title": "stock buy/sell with cooldown/fee/k transactions",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4645,
+    "summary": "Variant of stock buy/sell with cooldown/fee/k transactions for recognizing and solving structured cases.",
+    "key_insight": "Today's states come from yesterday's.",
+    "when_not_to_use": "Keep the state count minimal so transitions stay clear and bug-free.",
+    "viz": "graph",
+    "example_input": {
+      "note": "stock buy/sell with cooldown/fee/k transactions"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of stock buy/sell with cooldown/fee/k transactions as a focused rule that replaces guesswork with structure. Variant of stock buy/sell with cooldown/fee/k transactions for recognizing and solving structured cases. Remember this rule while scanning clues: Today's states come from yesterday's. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep the state count minimal so transitions stay clear and bug-free."
+  },
+  {
+    "id": "DP.ST.2",
+    "slug": "dp-st-2",
+    "name": "automaton DP (KMP automaton)",
+    "parent_id": "DP.ST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "automaton DP (KMP automaton)",
+    "signals": [
+      "automaton DP (KMP automaton)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "k larger than n/2"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "automaton DP (KMP automaton)",
+    "short_title": "automaton DP (KMP automaton)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4646,
+    "summary": "Variant of automaton dp (kmp automaton) for recognizing and solving structured cases.",
+    "key_insight": "Today's states come from yesterday's.",
+    "when_not_to_use": "Keep the state count minimal so transitions stay clear and bug-free.",
+    "viz": "graph",
+    "example_input": {
+      "note": "automaton DP (KMP automaton)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of automaton DP (KMP automaton) as a focused rule that replaces guesswork with structure. Variant of automaton dp (kmp automaton) for recognizing and solving structured cases. Remember this rule while scanning clues: Today's states come from yesterday's. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep the state count minimal so transitions stay clear and bug-free."
+  },
+  {
+    "id": "DP.ST.3",
+    "slug": "dp-st-3",
+    "name": "paint house / ticket cost",
+    "parent_id": "DP.ST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "paint house / ticket cost",
+    "signals": [
+      "paint house / ticket cost"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "k larger than n/2"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "983",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "paint house / ticket cost",
+    "short_title": "paint house / ticket cost",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4647,
+    "summary": "Variant of paint house / ticket cost for recognizing and solving structured cases.",
+    "key_insight": "Today's states come from yesterday's.",
+    "when_not_to_use": "Keep the state count minimal so transitions stay clear and bug-free.",
+    "viz": "graph",
+    "example_input": {
+      "note": "paint house / ticket cost"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of paint house / ticket cost as a focused rule that replaces guesswork with structure. Variant of paint house / ticket cost for recognizing and solving structured cases. Remember this rule while scanning clues: Today's states come from yesterday's. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep the state count minimal so transitions stay clear and bug-free."
+  },
+  {
+    "id": "DP.PB",
+    "slug": "dp-pb",
+    "name": "Probability / expectation DP",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Probability / expectation DP",
+    "signals": [
+      "Probability / expectation DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Probability / expectation DP",
+    "short_title": "Probability / expectation DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6800,
+    "summary": "Combine outcome probabilities step by step.",
+    "key_insight": "Weighted sum of earlier probabilities.",
+    "when_not_to_use": "Check whether cyclic transitions require linear equations instead of a forward pass.",
+    "viz": "dp_table",
+    "explain_md": "Think of Probability / expectation DP as a focused rule that replaces guesswork with structure. Combine outcome probabilities step by step. Remember this rule while scanning clues: Weighted sum of earlier probabilities. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check whether cyclic transitions require linear equations instead of a forward pass.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Probability / expectation DP"
+    }
+  },
+  {
+    "id": "DP.PB.1",
+    "slug": "dp-pb-1",
+    "name": "dice and random walks",
+    "parent_id": "DP.PB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "dice and random walks",
+    "signals": [
+      "dice and random walks"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "float precision"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "688",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "837",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "dice and random walks",
+    "short_title": "dice and random walks",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6848,
+    "summary": "Variant of dice and random walks for recognizing and solving structured cases.",
+    "key_insight": "Weighted sum of earlier probabilities.",
+    "when_not_to_use": "Check whether cyclic transitions require linear equations instead of a forward pass.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "dice and random walks"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of dice and random walks as a focused rule that replaces guesswork with structure. Variant of dice and random walks for recognizing and solving structured cases. Remember this rule while scanning clues: Weighted sum of earlier probabilities. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check whether cyclic transitions require linear equations instead of a forward pass."
+  },
+  {
+    "id": "DP.PB.2",
+    "slug": "dp-pb-2",
+    "name": "linearity of expectation",
+    "parent_id": "DP.PB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "linearity of expectation",
+    "signals": [
+      "linearity of expectation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "float precision"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "linearity of expectation",
+    "short_title": "linearity of expectation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6849,
+    "summary": "Variant of linearity of expectation for recognizing and solving structured cases.",
+    "key_insight": "Weighted sum of earlier probabilities.",
+    "when_not_to_use": "Check whether cyclic transitions require linear equations instead of a forward pass.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "linearity of expectation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of linearity of expectation as a focused rule that replaces guesswork with structure. Variant of linearity of expectation for recognizing and solving structured cases. Remember this rule while scanning clues: Weighted sum of earlier probabilities. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check whether cyclic transitions require linear equations instead of a forward pass."
+  },
+  {
+    "id": "DP.PB.3",
+    "slug": "dp-pb-3",
+    "name": "game win probability",
+    "parent_id": "DP.PB",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "game win probability",
+    "signals": [
+      "game win probability"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "float precision"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1230",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "game win probability",
+    "short_title": "game win probability",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6850,
+    "summary": "Variant of game win probability for recognizing and solving structured cases.",
+    "key_insight": "Weighted sum of earlier probabilities.",
+    "when_not_to_use": "Check whether cyclic transitions require linear equations instead of a forward pass.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "game win probability"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of game win probability as a focused rule that replaces guesswork with structure. Variant of game win probability for recognizing and solving structured cases. Remember this rule while scanning clues: Weighted sum of earlier probabilities. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check whether cyclic transitions require linear equations instead of a forward pass."
+  },
+  {
+    "id": "DP.CN",
+    "slug": "dp-cn",
+    "name": "Counting DP (mod 1e9+7)",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Counting DP (mod 1e9+7)",
+    "signals": [
+      "Counting DP (mod 1e9+7)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Counting DP (mod 1e9+7)",
+    "short_title": "Counting DP (mod 1e9+7)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6700,
+    "summary": "Count arrangements with a table, taking results modulo a large prime.",
+    "key_insight": "Add counts from allowed earlier states.",
+    "when_not_to_use": "Take modulo at every addition to prevent integer overflow.",
+    "viz": "dp_table",
+    "explain_md": "Think of Counting DP (mod 1e9+7) as a focused rule that replaces guesswork with structure. Count arrangements with a table, taking results modulo a large prime. Remember this rule while scanning clues: Add counts from allowed earlier states. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Take modulo at every addition to prevent integer overflow.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Counting DP (mod 1e9+7)"
+    }
+  },
+  {
+    "id": "DP.CN.1",
+    "slug": "dp-cn-1",
+    "name": "paths and tilings",
+    "parent_id": "DP.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "paths and tilings",
+    "signals": [
+      "paths and tilings"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "modulo of negatives; overflow before mod"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "790",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1220",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "paths and tilings",
+    "short_title": "paths and tilings",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6751,
+    "summary": "Variant of paths and tilings for recognizing and solving structured cases.",
+    "key_insight": "Add counts from allowed earlier states.",
+    "when_not_to_use": "Take modulo at every addition to prevent integer overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "paths and tilings"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of paths and tilings as a focused rule that replaces guesswork with structure. Variant of paths and tilings for recognizing and solving structured cases. Remember this rule while scanning clues: Add counts from allowed earlier states. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Take modulo at every addition to prevent integer overflow."
+  },
+  {
+    "id": "DP.CN.2",
+    "slug": "dp-cn-2",
+    "name": "Catalan structures",
+    "parent_id": "DP.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Catalan structures",
+    "signals": [
+      "Catalan structures"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "modulo of negatives; overflow before mod"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "96",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Catalan structures",
+    "short_title": "Catalan structures",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6752,
+    "summary": "Variant of catalan structures for recognizing and solving structured cases.",
+    "key_insight": "Add counts from allowed earlier states.",
+    "when_not_to_use": "Take modulo at every addition to prevent integer overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "Catalan structures"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Catalan structures as a focused rule that replaces guesswork with structure. Variant of catalan structures for recognizing and solving structured cases. Remember this rule while scanning clues: Add counts from allowed earlier states. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Take modulo at every addition to prevent integer overflow."
+  },
+  {
+    "id": "DP.CN.3",
+    "slug": "dp-cn-3",
+    "name": "partitions and compositions",
+    "parent_id": "DP.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "partitions and compositions",
+    "signals": [
+      "partitions and compositions"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "modulo of negatives; overflow before mod"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "partitions and compositions",
+    "short_title": "partitions and compositions",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6753,
+    "summary": "Variant of partitions and compositions for recognizing and solving structured cases.",
+    "key_insight": "Add counts from allowed earlier states.",
+    "when_not_to_use": "Take modulo at every addition to prevent integer overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "partitions and compositions"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of partitions and compositions as a focused rule that replaces guesswork with structure. Variant of partitions and compositions for recognizing and solving structured cases. Remember this rule while scanning clues: Add counts from allowed earlier states. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Take modulo at every addition to prevent integer overflow."
+  },
+  {
+    "id": "DP.CN.4",
+    "slug": "dp-cn-4",
+    "name": "inclusion-exclusion in DP",
+    "parent_id": "DP.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "inclusion-exclusion in DP",
+    "signals": [
+      "inclusion-exclusion in DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "modulo of negatives; overflow before mod"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "inclusion-exclusion in DP",
+    "short_title": "inclusion-exclusion in DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6754,
+    "summary": "Variant of inclusion-exclusion in dp for recognizing and solving structured cases.",
+    "key_insight": "Add counts from allowed earlier states.",
+    "when_not_to_use": "Take modulo at every addition to prevent integer overflow.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "inclusion-exclusion in DP"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of inclusion-exclusion in DP as a focused rule that replaces guesswork with structure. Variant of inclusion-exclusion in dp for recognizing and solving structured cases. Remember this rule while scanning clues: Add counts from allowed earlier states. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Take modulo at every addition to prevent integer overflow."
+  },
+  {
+    "id": "DP.PT",
+    "slug": "dp-pt",
+    "name": "Partition / split DP",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Partition / split DP",
+    "signals": [
+      "Partition / split DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Partition / split DP",
+    "short_title": "Partition / split DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4800,
+    "summary": "Choose where to cut a sequence into parts, scoring each part.",
+    "key_insight": "Try every last cut.",
+    "when_not_to_use": "When minimizing the maximum contiguous sum, binary search on the answer is often faster.",
+    "viz": "array",
+    "explain_md": "Think of Partition / split DP as a focused rule that replaces guesswork with structure. Choose where to cut a sequence into parts, scoring each part. Remember this rule while scanning clues: Try every last cut. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When minimizing the maximum contiguous sum, binary search on the answer is often faster.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Partition / split DP"
+    }
+  },
+  {
+    "id": "DP.PT.1",
+    "slug": "dp-pt-1",
+    "name": "split array largest sum",
+    "parent_id": "DP.PT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "split array largest sum",
+    "signals": [
+      "split array largest sum"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "410",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "split array largest sum",
+    "short_title": "split array largest sum",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4855,
+    "summary": "Variant of split array largest sum for recognizing and solving structured cases.",
+    "key_insight": "Try every last cut.",
+    "when_not_to_use": "When minimizing the maximum contiguous sum, binary search on the answer is often faster.",
+    "viz": "array",
+    "example_input": {
+      "note": "split array largest sum"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of split array largest sum as a focused rule that replaces guesswork with structure. Variant of split array largest sum for recognizing and solving structured cases. Remember this rule while scanning clues: Try every last cut. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When minimizing the maximum contiguous sum, binary search on the answer is often faster."
+  },
+  {
+    "id": "DP.PT.2",
+    "slug": "dp-pt-2",
+    "name": "palindrome partition min cuts",
+    "parent_id": "DP.PT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "palindrome partition min cuts",
+    "signals": [
+      "palindrome partition min cuts"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "132",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "palindrome partition min cuts",
+    "short_title": "palindrome partition min cuts",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4856,
+    "summary": "Variant of palindrome partition min cuts for recognizing and solving structured cases.",
+    "key_insight": "Try every last cut.",
+    "when_not_to_use": "When minimizing the maximum contiguous sum, binary search on the answer is often faster.",
+    "viz": "array",
+    "example_input": {
+      "note": "palindrome partition min cuts"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of palindrome partition min cuts as a focused rule that replaces guesswork with structure. Variant of palindrome partition min cuts for recognizing and solving structured cases. Remember this rule while scanning clues: Try every last cut. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When minimizing the maximum contiguous sum, binary search on the answer is often faster."
+  },
+  {
+    "id": "DP.PT.3",
+    "slug": "dp-pt-3",
+    "name": "partition array for max sum",
+    "parent_id": "DP.PT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "partition array for max sum",
+    "signals": [
+      "partition array for max sum"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1043",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "partition array for max sum",
+    "short_title": "partition array for max sum",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4857,
+    "summary": "Variant of partition array for max sum for recognizing and solving structured cases.",
+    "key_insight": "Try every last cut.",
+    "when_not_to_use": "When minimizing the maximum contiguous sum, binary search on the answer is often faster.",
+    "viz": "array",
+    "example_input": {
+      "note": "partition array for max sum"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of partition array for max sum as a focused rule that replaces guesswork with structure. Variant of partition array for max sum for recognizing and solving structured cases. Remember this rule while scanning clues: Try every last cut. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When minimizing the maximum contiguous sum, binary search on the answer is often faster."
+  },
+  {
+    "id": "DP.GM",
+    "slug": "dp-gm",
+    "name": "Game DP / minimax",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Game DP / minimax",
+    "signals": [
+      "Game DP / minimax"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Game DP / minimax",
+    "short_title": "Game DP / minimax",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6900,
+    "summary": "Let each player pick the best move using best score difference.",
+    "key_insight": "Score is my gain minus opponent best reply.",
+    "when_not_to_use": "Impartial games may reduce cleanly to XOR via Sprague-Grundy.",
+    "viz": "array",
+    "explain_md": "Think of Game DP / minimax as a focused rule that replaces guesswork with structure. Let each player pick the best move using best score difference. Remember this rule while scanning clues: Score is my gain minus opponent best reply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Impartial games may reduce cleanly to XOR via Sprague-Grundy.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Game DP / minimax"
+    }
+  },
+  {
+    "id": "DP.GM.1",
+    "slug": "dp-gm-1",
+    "name": "predict the winner",
+    "parent_id": "DP.GM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "predict the winner",
+    "signals": [
+      "predict the winner"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "486",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "predict the winner",
+    "short_title": "predict the winner",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6958,
+    "summary": "Variant of predict the winner for recognizing and solving structured cases.",
+    "key_insight": "Score is my gain minus opponent best reply.",
+    "when_not_to_use": "Impartial games may reduce cleanly to XOR via Sprague-Grundy.",
+    "viz": "array",
+    "example_input": {
+      "note": "predict the winner"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of predict the winner as a focused rule that replaces guesswork with structure. Variant of predict the winner for recognizing and solving structured cases. Remember this rule while scanning clues: Score is my gain minus opponent best reply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Impartial games may reduce cleanly to XOR via Sprague-Grundy."
+  },
+  {
+    "id": "DP.GM.2",
+    "slug": "dp-gm-2",
+    "name": "stone game family",
+    "parent_id": "DP.GM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "stone game family",
+    "signals": [
+      "stone game family"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "877",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1140",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "stone game family",
+    "short_title": "stone game family",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6959,
+    "summary": "Variant of stone game family for recognizing and solving structured cases.",
+    "key_insight": "Score is my gain minus opponent best reply.",
+    "when_not_to_use": "Impartial games may reduce cleanly to XOR via Sprague-Grundy.",
+    "viz": "array",
+    "example_input": {
+      "note": "stone game family"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of stone game family as a focused rule that replaces guesswork with structure. Variant of stone game family for recognizing and solving structured cases. Remember this rule while scanning clues: Score is my gain minus opponent best reply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Impartial games may reduce cleanly to XOR via Sprague-Grundy."
+  },
+  {
+    "id": "DP.GM.3",
+    "slug": "dp-gm-3",
+    "name": "can-I-win",
+    "parent_id": "DP.GM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "can-I-win",
+    "signals": [
+      "can-I-win"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "464",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "can-I-win",
+    "short_title": "can-I-win",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6960,
+    "summary": "Variant of can-i-win for recognizing and solving structured cases.",
+    "key_insight": "Score is my gain minus opponent best reply.",
+    "when_not_to_use": "Impartial games may reduce cleanly to XOR via Sprague-Grundy.",
+    "viz": "array",
+    "example_input": {
+      "note": "can-I-win"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of can-I-win as a focused rule that replaces guesswork with structure. Variant of can-i-win for recognizing and solving structured cases. Remember this rule while scanning clues: Score is my gain minus opponent best reply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Impartial games may reduce cleanly to XOR via Sprague-Grundy."
+  },
+  {
+    "id": "DP.GM.4",
+    "slug": "dp-gm-4",
+    "name": "Sprague-Grundy (see MAT.GT)",
+    "parent_id": "DP.GM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sprague-Grundy (see MAT.GT)",
+    "signals": [
+      "Sprague-Grundy (see MAT.GT)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Sprague-Grundy (see MAT.GT)",
+    "short_title": "Sprague-Grundy",
+    "see_also": [
+      "MAT.GT.2"
+    ],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 6961,
+    "summary": "Variant of sprague-grundy for recognizing and solving structured cases.",
+    "key_insight": "Score is my gain minus opponent best reply.",
+    "when_not_to_use": "Impartial games may reduce cleanly to XOR via Sprague-Grundy.",
+    "viz": "array",
+    "example_input": {
+      "note": "Sprague-Grundy"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Sprague-Grundy as a focused rule that replaces guesswork with structure. Variant of sprague-grundy for recognizing and solving structured cases. Remember this rule while scanning clues: Score is my gain minus opponent best reply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Impartial games may reduce cleanly to XOR via Sprague-Grundy."
+  },
+  {
+    "id": "DP.DG2",
+    "slug": "dp-dg2",
+    "name": "DP on DAG / topological order",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "DP on DAG / topological order",
+    "signals": [
+      "DP on DAG / topological order"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "DP on DAG / topological order",
+    "short_title": "DP on DAG / topological order",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7000,
+    "summary": "Apply dp on dag / topological order to cut repeated work.",
+    "key_insight": "Spot the key invariant or state before coding.",
+    "when_not_to_use": "Verify constraints before choosing a heavy template.",
+    "viz": "concept",
+    "explain_md": "Think of DP on DAG / topological order as a focused rule that replaces guesswork with structure. Apply dp on dag / topological order to cut repeated work. Remember this rule while scanning clues: Spot the key invariant or state before coding. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify constraints before choosing a heavy template.",
+    "animation_level": "C",
+    "example_input": {
+      "note": "DP on DAG / topological order"
+    }
+  },
+  {
+    "id": "DP.DG2.1",
+    "slug": "dp-dg2-1",
+    "name": "longest path in DAG",
+    "parent_id": "DP.DG2",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "longest path in DAG",
+    "signals": [
+      "longest path in DAG"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "longest path in DAG",
+    "short_title": "longest path in DAG",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7062,
+    "summary": "Variant of longest path in dag for recognizing and solving structured cases.",
+    "key_insight": "Identify the invariant first.",
+    "when_not_to_use": "Check constraints and edge cases first.",
+    "viz": "concept",
+    "example_input": {
+      "note": "longest path in DAG"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of longest path in DAG as a focused rule that replaces guesswork with structure. Variant of longest path in dag for recognizing and solving structured cases. Remember this rule while scanning clues: Identify the invariant first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check constraints and edge cases first."
+  },
+  {
+    "id": "DP.DG2.2",
+    "slug": "dp-dg2-2",
+    "name": "count paths",
+    "parent_id": "DP.DG2",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "count paths",
+    "signals": [
+      "count paths"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "count paths",
+    "short_title": "count paths",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7063,
+    "summary": "Variant of count paths for recognizing and solving structured cases.",
+    "key_insight": "Identify the invariant first.",
+    "when_not_to_use": "Check constraints and edge cases first.",
+    "viz": "concept",
+    "example_input": {
+      "note": "count paths"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of count paths as a focused rule that replaces guesswork with structure. Variant of count paths for recognizing and solving structured cases. Remember this rule while scanning clues: Identify the invariant first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check constraints and edge cases first."
+  },
+  {
+    "id": "DP.DG2.3",
+    "slug": "dp-dg2-3",
+    "name": "CSES Longest Flight Route, Game Routes",
+    "parent_id": "DP.DG2",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "CSES Longest Flight Route, Game Routes",
+    "signals": [
+      "CSES Longest Flight Route, Game Routes"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "CSES Longest Flight Route, Game Routes",
+    "short_title": "CSES Longest Flight Route, Game Routes",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7064,
+    "summary": "Variant of cses longest flight route, game routes for recognizing and solving structured cases.",
+    "key_insight": "Identify the invariant first.",
+    "when_not_to_use": "Check constraints and edge cases first.",
+    "viz": "concept",
+    "example_input": {
+      "note": "CSES Longest Flight Route, Game Routes"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of CSES Longest Flight Route, Game Routes as a focused rule that replaces guesswork with structure. Variant of cses longest flight route, game routes for recognizing and solving structured cases. Remember this rule while scanning clues: Identify the invariant first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check constraints and edge cases first."
+  },
+  {
+    "id": "DP.OP",
+    "slug": "dp-op",
+    "name": "DP optimizations",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "DP optimizations",
+    "signals": [
+      "DP optimizations"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "DP optimizations",
+    "short_title": "DP optimizations",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7100,
+    "summary": "Speed up DP transitions using monotonic queues or convexity.",
+    "key_insight": "Remove a loop dimension using structure.",
+    "when_not_to_use": "Verify monotonicity or convexity before dropping inner loops.",
+    "viz": "array",
+    "explain_md": "Think of DP optimizations as a focused rule that replaces guesswork with structure. Speed up DP transitions using monotonic queues or convexity. Remember this rule while scanning clues: Remove a loop dimension using structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify monotonicity or convexity before dropping inner loops.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "DP optimizations"
+    }
+  },
+  {
+    "id": "DP.OP.1",
+    "slug": "dp-op-1",
+    "name": "prefix-sum optimization",
+    "parent_id": "DP.OP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "prefix-sum optimization",
+    "signals": [
+      "prefix-sum optimization"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "needs monotone opt or convexity proof"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "prefix-sum optimization",
+    "short_title": "prefix-sum optimization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7165,
+    "summary": "Variant of prefix-sum optimization for recognizing and solving structured cases.",
+    "key_insight": "Remove a loop dimension using structure.",
+    "when_not_to_use": "Verify monotonicity or convexity before dropping inner loops.",
+    "viz": "array",
+    "example_input": {
+      "note": "prefix-sum optimization"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of prefix-sum optimization as a focused rule that replaces guesswork with structure. Variant of prefix-sum optimization for recognizing and solving structured cases. Remember this rule while scanning clues: Remove a loop dimension using structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify monotonicity or convexity before dropping inner loops."
+  },
+  {
+    "id": "DP.OP.2",
+    "slug": "dp-op-2",
+    "name": "monotonic deque optimization",
+    "parent_id": "DP.OP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "monotonic deque optimization",
+    "signals": [
+      "monotonic deque optimization"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "needs monotone opt or convexity proof"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1425",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1696",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "monotonic deque optimization",
+    "short_title": "monotonic deque optimization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7166,
+    "summary": "Variant of monotonic deque optimization for recognizing and solving structured cases.",
+    "key_insight": "Remove a loop dimension using structure.",
+    "when_not_to_use": "Verify monotonicity or convexity before dropping inner loops.",
+    "viz": "array",
+    "example_input": {
+      "note": "monotonic deque optimization"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of monotonic deque optimization as a focused rule that replaces guesswork with structure. Variant of monotonic deque optimization for recognizing and solving structured cases. Remember this rule while scanning clues: Remove a loop dimension using structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify monotonicity or convexity before dropping inner loops."
+  },
+  {
+    "id": "DP.OP.3",
+    "slug": "dp-op-3",
+    "name": "convex hull trick and Li Chao tree",
+    "parent_id": "DP.OP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "convex hull trick and Li Chao tree",
+    "signals": [
+      "convex hull trick and Li Chao tree"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "needs monotone opt or convexity proof"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "convex hull trick and Li Chao tree",
+    "short_title": "convex hull trick and Li Chao tree",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7167,
+    "summary": "Variant of convex hull trick and li chao tree for recognizing and solving structured cases.",
+    "key_insight": "Remove a loop dimension using structure.",
+    "when_not_to_use": "Verify monotonicity or convexity before dropping inner loops.",
+    "viz": "array",
+    "example_input": {
+      "note": "convex hull trick and Li Chao tree"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of convex hull trick and Li Chao tree as a focused rule that replaces guesswork with structure. Variant of convex hull trick and li chao tree for recognizing and solving structured cases. Remember this rule while scanning clues: Remove a loop dimension using structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify monotonicity or convexity before dropping inner loops."
+  },
+  {
+    "id": "DP.OP.4",
+    "slug": "dp-op-4",
+    "name": "divide-and-conquer optimization",
+    "parent_id": "DP.OP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "divide-and-conquer optimization",
+    "signals": [
+      "divide-and-conquer optimization"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "needs monotone opt or convexity proof"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "divide-and-conquer optimization",
+    "short_title": "divide-and-conquer optimization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7168,
+    "summary": "Variant of divide-and-conquer optimization for recognizing and solving structured cases.",
+    "key_insight": "Remove a loop dimension using structure.",
+    "when_not_to_use": "Verify monotonicity or convexity before dropping inner loops.",
+    "viz": "array",
+    "example_input": {
+      "note": "divide-and-conquer optimization"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of divide-and-conquer optimization as a focused rule that replaces guesswork with structure. Variant of divide-and-conquer optimization for recognizing and solving structured cases. Remember this rule while scanning clues: Remove a loop dimension using structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify monotonicity or convexity before dropping inner loops."
+  },
+  {
+    "id": "DP.OP.5",
+    "slug": "dp-op-5",
+    "name": "Knuth optimization",
+    "parent_id": "DP.OP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Knuth optimization",
+    "signals": [
+      "Knuth optimization"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "needs monotone opt or convexity proof"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Knuth optimization",
+    "short_title": "Knuth optimization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7169,
+    "summary": "Variant of knuth optimization for recognizing and solving structured cases.",
+    "key_insight": "Remove a loop dimension using structure.",
+    "when_not_to_use": "Verify monotonicity or convexity before dropping inner loops.",
+    "viz": "array",
+    "example_input": {
+      "note": "Knuth optimization"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Knuth optimization as a focused rule that replaces guesswork with structure. Variant of knuth optimization for recognizing and solving structured cases. Remember this rule while scanning clues: Remove a loop dimension using structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify monotonicity or convexity before dropping inner loops."
+  },
+  {
+    "id": "DP.OP.6",
+    "slug": "dp-op-6",
+    "name": "bitset optimization",
+    "parent_id": "DP.OP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "bitset optimization",
+    "signals": [
+      "bitset optimization"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "needs monotone opt or convexity proof"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "bitset optimization",
+    "short_title": "bitset optimization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7170,
+    "summary": "Variant of bitset optimization for recognizing and solving structured cases.",
+    "key_insight": "Remove a loop dimension using structure.",
+    "when_not_to_use": "Verify monotonicity or convexity before dropping inner loops.",
+    "viz": "array",
+    "example_input": {
+      "note": "bitset optimization"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of bitset optimization as a focused rule that replaces guesswork with structure. Variant of bitset optimization for recognizing and solving structured cases. Remember this rule while scanning clues: Remove a loop dimension using structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify monotonicity or convexity before dropping inner loops."
+  },
+  {
+    "id": "DP.OP.7",
+    "slug": "dp-op-7",
+    "name": "Aliens trick (lambda optimization)",
+    "parent_id": "DP.OP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Aliens trick (lambda optimization)",
+    "signals": [
+      "Aliens trick (lambda optimization)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "needs monotone opt or convexity proof"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Aliens trick (lambda optimization)",
+    "short_title": "Aliens trick (lambda optimization)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7171,
+    "summary": "Variant of aliens trick (lambda optimization) for recognizing and solving structured cases.",
+    "key_insight": "Remove a loop dimension using structure.",
+    "when_not_to_use": "Verify monotonicity or convexity before dropping inner loops.",
+    "viz": "array",
+    "example_input": {
+      "note": "Aliens trick (lambda optimization)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Aliens trick (lambda optimization) as a focused rule that replaces guesswork with structure. Variant of aliens trick (lambda optimization) for recognizing and solving structured cases. Remember this rule while scanning clues: Remove a loop dimension using structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify monotonicity or convexity before dropping inner loops."
+  },
+  {
+    "id": "DP.OP.8",
+    "slug": "dp-op-8",
+    "name": "slope trick",
+    "parent_id": "DP.OP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "slope trick",
+    "signals": [
+      "slope trick"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "needs monotone opt or convexity proof"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "slope trick",
+    "short_title": "slope trick",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7172,
+    "summary": "Variant of slope trick for recognizing and solving structured cases.",
+    "key_insight": "Remove a loop dimension using structure.",
+    "when_not_to_use": "Verify monotonicity or convexity before dropping inner loops.",
+    "viz": "array",
+    "example_input": {
+      "note": "slope trick"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of slope trick as a focused rule that replaces guesswork with structure. Variant of slope trick for recognizing and solving structured cases. Remember this rule while scanning clues: Remove a loop dimension using structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify monotonicity or convexity before dropping inner loops."
+  },
+  {
+    "id": "DP.OP.9",
+    "slug": "dp-op-9",
+    "name": "matrix exponentiation for linear recurrences",
+    "parent_id": "DP.OP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "matrix exponentiation for linear recurrences",
+    "signals": [
+      "matrix exponentiation for linear recurrences"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "needs monotone opt or convexity proof"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "matrix exponentiation for linear recurrences",
+    "short_title": "matrix exponentiation for linear recurrences",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7173,
+    "summary": "Variant of matrix exponentiation for linear recurrences for recognizing and solving structured cases.",
+    "key_insight": "Remove a loop dimension using structure.",
+    "when_not_to_use": "Verify monotonicity or convexity before dropping inner loops.",
+    "viz": "array",
+    "example_input": {
+      "note": "matrix exponentiation for linear recurrences"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of matrix exponentiation for linear recurrences as a focused rule that replaces guesswork with structure. Variant of matrix exponentiation for linear recurrences for recognizing and solving structured cases. Remember this rule while scanning clues: Remove a loop dimension using structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify monotonicity or convexity before dropping inner loops."
+  },
+  {
+    "id": "DP.OP.10",
+    "slug": "dp-op-10",
+    "name": "SOS DP",
+    "parent_id": "DP.OP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "SOS DP",
+    "signals": [
+      "SOS DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "needs monotone opt or convexity proof"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "SOS DP",
+    "short_title": "SOS DP",
+    "see_also": [
+      "DP.BM.4"
+    ],
+    "level_label": "core",
+    "stage": 10,
+    "path_order": 7174,
+    "summary": "Variant of sos dp for recognizing and solving structured cases.",
+    "key_insight": "Remove a loop dimension using structure.",
+    "when_not_to_use": "Verify monotonicity or convexity before dropping inner loops.",
+    "viz": "array",
+    "example_input": {
+      "note": "SOS DP"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of SOS DP as a focused rule that replaces guesswork with structure. Variant of sos dp for recognizing and solving structured cases. Remember this rule while scanning clues: Remove a loop dimension using structure. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify monotonicity or convexity before dropping inner loops."
+  },
+  {
+    "id": "DP.CT",
+    "slug": "dp-ct",
+    "name": "Circular and cyclic DP",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Circular and cyclic DP",
+    "signals": [
+      "Circular and cyclic DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Circular and cyclic DP",
+    "short_title": "Circular and cyclic DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4700,
+    "summary": "Handle a circle by solving two line cases or cutting at one point.",
+    "key_insight": "Break the circle into lines.",
+    "when_not_to_use": "Ensure the cut excludes invalid wrap-around combinations.",
+    "viz": "array",
+    "explain_md": "Think of Circular and cyclic DP as a focused rule that replaces guesswork with structure. Handle a circle by solving two line cases or cutting at one point. Remember this rule while scanning clues: Break the circle into lines. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Ensure the cut excludes invalid wrap-around combinations.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Circular and cyclic DP"
+    }
+  },
+  {
+    "id": "DP.CT.1",
+    "slug": "dp-ct-1",
+    "name": "rob circular",
+    "parent_id": "DP.CT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "rob circular",
+    "signals": [
+      "rob circular"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "213",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "rob circular",
+    "short_title": "rob circular",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4775,
+    "summary": "Variant of rob circular for recognizing and solving structured cases.",
+    "key_insight": "Break the circle into lines.",
+    "when_not_to_use": "Ensure the cut excludes invalid wrap-around combinations.",
+    "viz": "array",
+    "example_input": {
+      "note": "rob circular"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of rob circular as a focused rule that replaces guesswork with structure. Variant of rob circular for recognizing and solving structured cases. Remember this rule while scanning clues: Break the circle into lines. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Ensure the cut excludes invalid wrap-around combinations."
+  },
+  {
+    "id": "DP.CT.2",
+    "slug": "dp-ct-2",
+    "name": "circular subarray",
+    "parent_id": "DP.CT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "circular subarray",
+    "signals": [
+      "circular subarray"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "918",
+        "title": "Maximum Sum Circular Subarray",
+        "url": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
+        "verified": true
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "circular subarray",
+    "short_title": "circular subarray",
+    "see_also": [
+      "ARR.KD.2"
+    ],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4776,
+    "summary": "Variant of circular subarray for recognizing and solving structured cases.",
+    "key_insight": "Break the circle into lines.",
+    "when_not_to_use": "Ensure the cut excludes invalid wrap-around combinations.",
+    "viz": "array",
+    "example_input": {
+      "note": "circular subarray"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of circular subarray as a focused rule that replaces guesswork with structure. Variant of circular subarray for recognizing and solving structured cases. Remember this rule while scanning clues: Break the circle into lines. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Ensure the cut excludes invalid wrap-around combinations."
+  },
+  {
+    "id": "DP.CT.3",
+    "slug": "dp-ct-3",
+    "name": "break the cycle by fixing a point",
+    "parent_id": "DP.CT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "break the cycle by fixing a point",
+    "signals": [
+      "break the cycle by fixing a point"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "break the cycle by fixing a point",
+    "short_title": "break the cycle by fixing a point",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4777,
+    "summary": "Variant of break the cycle by fixing a point for recognizing and solving structured cases.",
+    "key_insight": "Break the circle into lines.",
+    "when_not_to_use": "Ensure the cut excludes invalid wrap-around combinations.",
+    "viz": "array",
+    "example_input": {
+      "note": "break the cycle by fixing a point"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of break the cycle by fixing a point as a focused rule that replaces guesswork with structure. Variant of break the cycle by fixing a point for recognizing and solving structured cases. Remember this rule while scanning clues: Break the circle into lines. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Ensure the cut excludes invalid wrap-around combinations."
+  },
+  {
+    "id": "DP.SO",
+    "slug": "dp-so",
+    "name": "Space and speed optimization",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Space and speed optimization",
+    "signals": [
+      "Space and speed optimization"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Space and speed optimization",
+    "short_title": "Space and speed optimization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5100,
+    "summary": "Keep only the DP rows still needed and overwrite the rest.",
+    "key_insight": "Only the previous row matters.",
+    "when_not_to_use": "Do not overwrite entries you still need to read for the current row.",
+    "viz": "dp_table",
+    "explain_md": "Think of Space and speed optimization as a focused rule that replaces guesswork with structure. Keep only the DP rows still needed and overwrite the rest. Remember this rule while scanning clues: Only the previous row matters. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not overwrite entries you still need to read for the current row.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Space and speed optimization"
+    }
+  },
+  {
+    "id": "DP.SO.1",
+    "slug": "dp-so-1",
+    "name": "rolling arrays",
+    "parent_id": "DP.SO",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "rolling arrays",
+    "signals": [
+      "rolling arrays"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "iterating the wrong direction corrupts state"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "rolling arrays",
+    "short_title": "rolling arrays",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5178,
+    "summary": "Variant of rolling arrays for recognizing and solving structured cases.",
+    "key_insight": "Only the previous row matters.",
+    "when_not_to_use": "Do not overwrite entries you still need to read for the current row.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "rolling arrays"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of rolling arrays as a focused rule that replaces guesswork with structure. Variant of rolling arrays for recognizing and solving structured cases. Remember this rule while scanning clues: Only the previous row matters. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not overwrite entries you still need to read for the current row."
+  },
+  {
+    "id": "DP.SO.2",
+    "slug": "dp-so-2",
+    "name": "in-place update order",
+    "parent_id": "DP.SO",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "in-place update order",
+    "signals": [
+      "in-place update order"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "iterating the wrong direction corrupts state"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "in-place update order",
+    "short_title": "in-place update order",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5179,
+    "summary": "Variant of in-place update order for recognizing and solving structured cases.",
+    "key_insight": "Only the previous row matters.",
+    "when_not_to_use": "Do not overwrite entries you still need to read for the current row.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "in-place update order"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of in-place update order as a focused rule that replaces guesswork with structure. Variant of in-place update order for recognizing and solving structured cases. Remember this rule while scanning clues: Only the previous row matters. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not overwrite entries you still need to read for the current row."
+  },
+  {
+    "id": "DP.SO.3",
+    "slug": "dp-so-3",
+    "name": "memo vs tabulation",
+    "parent_id": "DP.SO",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "memo vs tabulation",
+    "signals": [
+      "memo vs tabulation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "iterating the wrong direction corrupts state"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "memo vs tabulation",
+    "short_title": "memo vs tabulation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5180,
+    "summary": "Variant of memo vs tabulation for recognizing and solving structured cases.",
+    "key_insight": "Only the previous row matters.",
+    "when_not_to_use": "Do not overwrite entries you still need to read for the current row.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "memo vs tabulation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of memo vs tabulation as a focused rule that replaces guesswork with structure. Variant of memo vs tabulation for recognizing and solving structured cases. Remember this rule while scanning clues: Only the previous row matters. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not overwrite entries you still need to read for the current row."
+  },
+  {
+    "id": "DP.SO.4",
+    "slug": "dp-so-4",
+    "name": "state compression",
+    "parent_id": "DP.SO",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "state compression",
+    "signals": [
+      "state compression"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "iterating the wrong direction corrupts state"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "state compression",
+    "short_title": "state compression",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 5181,
+    "summary": "Variant of state compression for recognizing and solving structured cases.",
+    "key_insight": "Only the previous row matters.",
+    "when_not_to_use": "Do not overwrite entries you still need to read for the current row.",
+    "viz": "dp_table",
+    "example_input": {
+      "note": "state compression"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of state compression as a focused rule that replaces guesswork with structure. Variant of state compression for recognizing and solving structured cases. Remember this rule while scanning clues: Only the previous row matters. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not overwrite entries you still need to read for the current row."
+  },
+  {
+    "id": "DP.TD",
+    "slug": "dp-td",
+    "name": "Memoized recursion technique",
+    "parent_id": "DP",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Memoized recursion technique",
+    "signals": [
+      "Memoized recursion technique"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Memoized recursion technique",
+    "short_title": "Memoized recursion technique",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4000,
+    "summary": "Write plain recursion, then cache results so repeated calls cost nothing.",
+    "key_insight": "Cache by state.",
+    "when_not_to_use": "Deep recursion can overflow the stack; convert to iterative DP when needed.",
+    "viz": "recursion_tree",
+    "explain_md": "Think of Memoized recursion technique as a focused rule that replaces guesswork with structure. Write plain recursion, then cache results so repeated calls cost nothing. Remember this rule while scanning clues: Cache by state. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Deep recursion can overflow the stack; convert to iterative DP when needed.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Memoized recursion technique"
+    }
+  },
+  {
+    "id": "DP.TD.1",
+    "slug": "dp-td-1",
+    "name": "top-down with cache",
+    "parent_id": "DP.TD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "top-down with cache",
+    "signals": [
+      "top-down with cache"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "key must capture the full state"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "top-down with cache",
+    "short_title": "top-down with cache",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4082,
+    "summary": "Variant of top-down with cache for recognizing and solving structured cases.",
+    "key_insight": "Cache by state.",
+    "when_not_to_use": "Deep recursion can overflow the stack; convert to iterative DP when needed.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "top-down with cache"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of top-down with cache as a focused rule that replaces guesswork with structure. Variant of top-down with cache for recognizing and solving structured cases. Remember this rule while scanning clues: Cache by state. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Deep recursion can overflow the stack; convert to iterative DP when needed."
+  },
+  {
+    "id": "DP.TD.2",
+    "slug": "dp-td-2",
+    "name": "recursion limits",
+    "parent_id": "DP.TD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "recursion limits",
+    "signals": [
+      "recursion limits"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "key must capture the full state"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "recursion limits",
+    "short_title": "recursion limits",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4083,
+    "summary": "Variant of recursion limits for recognizing and solving structured cases.",
+    "key_insight": "Cache by state.",
+    "when_not_to_use": "Deep recursion can overflow the stack; convert to iterative DP when needed.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "recursion limits"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of recursion limits as a focused rule that replaces guesswork with structure. Variant of recursion limits for recognizing and solving structured cases. Remember this rule while scanning clues: Cache by state. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Deep recursion can overflow the stack; convert to iterative DP when needed."
+  },
+  {
+    "id": "DP.TD.3",
+    "slug": "dp-td-3",
+    "name": "converting to iterative",
+    "parent_id": "DP.TD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "converting to iterative",
+    "signals": [
+      "converting to iterative"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "key must capture the full state"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "converting to iterative",
+    "short_title": "converting to iterative",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 8,
+    "path_order": 4084,
+    "summary": "Variant of converting to iterative for recognizing and solving structured cases.",
+    "key_insight": "Cache by state.",
+    "when_not_to_use": "Deep recursion can overflow the stack; convert to iterative DP when needed.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "converting to iterative"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of converting to iterative as a focused rule that replaces guesswork with structure. Variant of converting to iterative for recognizing and solving structured cases. Remember this rule while scanning clues: Cache by state. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Deep recursion can overflow the stack; convert to iterative DP when needed."
+  }
+]

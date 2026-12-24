@@ -1,0 +1,3947 @@
+[
+  {
+    "id": "GRA",
+    "slug": "gra",
+    "name": "Graphs",
+    "parent_id": null,
+    "kind": "domain",
+    "track": "core",
+    "active": true,
+    "definition": "Graphs",
+    "signals": [
+      "Graphs"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "legacy_name": "Graphs",
+    "short_title": "Graphs",
+    "see_also": [],
+    "summary": "Domain grouping for graphs.",
+    "explain_md": "Think of Graphs as a focused rule that replaces guesswork with structure. Domain grouping for graphs. Remember this rule while scanning clues: Use the numbered roadmap stages to move from easy to hard. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid studying an entire domain flat; follow stage order.",
+    "key_insight": "Follow roadmap stages from easy to hard.",
+    "when_not_to_use": "Do not tackle Pro patterns before Basic and Core prerequisites.",
+    "viz": "concept",
+    "animation_level": "C"
+  },
+  {
+    "id": "GRA.RP",
+    "slug": "gra-rp",
+    "name": "Representation and traversal basics",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Representation and traversal basics",
+    "signals": [
+      "Representation and traversal basics"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Representation and traversal basics",
+    "short_title": "Representation and traversal basics",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3400,
+    "summary": "Store a graph as neighbour lists and walk it with a visited set.",
+    "key_insight": "Mark visited to avoid loops.",
+    "when_not_to_use": "Adjacency matrices waste memory on sparse graphs with many nodes.",
+    "viz": "graph",
+    "explain_md": "Think of Representation and traversal basics as a focused rule that replaces guesswork with structure. Store a graph as neighbour lists and walk it with a visited set. Remember this rule while scanning clues: Mark visited to avoid loops. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Adjacency matrices waste memory on sparse graphs with many nodes.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Representation and traversal basics"
+    }
+  },
+  {
+    "id": "GRA.RP.1",
+    "slug": "gra-rp-1",
+    "name": "adjacency list vs matrix vs edge list",
+    "parent_id": "GRA.RP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "adjacency list vs matrix vs edge list",
+    "signals": [
+      "adjacency list vs matrix vs edge list"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "marking visited on push vs pop"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "adjacency list vs matrix vs edge list",
+    "short_title": "adjacency list vs matrix vs edge list",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3468,
+    "summary": "Variant of adjacency list vs matrix vs edge list for recognizing and solving structured cases.",
+    "key_insight": "Mark visited to avoid loops.",
+    "when_not_to_use": "Adjacency matrices waste memory on sparse graphs with many nodes.",
+    "viz": "graph",
+    "example_input": {
+      "note": "adjacency list vs matrix vs edge list"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of adjacency list vs matrix vs edge list as a focused rule that replaces guesswork with structure. Variant of adjacency list vs matrix vs edge list for recognizing and solving structured cases. Remember this rule while scanning clues: Mark visited to avoid loops. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Adjacency matrices waste memory on sparse graphs with many nodes."
+  },
+  {
+    "id": "GRA.RP.2",
+    "slug": "gra-rp-2",
+    "name": "BFS and DFS (recursive, iterative)",
+    "parent_id": "GRA.RP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "BFS and DFS (recursive, iterative)",
+    "signals": [
+      "BFS and DFS (recursive, iterative)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "marking visited on push vs pop"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "BFS and DFS (recursive, iterative)",
+    "short_title": "BFS and DFS (recursive, iterative)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3469,
+    "summary": "Variant of bfs and dfs (recursive, iterative) for recognizing and solving structured cases.",
+    "key_insight": "Mark visited to avoid loops.",
+    "when_not_to_use": "Adjacency matrices waste memory on sparse graphs with many nodes.",
+    "viz": "graph",
+    "example_input": {
+      "note": "BFS and DFS (recursive, iterative)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of BFS and DFS (recursive, iterative) as a focused rule that replaces guesswork with structure. Variant of bfs and dfs (recursive, iterative) for recognizing and solving structured cases. Remember this rule while scanning clues: Mark visited to avoid loops. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Adjacency matrices waste memory on sparse graphs with many nodes."
+  },
+  {
+    "id": "GRA.RP.3",
+    "slug": "gra-rp-3",
+    "name": "grid as a graph (4/8 directions)",
+    "parent_id": "GRA.RP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "grid as a graph (4/8 directions)",
+    "signals": [
+      "grid as a graph (4/8 directions)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "marking visited on push vs pop"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "grid as a graph (4/8 directions)",
+    "short_title": "grid as a graph (4/8 directions)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3470,
+    "summary": "Variant of grid as a graph (4/8 directions) for recognizing and solving structured cases.",
+    "key_insight": "Mark visited to avoid loops.",
+    "when_not_to_use": "Adjacency matrices waste memory on sparse graphs with many nodes.",
+    "viz": "graph",
+    "example_input": {
+      "note": "grid as a graph (4/8 directions)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of grid as a graph (4/8 directions) as a focused rule that replaces guesswork with structure. Variant of grid as a graph (4/8 directions) for recognizing and solving structured cases. Remember this rule while scanning clues: Mark visited to avoid loops. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Adjacency matrices waste memory on sparse graphs with many nodes."
+  },
+  {
+    "id": "GRA.RP.4",
+    "slug": "gra-rp-4",
+    "name": "implicit state-space graphs",
+    "parent_id": "GRA.RP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "implicit state-space graphs",
+    "signals": [
+      "implicit state-space graphs"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "marking visited on push vs pop"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "implicit state-space graphs",
+    "short_title": "implicit state-space graphs",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3471,
+    "summary": "Variant of implicit state-space graphs for recognizing and solving structured cases.",
+    "key_insight": "Mark visited to avoid loops.",
+    "when_not_to_use": "Adjacency matrices waste memory on sparse graphs with many nodes.",
+    "viz": "graph",
+    "example_input": {
+      "note": "implicit state-space graphs"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of implicit state-space graphs as a focused rule that replaces guesswork with structure. Variant of implicit state-space graphs for recognizing and solving structured cases. Remember this rule while scanning clues: Mark visited to avoid loops. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Adjacency matrices waste memory on sparse graphs with many nodes."
+  },
+  {
+    "id": "GRA.RP.5",
+    "slug": "gra-rp-5",
+    "name": "visited-set discipline",
+    "parent_id": "GRA.RP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "visited-set discipline",
+    "signals": [
+      "visited-set discipline"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "marking visited on push vs pop"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "visited-set discipline",
+    "short_title": "visited-set discipline",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3472,
+    "summary": "Variant of visited-set discipline for recognizing and solving structured cases.",
+    "key_insight": "Mark visited to avoid loops.",
+    "when_not_to_use": "Adjacency matrices waste memory on sparse graphs with many nodes.",
+    "viz": "graph",
+    "example_input": {
+      "note": "visited-set discipline"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of visited-set discipline as a focused rule that replaces guesswork with structure. Variant of visited-set discipline for recognizing and solving structured cases. Remember this rule while scanning clues: Mark visited to avoid loops. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Adjacency matrices waste memory on sparse graphs with many nodes."
+  },
+  {
+    "id": "GRA.BF",
+    "slug": "gra-bf",
+    "name": "BFS family",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "BFS family",
+    "signals": [
+      "BFS family"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "BFS family",
+    "short_title": "BFS family",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3600,
+    "summary": "Explore a graph in rings from the start for fewest-step paths.",
+    "key_insight": "Queue order equals distance order.",
+    "when_not_to_use": "If edges have different weights, use Dijkstra instead.",
+    "viz": "grid",
+    "explain_md": "Think of BFS family as a focused rule that replaces guesswork with structure. Explore a graph in rings from the start for fewest-step paths. Remember this rule while scanning clues: Queue order equals distance order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If edges have different weights, use Dijkstra instead.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "BFS family"
+    }
+  },
+  {
+    "id": "GRA.BF.1",
+    "slug": "gra-bf-1",
+    "name": "shortest path in unweighted graph",
+    "parent_id": "GRA.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "shortest path in unweighted graph",
+    "signals": [
+      "shortest path in unweighted graph"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "state must include all that matters (for example keys held)"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "shortest path in unweighted graph",
+    "short_title": "shortest path in unweighted graph",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3673,
+    "summary": "Variant of shortest path in unweighted graph for recognizing and solving structured cases.",
+    "key_insight": "Queue order equals distance order.",
+    "when_not_to_use": "If edges have different weights, use Dijkstra instead.",
+    "viz": "grid",
+    "example_input": {
+      "note": "shortest path in unweighted graph"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of shortest path in unweighted graph as a focused rule that replaces guesswork with structure. Variant of shortest path in unweighted graph for recognizing and solving structured cases. Remember this rule while scanning clues: Queue order equals distance order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If edges have different weights, use Dijkstra instead."
+  },
+  {
+    "id": "GRA.BF.2",
+    "slug": "gra-bf-2",
+    "name": "multi-source BFS (rotting oranges, walls and gates, 01 matrix)",
+    "parent_id": "GRA.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "multi-source BFS (rotting oranges, walls and gates, 01 matrix)",
+    "signals": [
+      "multi-source BFS (rotting oranges, walls and gates, 01 matrix)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "state must include all that matters (for example keys held)"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "multi-source BFS (rotting oranges, walls and gates, 01 matrix)",
+    "short_title": "multi-source BFS (rotting oranges, walls and gates, 01 ma...",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3674,
+    "summary": "Variant of multi-source bfs (rotting oranges, walls and gates, 01 ma... for recognizing and solving structured cases.",
+    "key_insight": "Queue order equals distance order.",
+    "when_not_to_use": "If edges have different weights, use Dijkstra instead.",
+    "viz": "grid",
+    "example_input": {
+      "note": "multi-source BFS (rotting oranges, walls and gates, 01 ma..."
+    },
+    "animation_level": "C",
+    "explain_md": "Think of multi-source BFS (rotting oranges, walls and gates, 01 ma... as a focused rule that replaces guesswork with structure. Variant of multi-source bfs (rotting oranges, walls and gates, 01 ma... for recognizing and solving structured cases. Remember this rule while scanning clues: Queue order equals distance order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If edges have different weights, use Dijkstra instead."
+  },
+  {
+    "id": "GRA.BF.3",
+    "slug": "gra-bf-3",
+    "name": "0-1 BFS with a deque",
+    "parent_id": "GRA.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "0-1 BFS with a deque",
+    "signals": [
+      "0-1 BFS with a deque"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "state must include all that matters (for example keys held)"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "0-1 BFS with a deque",
+    "short_title": "0-1 BFS with a deque",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3675,
+    "summary": "Variant of 0-1 bfs with a deque for recognizing and solving structured cases.",
+    "key_insight": "Queue order equals distance order.",
+    "when_not_to_use": "If edges have different weights, use Dijkstra instead.",
+    "viz": "grid",
+    "example_input": {
+      "note": "0-1 BFS with a deque"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of 0-1 BFS with a deque as a focused rule that replaces guesswork with structure. Variant of 0-1 bfs with a deque for recognizing and solving structured cases. Remember this rule while scanning clues: Queue order equals distance order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If edges have different weights, use Dijkstra instead."
+  },
+  {
+    "id": "GRA.BF.4",
+    "slug": "gra-bf-4",
+    "name": "BFS over states (word ladder, lock, sliding puzzle, bitmask states)",
+    "parent_id": "GRA.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "BFS over states (word ladder, lock, sliding puzzle, bitmask states)",
+    "signals": [
+      "BFS over states (word ladder, lock, sliding puzzle, bitmask states)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "state must include all that matters (for example keys held)"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "BFS over states (word ladder, lock, sliding puzzle, bitmask states)",
+    "short_title": "BFS over states (word ladder, lock, sliding puzzle, bitma...",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3676,
+    "summary": "Variant of bfs over states (word ladder, lock, sliding puzzle, bitma... for recognizing and solving structured cases.",
+    "key_insight": "Queue order equals distance order.",
+    "when_not_to_use": "If edges have different weights, use Dijkstra instead.",
+    "viz": "grid",
+    "example_input": {
+      "note": "BFS over states (word ladder, lock, sliding puzzle, bitma..."
+    },
+    "animation_level": "C",
+    "explain_md": "Think of BFS over states (word ladder, lock, sliding puzzle, bitma... as a focused rule that replaces guesswork with structure. Variant of bfs over states (word ladder, lock, sliding puzzle, bitma... for recognizing and solving structured cases. Remember this rule while scanning clues: Queue order equals distance order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If edges have different weights, use Dijkstra instead."
+  },
+  {
+    "id": "GRA.BF.5",
+    "slug": "gra-bf-5",
+    "name": "bidirectional BFS",
+    "parent_id": "GRA.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "bidirectional BFS",
+    "signals": [
+      "bidirectional BFS"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "state must include all that matters (for example keys held)"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "bidirectional BFS",
+    "short_title": "bidirectional BFS",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3677,
+    "summary": "Variant of bidirectional bfs for recognizing and solving structured cases.",
+    "key_insight": "Queue order equals distance order.",
+    "when_not_to_use": "If edges have different weights, use Dijkstra instead.",
+    "viz": "grid",
+    "example_input": {
+      "note": "bidirectional BFS"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of bidirectional BFS as a focused rule that replaces guesswork with structure. Variant of bidirectional bfs for recognizing and solving structured cases. Remember this rule while scanning clues: Queue order equals distance order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If edges have different weights, use Dijkstra instead."
+  },
+  {
+    "id": "GRA.BF.6",
+    "slug": "gra-bf-6",
+    "name": "level-by-level BFS",
+    "parent_id": "GRA.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "level-by-level BFS",
+    "signals": [
+      "level-by-level BFS"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "state must include all that matters (for example keys held)"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "level-by-level BFS",
+    "short_title": "level-by-level BFS",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3678,
+    "summary": "Variant of level-by-level bfs for recognizing and solving structured cases.",
+    "key_insight": "Queue order equals distance order.",
+    "when_not_to_use": "If edges have different weights, use Dijkstra instead.",
+    "viz": "grid",
+    "example_input": {
+      "note": "level-by-level BFS"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of level-by-level BFS as a focused rule that replaces guesswork with structure. Variant of level-by-level bfs for recognizing and solving structured cases. Remember this rule while scanning clues: Queue order equals distance order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If edges have different weights, use Dijkstra instead."
+  },
+  {
+    "id": "GRA.DF",
+    "slug": "gra-df",
+    "name": "DFS family",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "DFS family",
+    "signals": [
+      "DFS family"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "DFS family",
+    "short_title": "DFS family",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3500,
+    "summary": "Go deep before backing up to count components and find cycles.",
+    "key_insight": "Back up when stuck.",
+    "when_not_to_use": "DFS does not guarantee shortest paths in unweighted graphs.",
+    "viz": "grid",
+    "explain_md": "Think of DFS family as a focused rule that replaces guesswork with structure. Go deep before backing up to count components and find cycles. Remember this rule while scanning clues: Back up when stuck. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: DFS does not guarantee shortest paths in unweighted graphs.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "DFS family"
+    }
+  },
+  {
+    "id": "GRA.DF.1",
+    "slug": "gra-df-1",
+    "name": "connected components and flood fill",
+    "parent_id": "GRA.DF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "connected components and flood fill",
+    "signals": [
+      "connected components and flood fill"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "stack overflow: convert to iterative"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "connected components and flood fill",
+    "short_title": "connected components and flood fill",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3579,
+    "summary": "Variant of connected components and flood fill for recognizing and solving structured cases.",
+    "key_insight": "Back up when stuck.",
+    "when_not_to_use": "DFS does not guarantee shortest paths in unweighted graphs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "connected components and flood fill"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of connected components and flood fill as a focused rule that replaces guesswork with structure. Variant of connected components and flood fill for recognizing and solving structured cases. Remember this rule while scanning clues: Back up when stuck. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: DFS does not guarantee shortest paths in unweighted graphs."
+  },
+  {
+    "id": "GRA.DF.2",
+    "slug": "gra-df-2",
+    "name": "cycle detection (directed with colors, undirected with parent)",
+    "parent_id": "GRA.DF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "cycle detection (directed with colors, undirected with parent)",
+    "signals": [
+      "cycle detection (directed with colors, undirected with parent)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "stack overflow: convert to iterative"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "cycle detection (directed with colors, undirected with parent)",
+    "short_title": "cycle detection (directed with colors, undirected with pa...",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3580,
+    "summary": "Variant of cycle detection (directed with colors, undirected with pa... for recognizing and solving structured cases.",
+    "key_insight": "Back up when stuck.",
+    "when_not_to_use": "DFS does not guarantee shortest paths in unweighted graphs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "cycle detection (directed with colors, undirected with pa..."
+    },
+    "animation_level": "C",
+    "explain_md": "Think of cycle detection (directed with colors, undirected with pa... as a focused rule that replaces guesswork with structure. Variant of cycle detection (directed with colors, undirected with pa... for recognizing and solving structured cases. Remember this rule while scanning clues: Back up when stuck. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: DFS does not guarantee shortest paths in unweighted graphs."
+  },
+  {
+    "id": "GRA.DF.3",
+    "slug": "gra-df-3",
+    "name": "DFS with timestamps (tin/tout, parent, depth)",
+    "parent_id": "GRA.DF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "DFS with timestamps (tin/tout, parent, depth)",
+    "signals": [
+      "DFS with timestamps (tin/tout, parent, depth)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "stack overflow: convert to iterative"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "DFS with timestamps (tin/tout, parent, depth)",
+    "short_title": "DFS with timestamps (tin/tout, parent, depth)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3581,
+    "summary": "Variant of dfs with timestamps (tin/tout, parent, depth) for recognizing and solving structured cases.",
+    "key_insight": "Back up when stuck.",
+    "when_not_to_use": "DFS does not guarantee shortest paths in unweighted graphs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "DFS with timestamps (tin/tout, parent, depth)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of DFS with timestamps (tin/tout, parent, depth) as a focused rule that replaces guesswork with structure. Variant of dfs with timestamps (tin/tout, parent, depth) for recognizing and solving structured cases. Remember this rule while scanning clues: Back up when stuck. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: DFS does not guarantee shortest paths in unweighted graphs."
+  },
+  {
+    "id": "GRA.DF.4",
+    "slug": "gra-df-4",
+    "name": "Euler tour flattening",
+    "parent_id": "GRA.DF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Euler tour flattening",
+    "signals": [
+      "Euler tour flattening"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "stack overflow: convert to iterative"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Euler tour flattening",
+    "short_title": "Euler tour flattening",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3582,
+    "summary": "Variant of euler tour flattening for recognizing and solving structured cases.",
+    "key_insight": "Back up when stuck.",
+    "when_not_to_use": "DFS does not guarantee shortest paths in unweighted graphs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "Euler tour flattening"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Euler tour flattening as a focused rule that replaces guesswork with structure. Variant of euler tour flattening for recognizing and solving structured cases. Remember this rule while scanning clues: Back up when stuck. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: DFS does not guarantee shortest paths in unweighted graphs."
+  },
+  {
+    "id": "GRA.DF.5",
+    "slug": "gra-df-5",
+    "name": "pacific/atlantic style reverse search",
+    "parent_id": "GRA.DF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "pacific/atlantic style reverse search",
+    "signals": [
+      "pacific/atlantic style reverse search"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "stack overflow: convert to iterative"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "pacific/atlantic style reverse search",
+    "short_title": "pacific/atlantic style reverse search",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3583,
+    "summary": "Variant of pacific/atlantic style reverse search for recognizing and solving structured cases.",
+    "key_insight": "Back up when stuck.",
+    "when_not_to_use": "DFS does not guarantee shortest paths in unweighted graphs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "pacific/atlantic style reverse search"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of pacific/atlantic style reverse search as a focused rule that replaces guesswork with structure. Variant of pacific/atlantic style reverse search for recognizing and solving structured cases. Remember this rule while scanning clues: Back up when stuck. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: DFS does not guarantee shortest paths in unweighted graphs."
+  },
+  {
+    "id": "GRA.DF.6",
+    "slug": "gra-df-6",
+    "name": "clone/copy graph",
+    "parent_id": "GRA.DF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "clone/copy graph",
+    "signals": [
+      "clone/copy graph"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "stack overflow: convert to iterative"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "clone/copy graph",
+    "short_title": "clone/copy graph",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3584,
+    "summary": "Variant of clone/copy graph for recognizing and solving structured cases.",
+    "key_insight": "Back up when stuck.",
+    "when_not_to_use": "DFS does not guarantee shortest paths in unweighted graphs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "clone/copy graph"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of clone/copy graph as a focused rule that replaces guesswork with structure. Variant of clone/copy graph for recognizing and solving structured cases. Remember this rule while scanning clues: Back up when stuck. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: DFS does not guarantee shortest paths in unweighted graphs."
+  },
+  {
+    "id": "GRA.DF.7",
+    "slug": "gra-df-7",
+    "name": "backtracking on graphs (all paths)",
+    "parent_id": "GRA.DF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "backtracking on graphs (all paths)",
+    "signals": [
+      "backtracking on graphs (all paths)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "stack overflow: convert to iterative"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "backtracking on graphs (all paths)",
+    "short_title": "backtracking on graphs (all paths)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3585,
+    "summary": "Variant of backtracking on graphs (all paths) for recognizing and solving structured cases.",
+    "key_insight": "Back up when stuck.",
+    "when_not_to_use": "DFS does not guarantee shortest paths in unweighted graphs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "backtracking on graphs (all paths)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of backtracking on graphs (all paths) as a focused rule that replaces guesswork with structure. Variant of backtracking on graphs (all paths) for recognizing and solving structured cases. Remember this rule while scanning clues: Back up when stuck. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: DFS does not guarantee shortest paths in unweighted graphs."
+  },
+  {
+    "id": "GRA.DF.8",
+    "slug": "gra-df-8",
+    "name": "recursion depth limits",
+    "parent_id": "GRA.DF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "recursion depth limits",
+    "signals": [
+      "recursion depth limits"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "stack overflow: convert to iterative"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "recursion depth limits",
+    "short_title": "recursion depth limits",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3586,
+    "summary": "Variant of recursion depth limits for recognizing and solving structured cases.",
+    "key_insight": "Back up when stuck.",
+    "when_not_to_use": "DFS does not guarantee shortest paths in unweighted graphs.",
+    "viz": "grid",
+    "example_input": {
+      "note": "recursion depth limits"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of recursion depth limits as a focused rule that replaces guesswork with structure. Variant of recursion depth limits for recognizing and solving structured cases. Remember this rule while scanning clues: Back up when stuck. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: DFS does not guarantee shortest paths in unweighted graphs."
+  },
+  {
+    "id": "GRA.TS",
+    "slug": "gra-ts",
+    "name": "Topological sort",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Topological sort",
+    "signals": [
+      "Topological sort"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Topological sort",
+    "short_title": "Topological sort",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3700,
+    "summary": "Order tasks so every task comes after its prerequisites.",
+    "key_insight": "Take nodes with zero remaining prerequisites.",
+    "when_not_to_use": "Topological sort fails when the graph contains a directed cycle.",
+    "viz": "graph",
+    "explain_md": "Think of Topological sort as a focused rule that replaces guesswork with structure. Order tasks so every task comes after its prerequisites. Remember this rule while scanning clues: Take nodes with zero remaining prerequisites. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Topological sort fails when the graph contains a directed cycle.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Topological sort"
+    }
+  },
+  {
+    "id": "GRA.TS.1",
+    "slug": "gra-ts-1",
+    "name": "Kahn's algorithm (indegrees)",
+    "parent_id": "GRA.TS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Kahn's algorithm (indegrees)",
+    "signals": [
+      "Kahn's algorithm (indegrees)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "cycle means no order"
+    ],
+    "canonical": [
+      {
+        "source": "cses",
+        "source_id": "1679",
+        "title": "Course Schedule",
+        "url": "https://cses.fi/problemset/task/1679/",
+        "verified": true
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Kahn's algorithm (indegrees)",
+    "short_title": "Kahn's algorithm (indegrees)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3787,
+    "summary": "Variant of kahn's algorithm (indegrees) for recognizing and solving structured cases.",
+    "key_insight": "Take nodes with zero remaining prerequisites.",
+    "when_not_to_use": "Topological sort fails when the graph contains a directed cycle.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Kahn's algorithm (indegrees)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Kahn's algorithm (indegrees) as a focused rule that replaces guesswork with structure. Variant of kahn's algorithm (indegrees) for recognizing and solving structured cases. Remember this rule while scanning clues: Take nodes with zero remaining prerequisites. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Topological sort fails when the graph contains a directed cycle."
+  },
+  {
+    "id": "GRA.TS.2",
+    "slug": "gra-ts-2",
+    "name": "DFS post-order",
+    "parent_id": "GRA.TS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "DFS post-order",
+    "signals": [
+      "DFS post-order"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "cycle means no order"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "DFS post-order",
+    "short_title": "DFS post-order",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3788,
+    "summary": "Variant of dfs post-order for recognizing and solving structured cases.",
+    "key_insight": "Take nodes with zero remaining prerequisites.",
+    "when_not_to_use": "Topological sort fails when the graph contains a directed cycle.",
+    "viz": "graph",
+    "example_input": {
+      "note": "DFS post-order"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of DFS post-order as a focused rule that replaces guesswork with structure. Variant of dfs post-order for recognizing and solving structured cases. Remember this rule while scanning clues: Take nodes with zero remaining prerequisites. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Topological sort fails when the graph contains a directed cycle."
+  },
+  {
+    "id": "GRA.TS.3",
+    "slug": "gra-ts-3",
+    "name": "course schedule",
+    "parent_id": "GRA.TS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "course schedule",
+    "signals": [
+      "course schedule"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "cycle means no order"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "207",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "210",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "course schedule",
+    "short_title": "course schedule",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3789,
+    "summary": "Variant of course schedule for recognizing and solving structured cases.",
+    "key_insight": "Take nodes with zero remaining prerequisites.",
+    "when_not_to_use": "Topological sort fails when the graph contains a directed cycle.",
+    "viz": "graph",
+    "example_input": {
+      "note": "course schedule"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of course schedule as a focused rule that replaces guesswork with structure. Variant of course schedule for recognizing and solving structured cases. Remember this rule while scanning clues: Take nodes with zero remaining prerequisites. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Topological sort fails when the graph contains a directed cycle."
+  },
+  {
+    "id": "GRA.TS.4",
+    "slug": "gra-ts-4",
+    "name": "alien dictionary",
+    "parent_id": "GRA.TS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "alien dictionary",
+    "signals": [
+      "alien dictionary"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "cycle means no order"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "269",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "alien dictionary",
+    "short_title": "alien dictionary",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3790,
+    "summary": "Variant of alien dictionary for recognizing and solving structured cases.",
+    "key_insight": "Take nodes with zero remaining prerequisites.",
+    "when_not_to_use": "Topological sort fails when the graph contains a directed cycle.",
+    "viz": "graph",
+    "example_input": {
+      "note": "alien dictionary"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of alien dictionary as a focused rule that replaces guesswork with structure. Variant of alien dictionary for recognizing and solving structured cases. Remember this rule while scanning clues: Take nodes with zero remaining prerequisites. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Topological sort fails when the graph contains a directed cycle."
+  },
+  {
+    "id": "GRA.TS.5",
+    "slug": "gra-ts-5",
+    "name": "DP over a DAG",
+    "parent_id": "GRA.TS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "DP over a DAG",
+    "signals": [
+      "DP over a DAG"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "cycle means no order"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "DP over a DAG",
+    "short_title": "DP over a DAG",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3791,
+    "summary": "Variant of dp over a dag for recognizing and solving structured cases.",
+    "key_insight": "Take nodes with zero remaining prerequisites.",
+    "when_not_to_use": "Topological sort fails when the graph contains a directed cycle.",
+    "viz": "graph",
+    "example_input": {
+      "note": "DP over a DAG"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of DP over a DAG as a focused rule that replaces guesswork with structure. Variant of dp over a dag for recognizing and solving structured cases. Remember this rule while scanning clues: Take nodes with zero remaining prerequisites. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Topological sort fails when the graph contains a directed cycle."
+  },
+  {
+    "id": "GRA.TS.6",
+    "slug": "gra-ts-6",
+    "name": "parallel courses and longest chain",
+    "parent_id": "GRA.TS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "parallel courses and longest chain",
+    "signals": [
+      "parallel courses and longest chain"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "cycle means no order"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "parallel courses and longest chain",
+    "short_title": "parallel courses and longest chain",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3792,
+    "summary": "Variant of parallel courses and longest chain for recognizing and solving structured cases.",
+    "key_insight": "Take nodes with zero remaining prerequisites.",
+    "when_not_to_use": "Topological sort fails when the graph contains a directed cycle.",
+    "viz": "graph",
+    "example_input": {
+      "note": "parallel courses and longest chain"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of parallel courses and longest chain as a focused rule that replaces guesswork with structure. Variant of parallel courses and longest chain for recognizing and solving structured cases. Remember this rule while scanning clues: Take nodes with zero remaining prerequisites. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Topological sort fails when the graph contains a directed cycle."
+  },
+  {
+    "id": "GRA.TS.7",
+    "slug": "gra-ts-7",
+    "name": "unique ordering detection",
+    "parent_id": "GRA.TS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "unique ordering detection",
+    "signals": [
+      "unique ordering detection"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "cycle means no order"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "unique ordering detection",
+    "short_title": "unique ordering detection",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3793,
+    "summary": "Variant of unique ordering detection for recognizing and solving structured cases.",
+    "key_insight": "Take nodes with zero remaining prerequisites.",
+    "when_not_to_use": "Topological sort fails when the graph contains a directed cycle.",
+    "viz": "graph",
+    "example_input": {
+      "note": "unique ordering detection"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of unique ordering detection as a focused rule that replaces guesswork with structure. Variant of unique ordering detection for recognizing and solving structured cases. Remember this rule while scanning clues: Take nodes with zero remaining prerequisites. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Topological sort fails when the graph contains a directed cycle."
+  },
+  {
+    "id": "GRA.SP",
+    "slug": "gra-sp",
+    "name": "Shortest paths",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Shortest paths",
+    "signals": [
+      "Shortest paths"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Shortest paths",
+    "short_title": "Shortest paths",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5200,
+    "summary": "Find cheapest routes in a weighted graph.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "explain_md": "Think of Shortest paths as a focused rule that replaces guesswork with structure. Find cheapest routes in a weighted graph. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Shortest paths"
+    }
+  },
+  {
+    "id": "GRA.SP.1",
+    "slug": "gra-sp-1",
+    "name": "Dijkstra (heap)",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Dijkstra (heap)",
+    "signals": [
+      "Dijkstra (heap)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Dijkstra (heap)",
+    "short_title": "Dijkstra (heap)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5294,
+    "summary": "Variant of dijkstra (heap) for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Dijkstra (heap)"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of Dijkstra (heap) as a focused rule that replaces guesswork with structure. Variant of dijkstra (heap) for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.SP.2",
+    "slug": "gra-sp-2",
+    "name": "Dijkstra with extra state (k stops, fuel)",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Dijkstra with extra state (k stops, fuel)",
+    "signals": [
+      "Dijkstra with extra state (k stops, fuel)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Dijkstra with extra state (k stops, fuel)",
+    "short_title": "Dijkstra with extra state (k stops, fuel)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5295,
+    "summary": "Variant of dijkstra with extra state (k stops, fuel) for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Dijkstra with extra state (k stops, fuel)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Dijkstra with extra state (k stops, fuel) as a focused rule that replaces guesswork with structure. Variant of dijkstra with extra state (k stops, fuel) for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.SP.3",
+    "slug": "gra-sp-3",
+    "name": "Bellman-Ford and SPFA",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Bellman-Ford and SPFA",
+    "signals": [
+      "Bellman-Ford and SPFA"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Bellman-Ford and SPFA",
+    "short_title": "Bellman-Ford and SPFA",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5296,
+    "summary": "Variant of bellman-ford and spfa for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Bellman-Ford and SPFA"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Bellman-Ford and SPFA as a focused rule that replaces guesswork with structure. Variant of bellman-ford and spfa for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.SP.4",
+    "slug": "gra-sp-4",
+    "name": "Floyd-Warshall",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Floyd-Warshall",
+    "signals": [
+      "Floyd-Warshall"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Floyd-Warshall",
+    "short_title": "Floyd-Warshall",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5297,
+    "summary": "Variant of floyd-warshall for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Floyd-Warshall"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Floyd-Warshall as a focused rule that replaces guesswork with structure. Variant of floyd-warshall for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.SP.5",
+    "slug": "gra-sp-5",
+    "name": "negative cycle detection",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "negative cycle detection",
+    "signals": [
+      "negative cycle detection"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "negative cycle detection",
+    "short_title": "negative cycle detection",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5298,
+    "summary": "Variant of negative cycle detection for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "negative cycle detection"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of negative cycle detection as a focused rule that replaces guesswork with structure. Variant of negative cycle detection for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.SP.6",
+    "slug": "gra-sp-6",
+    "name": "shortest path counting",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "shortest path counting",
+    "signals": [
+      "shortest path counting"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "shortest path counting",
+    "short_title": "shortest path counting",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5200,
+    "summary": "Variant of shortest path counting for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "shortest path counting"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of shortest path counting as a focused rule that replaces guesswork with structure. Variant of shortest path counting for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.SP.7",
+    "slug": "gra-sp-7",
+    "name": "minimax / bottleneck paths (minimize the maximum edge)",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "minimax / bottleneck paths (minimize the maximum edge)",
+    "signals": [
+      "minimax / bottleneck paths (minimize the maximum edge)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "minimax / bottleneck paths (minimize the maximum edge)",
+    "short_title": "minimax / bottleneck paths (minimize the maximum edge)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5201,
+    "summary": "Variant of minimax / bottleneck paths (minimize the maximum edge) for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "minimax / bottleneck paths (minimize the maximum edge)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of minimax / bottleneck paths (minimize the maximum edge) as a focused rule that replaces guesswork with structure. Variant of minimax / bottleneck paths (minimize the maximum edge) for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.SP.8",
+    "slug": "gra-sp-8",
+    "name": "difference constraints",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "difference constraints",
+    "signals": [
+      "difference constraints"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "difference constraints",
+    "short_title": "difference constraints",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5202,
+    "summary": "Variant of difference constraints for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "difference constraints"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of difference constraints as a focused rule that replaces guesswork with structure. Variant of difference constraints for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.SP.9",
+    "slug": "gra-sp-9",
+    "name": "A",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "A",
+    "signals": [
+      "A"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "A",
+    "short_title": "A*",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5203,
+    "summary": "Variant of a* for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "A*"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of A* as a focused rule that replaces guesswork with structure. Variant of a* for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.SP.10",
+    "slug": "gra-sp-10",
+    "name": "Johnson",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Johnson",
+    "signals": [
+      "Johnson"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Johnson",
+    "short_title": "Johnson",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5204,
+    "summary": "Variant of johnson for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Johnson"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Johnson as a focused rule that replaces guesswork with structure. Variant of johnson for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.SP.11",
+    "slug": "gra-sp-11",
+    "name": "0-1 BFS",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "0-1 BFS",
+    "signals": [
+      "0-1 BFS"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "0-1 BFS",
+    "short_title": "0-1 BFS",
+    "see_also": [
+      "GRA.BF.3"
+    ],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5205,
+    "summary": "Variant of 0-1 bfs for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "0-1 BFS"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of 0-1 BFS as a focused rule that replaces guesswork with structure. Variant of 0-1 bfs for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.SP.12",
+    "slug": "gra-sp-12",
+    "name": "multi-criteria paths",
+    "parent_id": "GRA.SP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "multi-criteria paths",
+    "signals": [
+      "multi-criteria paths"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "Dijkstra fails with negative edges"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "multi-criteria paths",
+    "short_title": "multi-criteria paths",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5206,
+    "summary": "Variant of multi-criteria paths for recognizing and solving structured cases.",
+    "key_insight": "Settle the closest unsettled node first.",
+    "when_not_to_use": "Dijkstra breaks on negative edge weights; use Bellman-Ford instead.",
+    "viz": "graph",
+    "example_input": {
+      "note": "multi-criteria paths"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of multi-criteria paths as a focused rule that replaces guesswork with structure. Variant of multi-criteria paths for recognizing and solving structured cases. Remember this rule while scanning clues: Settle the closest unsettled node first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Dijkstra breaks on negative edge weights; use Bellman-Ford instead."
+  },
+  {
+    "id": "GRA.MS",
+    "slug": "gra-ms",
+    "name": "Minimum spanning tree",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Minimum spanning tree",
+    "signals": [
+      "Minimum spanning tree"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Minimum spanning tree",
+    "short_title": "Minimum spanning tree",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5300,
+    "summary": "Connect all nodes with the cheapest edges and no loops.",
+    "key_insight": "Add the cheapest edge that does not close a loop.",
+    "when_not_to_use": "MST minimizes total edge weight, not shortest path between two specific nodes.",
+    "viz": "graph",
+    "explain_md": "Think of Minimum spanning tree as a focused rule that replaces guesswork with structure. Connect all nodes with the cheapest edges and no loops. Remember this rule while scanning clues: Add the cheapest edge that does not close a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: MST minimizes total edge weight, not shortest path between two specific nodes.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Minimum spanning tree"
+    }
+  },
+  {
+    "id": "GRA.MS.1",
+    "slug": "gra-ms-1",
+    "name": "Kruskal + DSU",
+    "parent_id": "GRA.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Kruskal + DSU",
+    "signals": [
+      "Kruskal + DSU"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "duplicates and ties"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Kruskal + DSU",
+    "short_title": "Kruskal + DSU",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5307,
+    "summary": "Variant of kruskal + dsu for recognizing and solving structured cases.",
+    "key_insight": "Add the cheapest edge that does not close a loop.",
+    "when_not_to_use": "MST minimizes total edge weight, not shortest path between two specific nodes.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Kruskal + DSU"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Kruskal + DSU as a focused rule that replaces guesswork with structure. Variant of kruskal + dsu for recognizing and solving structured cases. Remember this rule while scanning clues: Add the cheapest edge that does not close a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: MST minimizes total edge weight, not shortest path between two specific nodes."
+  },
+  {
+    "id": "GRA.MS.2",
+    "slug": "gra-ms-2",
+    "name": "Prim with heap",
+    "parent_id": "GRA.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Prim with heap",
+    "signals": [
+      "Prim with heap"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "duplicates and ties"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Prim with heap",
+    "short_title": "Prim with heap",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5308,
+    "summary": "Variant of prim with heap for recognizing and solving structured cases.",
+    "key_insight": "Add the cheapest edge that does not close a loop.",
+    "when_not_to_use": "MST minimizes total edge weight, not shortest path between two specific nodes.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Prim with heap"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Prim with heap as a focused rule that replaces guesswork with structure. Variant of prim with heap for recognizing and solving structured cases. Remember this rule while scanning clues: Add the cheapest edge that does not close a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: MST minimizes total edge weight, not shortest path between two specific nodes."
+  },
+  {
+    "id": "GRA.MS.3",
+    "slug": "gra-ms-3",
+    "name": "Boruvka",
+    "parent_id": "GRA.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Boruvka",
+    "signals": [
+      "Boruvka"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "duplicates and ties"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Boruvka",
+    "short_title": "Boruvka",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5309,
+    "summary": "Variant of boruvka for recognizing and solving structured cases.",
+    "key_insight": "Add the cheapest edge that does not close a loop.",
+    "when_not_to_use": "MST minimizes total edge weight, not shortest path between two specific nodes.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Boruvka"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Boruvka as a focused rule that replaces guesswork with structure. Variant of boruvka for recognizing and solving structured cases. Remember this rule while scanning clues: Add the cheapest edge that does not close a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: MST minimizes total edge weight, not shortest path between two specific nodes."
+  },
+  {
+    "id": "GRA.MS.4",
+    "slug": "gra-ms-4",
+    "name": "second-best MST",
+    "parent_id": "GRA.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "second-best MST",
+    "signals": [
+      "second-best MST"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "duplicates and ties"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "second-best MST",
+    "short_title": "second-best MST",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5310,
+    "summary": "Variant of second-best mst for recognizing and solving structured cases.",
+    "key_insight": "Add the cheapest edge that does not close a loop.",
+    "when_not_to_use": "MST minimizes total edge weight, not shortest path between two specific nodes.",
+    "viz": "graph",
+    "example_input": {
+      "note": "second-best MST"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of second-best MST as a focused rule that replaces guesswork with structure. Variant of second-best mst for recognizing and solving structured cases. Remember this rule while scanning clues: Add the cheapest edge that does not close a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: MST minimizes total edge weight, not shortest path between two specific nodes."
+  },
+  {
+    "id": "GRA.MS.5",
+    "slug": "gra-ms-5",
+    "name": "MST on implicit/complete graphs",
+    "parent_id": "GRA.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "MST on implicit/complete graphs",
+    "signals": [
+      "MST on implicit/complete graphs"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "duplicates and ties"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "MST on implicit/complete graphs",
+    "short_title": "MST on implicit/complete graphs",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5311,
+    "summary": "Variant of mst on implicit/complete graphs for recognizing and solving structured cases.",
+    "key_insight": "Add the cheapest edge that does not close a loop.",
+    "when_not_to_use": "MST minimizes total edge weight, not shortest path between two specific nodes.",
+    "viz": "graph",
+    "example_input": {
+      "note": "MST on implicit/complete graphs"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of MST on implicit/complete graphs as a focused rule that replaces guesswork with structure. Variant of mst on implicit/complete graphs for recognizing and solving structured cases. Remember this rule while scanning clues: Add the cheapest edge that does not close a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: MST minimizes total edge weight, not shortest path between two specific nodes."
+  },
+  {
+    "id": "GRA.MS.6",
+    "slug": "gra-ms-6",
+    "name": "max spanning tree and MST queries",
+    "parent_id": "GRA.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "max spanning tree and MST queries",
+    "signals": [
+      "max spanning tree and MST queries"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "duplicates and ties"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "max spanning tree and MST queries",
+    "short_title": "max spanning tree and MST queries",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5312,
+    "summary": "Variant of max spanning tree and mst queries for recognizing and solving structured cases.",
+    "key_insight": "Add the cheapest edge that does not close a loop.",
+    "when_not_to_use": "MST minimizes total edge weight, not shortest path between two specific nodes.",
+    "viz": "graph",
+    "example_input": {
+      "note": "max spanning tree and MST queries"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of max spanning tree and MST queries as a focused rule that replaces guesswork with structure. Variant of max spanning tree and mst queries for recognizing and solving structured cases. Remember this rule while scanning clues: Add the cheapest edge that does not close a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: MST minimizes total edge weight, not shortest path between two specific nodes."
+  },
+  {
+    "id": "GRA.CN",
+    "slug": "gra-cn",
+    "name": "Connectivity",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Connectivity",
+    "signals": [
+      "Connectivity"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Connectivity",
+    "short_title": "Connectivity",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7200,
+    "summary": "Find bridges, cut points and SCCs using DFS timestamps.",
+    "key_insight": "Low-link values reveal back edges.",
+    "when_not_to_use": "Keep undirected parent edges separate from real back edges.",
+    "viz": "graph",
+    "explain_md": "Think of Connectivity as a focused rule that replaces guesswork with structure. Find bridges, cut points and SCCs using DFS timestamps. Remember this rule while scanning clues: Low-link values reveal back edges. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep undirected parent edges separate from real back edges.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Connectivity"
+    }
+  },
+  {
+    "id": "GRA.CN.1",
+    "slug": "gra-cn-1",
+    "name": "bridges",
+    "parent_id": "GRA.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "bridges",
+    "signals": [
+      "bridges"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "low-link correctness; parent edge in multigraphs"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "bridges",
+    "short_title": "bridges",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7213,
+    "summary": "Variant of bridges for recognizing and solving structured cases.",
+    "key_insight": "Low-link values reveal back edges.",
+    "when_not_to_use": "Keep undirected parent edges separate from real back edges.",
+    "viz": "graph",
+    "example_input": {
+      "note": "bridges"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of bridges as a focused rule that replaces guesswork with structure. Variant of bridges for recognizing and solving structured cases. Remember this rule while scanning clues: Low-link values reveal back edges. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep undirected parent edges separate from real back edges."
+  },
+  {
+    "id": "GRA.CN.2",
+    "slug": "gra-cn-2",
+    "name": "articulation points",
+    "parent_id": "GRA.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "articulation points",
+    "signals": [
+      "articulation points"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "low-link correctness; parent edge in multigraphs"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "articulation points",
+    "short_title": "articulation points",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7214,
+    "summary": "Variant of articulation points for recognizing and solving structured cases.",
+    "key_insight": "Low-link values reveal back edges.",
+    "when_not_to_use": "Keep undirected parent edges separate from real back edges.",
+    "viz": "graph",
+    "example_input": {
+      "note": "articulation points"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of articulation points as a focused rule that replaces guesswork with structure. Variant of articulation points for recognizing and solving structured cases. Remember this rule while scanning clues: Low-link values reveal back edges. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep undirected parent edges separate from real back edges."
+  },
+  {
+    "id": "GRA.CN.3",
+    "slug": "gra-cn-3",
+    "name": "biconnected components",
+    "parent_id": "GRA.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "biconnected components",
+    "signals": [
+      "biconnected components"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "low-link correctness; parent edge in multigraphs"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "biconnected components",
+    "short_title": "biconnected components",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7215,
+    "summary": "Variant of biconnected components for recognizing and solving structured cases.",
+    "key_insight": "Low-link values reveal back edges.",
+    "when_not_to_use": "Keep undirected parent edges separate from real back edges.",
+    "viz": "graph",
+    "example_input": {
+      "note": "biconnected components"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of biconnected components as a focused rule that replaces guesswork with structure. Variant of biconnected components for recognizing and solving structured cases. Remember this rule while scanning clues: Low-link values reveal back edges. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep undirected parent edges separate from real back edges."
+  },
+  {
+    "id": "GRA.CN.4",
+    "slug": "gra-cn-4",
+    "name": "strongly connected components (Tarjan, Kosaraju)",
+    "parent_id": "GRA.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "strongly connected components (Tarjan, Kosaraju)",
+    "signals": [
+      "strongly connected components (Tarjan, Kosaraju)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "low-link correctness; parent edge in multigraphs"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "strongly connected components (Tarjan, Kosaraju)",
+    "short_title": "strongly connected components (Tarjan, Kosaraju)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7216,
+    "summary": "Variant of strongly connected components (tarjan, kosaraju) for recognizing and solving structured cases.",
+    "key_insight": "Low-link values reveal back edges.",
+    "when_not_to_use": "Keep undirected parent edges separate from real back edges.",
+    "viz": "graph",
+    "example_input": {
+      "note": "strongly connected components (Tarjan, Kosaraju)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of strongly connected components (Tarjan, Kosaraju) as a focused rule that replaces guesswork with structure. Variant of strongly connected components (tarjan, kosaraju) for recognizing and solving structured cases. Remember this rule while scanning clues: Low-link values reveal back edges. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep undirected parent edges separate from real back edges."
+  },
+  {
+    "id": "GRA.CN.5",
+    "slug": "gra-cn-5",
+    "name": "condensation DAG",
+    "parent_id": "GRA.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "condensation DAG",
+    "signals": [
+      "condensation DAG"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "low-link correctness; parent edge in multigraphs"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "condensation DAG",
+    "short_title": "condensation DAG",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7217,
+    "summary": "Variant of condensation dag for recognizing and solving structured cases.",
+    "key_insight": "Low-link values reveal back edges.",
+    "when_not_to_use": "Keep undirected parent edges separate from real back edges.",
+    "viz": "graph",
+    "example_input": {
+      "note": "condensation DAG"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of condensation DAG as a focused rule that replaces guesswork with structure. Variant of condensation dag for recognizing and solving structured cases. Remember this rule while scanning clues: Low-link values reveal back edges. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep undirected parent edges separate from real back edges."
+  },
+  {
+    "id": "GRA.CN.6",
+    "slug": "gra-cn-6",
+    "name": "2-SAT",
+    "parent_id": "GRA.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "2-SAT",
+    "signals": [
+      "2-SAT"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "low-link correctness; parent edge in multigraphs"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "2-SAT",
+    "short_title": "2-SAT",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7218,
+    "summary": "Variant of 2-sat for recognizing and solving structured cases.",
+    "key_insight": "Low-link values reveal back edges.",
+    "when_not_to_use": "Keep undirected parent edges separate from real back edges.",
+    "viz": "graph",
+    "example_input": {
+      "note": "2-SAT"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of 2-SAT as a focused rule that replaces guesswork with structure. Variant of 2-sat for recognizing and solving structured cases. Remember this rule while scanning clues: Low-link values reveal back edges. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep undirected parent edges separate from real back edges."
+  },
+  {
+    "id": "GRA.CN.7",
+    "slug": "gra-cn-7",
+    "name": "strong orientation",
+    "parent_id": "GRA.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "strong orientation",
+    "signals": [
+      "strong orientation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "low-link correctness; parent edge in multigraphs"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "strong orientation",
+    "short_title": "strong orientation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7219,
+    "summary": "Variant of strong orientation for recognizing and solving structured cases.",
+    "key_insight": "Low-link values reveal back edges.",
+    "when_not_to_use": "Keep undirected parent edges separate from real back edges.",
+    "viz": "graph",
+    "example_input": {
+      "note": "strong orientation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of strong orientation as a focused rule that replaces guesswork with structure. Variant of strong orientation for recognizing and solving structured cases. Remember this rule while scanning clues: Low-link values reveal back edges. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep undirected parent edges separate from real back edges."
+  },
+  {
+    "id": "GRA.CN.8",
+    "slug": "gra-cn-8",
+    "name": "dynamic connectivity offline",
+    "parent_id": "GRA.CN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "dynamic connectivity offline",
+    "signals": [
+      "dynamic connectivity offline"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "low-link correctness; parent edge in multigraphs"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "dynamic connectivity offline",
+    "short_title": "dynamic connectivity offline",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7220,
+    "summary": "Variant of dynamic connectivity offline for recognizing and solving structured cases.",
+    "key_insight": "Low-link values reveal back edges.",
+    "when_not_to_use": "Keep undirected parent edges separate from real back edges.",
+    "viz": "graph",
+    "example_input": {
+      "note": "dynamic connectivity offline"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of dynamic connectivity offline as a focused rule that replaces guesswork with structure. Variant of dynamic connectivity offline for recognizing and solving structured cases. Remember this rule while scanning clues: Low-link values reveal back edges. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Keep undirected parent edges separate from real back edges."
+  },
+  {
+    "id": "GRA.EU",
+    "slug": "gra-eu",
+    "name": "Eulerian and Hamiltonian",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Eulerian and Hamiltonian",
+    "signals": [
+      "Eulerian and Hamiltonian"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Eulerian and Hamiltonian",
+    "short_title": "Eulerian and Hamiltonian",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7300,
+    "summary": "Walk every edge exactly once using node degree rules.",
+    "key_insight": "Degrees decide if an Euler walk exists.",
+    "when_not_to_use": "Check connectivity of non-isolated vertices before running Hierholzer.",
+    "viz": "graph",
+    "explain_md": "Think of Eulerian and Hamiltonian as a focused rule that replaces guesswork with structure. Walk every edge exactly once using node degree rules. Remember this rule while scanning clues: Degrees decide if an Euler walk exists. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check connectivity of non-isolated vertices before running Hierholzer.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Eulerian and Hamiltonian"
+    }
+  },
+  {
+    "id": "GRA.EU.1",
+    "slug": "gra-eu-1",
+    "name": "Hierholzer for Euler path/circuit",
+    "parent_id": "GRA.EU",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Hierholzer for Euler path/circuit",
+    "signals": [
+      "Hierholzer for Euler path/circuit"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "lexicographic ordering"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Hierholzer for Euler path/circuit",
+    "short_title": "Hierholzer for Euler path/circuit",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7321,
+    "summary": "Variant of hierholzer for euler path/circuit for recognizing and solving structured cases.",
+    "key_insight": "Degrees decide if an Euler walk exists.",
+    "when_not_to_use": "Check connectivity of non-isolated vertices before running Hierholzer.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Hierholzer for Euler path/circuit"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Hierholzer for Euler path/circuit as a focused rule that replaces guesswork with structure. Variant of hierholzer for euler path/circuit for recognizing and solving structured cases. Remember this rule while scanning clues: Degrees decide if an Euler walk exists. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check connectivity of non-isolated vertices before running Hierholzer."
+  },
+  {
+    "id": "GRA.EU.2",
+    "slug": "gra-eu-2",
+    "name": "Euler conditions (degrees)",
+    "parent_id": "GRA.EU",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Euler conditions (degrees)",
+    "signals": [
+      "Euler conditions (degrees)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "lexicographic ordering"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Euler conditions (degrees)",
+    "short_title": "Euler conditions (degrees)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7322,
+    "summary": "Variant of euler conditions (degrees) for recognizing and solving structured cases.",
+    "key_insight": "Degrees decide if an Euler walk exists.",
+    "when_not_to_use": "Check connectivity of non-isolated vertices before running Hierholzer.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Euler conditions (degrees)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Euler conditions (degrees) as a focused rule that replaces guesswork with structure. Variant of euler conditions (degrees) for recognizing and solving structured cases. Remember this rule while scanning clues: Degrees decide if an Euler walk exists. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check connectivity of non-isolated vertices before running Hierholzer."
+  },
+  {
+    "id": "GRA.EU.3",
+    "slug": "gra-eu-3",
+    "name": "reconstruct itinerary",
+    "parent_id": "GRA.EU",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "reconstruct itinerary",
+    "signals": [
+      "reconstruct itinerary"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "lexicographic ordering"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "reconstruct itinerary",
+    "short_title": "reconstruct itinerary",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7323,
+    "summary": "Variant of reconstruct itinerary for recognizing and solving structured cases.",
+    "key_insight": "Degrees decide if an Euler walk exists.",
+    "when_not_to_use": "Check connectivity of non-isolated vertices before running Hierholzer.",
+    "viz": "graph",
+    "example_input": {
+      "note": "reconstruct itinerary"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of reconstruct itinerary as a focused rule that replaces guesswork with structure. Variant of reconstruct itinerary for recognizing and solving structured cases. Remember this rule while scanning clues: Degrees decide if an Euler walk exists. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check connectivity of non-isolated vertices before running Hierholzer."
+  },
+  {
+    "id": "GRA.EU.4",
+    "slug": "gra-eu-4",
+    "name": "de Bruijn sequences",
+    "parent_id": "GRA.EU",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "de Bruijn sequences",
+    "signals": [
+      "de Bruijn sequences"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "lexicographic ordering"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "de Bruijn sequences",
+    "short_title": "de Bruijn sequences",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7324,
+    "summary": "Variant of de bruijn sequences for recognizing and solving structured cases.",
+    "key_insight": "Degrees decide if an Euler walk exists.",
+    "when_not_to_use": "Check connectivity of non-isolated vertices before running Hierholzer.",
+    "viz": "graph",
+    "example_input": {
+      "note": "de Bruijn sequences"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of de Bruijn sequences as a focused rule that replaces guesswork with structure. Variant of de bruijn sequences for recognizing and solving structured cases. Remember this rule while scanning clues: Degrees decide if an Euler walk exists. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check connectivity of non-isolated vertices before running Hierholzer."
+  },
+  {
+    "id": "GRA.EU.5",
+    "slug": "gra-eu-5",
+    "name": "Hamiltonian path via bitmask DP",
+    "parent_id": "GRA.EU",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Hamiltonian path via bitmask DP",
+    "signals": [
+      "Hamiltonian path via bitmask DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "lexicographic ordering"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Hamiltonian path via bitmask DP",
+    "short_title": "Hamiltonian path via bitmask DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7325,
+    "summary": "Variant of hamiltonian path via bitmask dp for recognizing and solving structured cases.",
+    "key_insight": "Degrees decide if an Euler walk exists.",
+    "when_not_to_use": "Check connectivity of non-isolated vertices before running Hierholzer.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Hamiltonian path via bitmask DP"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Hamiltonian path via bitmask DP as a focused rule that replaces guesswork with structure. Variant of hamiltonian path via bitmask dp for recognizing and solving structured cases. Remember this rule while scanning clues: Degrees decide if an Euler walk exists. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check connectivity of non-isolated vertices before running Hierholzer."
+  },
+  {
+    "id": "GRA.FL",
+    "slug": "gra-fl",
+    "name": "Flows and matching",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Flows and matching",
+    "signals": [
+      "Flows and matching"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Flows and matching",
+    "short_title": "Flows and matching",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7600,
+    "summary": "Push maximum flow through a capacitated network or pair items up.",
+    "key_insight": "Augmenting paths add flow until none remain.",
+    "when_not_to_use": "Smaller bipartite or greedy problems rarely need full flow machinery.",
+    "viz": "graph",
+    "explain_md": "Think of Flows and matching as a focused rule that replaces guesswork with structure. Push maximum flow through a capacitated network or pair items up. Remember this rule while scanning clues: Augmenting paths add flow until none remain. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Smaller bipartite or greedy problems rarely need full flow machinery.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Flows and matching"
+    }
+  },
+  {
+    "id": "GRA.FL.1",
+    "slug": "gra-fl-1",
+    "name": "max flow (Edmonds-Karp, Dinic)",
+    "parent_id": "GRA.FL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "max flow (Edmonds-Karp, Dinic)",
+    "signals": [
+      "max flow (Edmonds-Karp, Dinic)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "graph modeling is the hard part"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "max flow (Edmonds-Karp, Dinic)",
+    "short_title": "max flow (Edmonds-Karp, Dinic)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7626,
+    "summary": "Variant of max flow (edmonds-karp, dinic) for recognizing and solving structured cases.",
+    "key_insight": "Augmenting paths add flow until none remain.",
+    "when_not_to_use": "Smaller bipartite or greedy problems rarely need full flow machinery.",
+    "viz": "graph",
+    "example_input": {
+      "note": "max flow (Edmonds-Karp, Dinic)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of max flow (Edmonds-Karp, Dinic) as a focused rule that replaces guesswork with structure. Variant of max flow (edmonds-karp, dinic) for recognizing and solving structured cases. Remember this rule while scanning clues: Augmenting paths add flow until none remain. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Smaller bipartite or greedy problems rarely need full flow machinery."
+  },
+  {
+    "id": "GRA.FL.2",
+    "slug": "gra-fl-2",
+    "name": "min cut",
+    "parent_id": "GRA.FL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "min cut",
+    "signals": [
+      "min cut"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "graph modeling is the hard part"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "min cut",
+    "short_title": "min cut",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7627,
+    "summary": "Variant of min cut for recognizing and solving structured cases.",
+    "key_insight": "Augmenting paths add flow until none remain.",
+    "when_not_to_use": "Smaller bipartite or greedy problems rarely need full flow machinery.",
+    "viz": "graph",
+    "example_input": {
+      "note": "min cut"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of min cut as a focused rule that replaces guesswork with structure. Variant of min cut for recognizing and solving structured cases. Remember this rule while scanning clues: Augmenting paths add flow until none remain. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Smaller bipartite or greedy problems rarely need full flow machinery."
+  },
+  {
+    "id": "GRA.FL.3",
+    "slug": "gra-fl-3",
+    "name": "bipartite matching (Kuhn, Hopcroft-Karp)",
+    "parent_id": "GRA.FL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "bipartite matching (Kuhn, Hopcroft-Karp)",
+    "signals": [
+      "bipartite matching (Kuhn, Hopcroft-Karp)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "graph modeling is the hard part"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "bipartite matching (Kuhn, Hopcroft-Karp)",
+    "short_title": "bipartite matching (Kuhn, Hopcroft-Karp)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7628,
+    "summary": "Variant of bipartite matching (kuhn, hopcroft-karp) for recognizing and solving structured cases.",
+    "key_insight": "Augmenting paths add flow until none remain.",
+    "when_not_to_use": "Smaller bipartite or greedy problems rarely need full flow machinery.",
+    "viz": "graph",
+    "example_input": {
+      "note": "bipartite matching (Kuhn, Hopcroft-Karp)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of bipartite matching (Kuhn, Hopcroft-Karp) as a focused rule that replaces guesswork with structure. Variant of bipartite matching (kuhn, hopcroft-karp) for recognizing and solving structured cases. Remember this rule while scanning clues: Augmenting paths add flow until none remain. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Smaller bipartite or greedy problems rarely need full flow machinery."
+  },
+  {
+    "id": "GRA.FL.4",
+    "slug": "gra-fl-4",
+    "name": "assignment problem (Hungarian)",
+    "parent_id": "GRA.FL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "assignment problem (Hungarian)",
+    "signals": [
+      "assignment problem (Hungarian)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "graph modeling is the hard part"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "assignment problem (Hungarian)",
+    "short_title": "assignment problem (Hungarian)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7629,
+    "summary": "Variant of assignment problem (hungarian) for recognizing and solving structured cases.",
+    "key_insight": "Augmenting paths add flow until none remain.",
+    "when_not_to_use": "Smaller bipartite or greedy problems rarely need full flow machinery.",
+    "viz": "graph",
+    "example_input": {
+      "note": "assignment problem (Hungarian)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of assignment problem (Hungarian) as a focused rule that replaces guesswork with structure. Variant of assignment problem (hungarian) for recognizing and solving structured cases. Remember this rule while scanning clues: Augmenting paths add flow until none remain. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Smaller bipartite or greedy problems rarely need full flow machinery."
+  },
+  {
+    "id": "GRA.FL.5",
+    "slug": "gra-fl-5",
+    "name": "min-cost max-flow",
+    "parent_id": "GRA.FL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "min-cost max-flow",
+    "signals": [
+      "min-cost max-flow"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "graph modeling is the hard part"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "min-cost max-flow",
+    "short_title": "min-cost max-flow",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7630,
+    "summary": "Variant of min-cost max-flow for recognizing and solving structured cases.",
+    "key_insight": "Augmenting paths add flow until none remain.",
+    "when_not_to_use": "Smaller bipartite or greedy problems rarely need full flow machinery.",
+    "viz": "graph",
+    "example_input": {
+      "note": "min-cost max-flow"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of min-cost max-flow as a focused rule that replaces guesswork with structure. Variant of min-cost max-flow for recognizing and solving structured cases. Remember this rule while scanning clues: Augmenting paths add flow until none remain. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Smaller bipartite or greedy problems rarely need full flow machinery."
+  },
+  {
+    "id": "GRA.FL.6",
+    "slug": "gra-fl-6",
+    "name": "flows with demands",
+    "parent_id": "GRA.FL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "flows with demands",
+    "signals": [
+      "flows with demands"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "graph modeling is the hard part"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "flows with demands",
+    "short_title": "flows with demands",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7631,
+    "summary": "Variant of flows with demands for recognizing and solving structured cases.",
+    "key_insight": "Augmenting paths add flow until none remain.",
+    "when_not_to_use": "Smaller bipartite or greedy problems rarely need full flow machinery.",
+    "viz": "graph",
+    "example_input": {
+      "note": "flows with demands"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of flows with demands as a focused rule that replaces guesswork with structure. Variant of flows with demands for recognizing and solving structured cases. Remember this rule while scanning clues: Augmenting paths add flow until none remain. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Smaller bipartite or greedy problems rarely need full flow machinery."
+  },
+  {
+    "id": "GRA.FL.7",
+    "slug": "gra-fl-7",
+    "name": "project selection and closure",
+    "parent_id": "GRA.FL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "project selection and closure",
+    "signals": [
+      "project selection and closure"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "graph modeling is the hard part"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "project selection and closure",
+    "short_title": "project selection and closure",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7632,
+    "summary": "Variant of project selection and closure for recognizing and solving structured cases.",
+    "key_insight": "Augmenting paths add flow until none remain.",
+    "when_not_to_use": "Smaller bipartite or greedy problems rarely need full flow machinery.",
+    "viz": "graph",
+    "example_input": {
+      "note": "project selection and closure"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of project selection and closure as a focused rule that replaces guesswork with structure. Variant of project selection and closure for recognizing and solving structured cases. Remember this rule while scanning clues: Augmenting paths add flow until none remain. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Smaller bipartite or greedy problems rarely need full flow machinery."
+  },
+  {
+    "id": "GRA.FL.8",
+    "slug": "gra-fl-8",
+    "name": "Konig's theorem and vertex covers",
+    "parent_id": "GRA.FL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Konig's theorem and vertex covers",
+    "signals": [
+      "Konig's theorem and vertex covers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "graph modeling is the hard part"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Konig's theorem and vertex covers",
+    "short_title": "Konig's theorem and vertex covers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7633,
+    "summary": "Variant of konig's theorem and vertex covers for recognizing and solving structured cases.",
+    "key_insight": "Augmenting paths add flow until none remain.",
+    "when_not_to_use": "Smaller bipartite or greedy problems rarely need full flow machinery.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Konig's theorem and vertex covers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Konig's theorem and vertex covers as a focused rule that replaces guesswork with structure. Variant of konig's theorem and vertex covers for recognizing and solving structured cases. Remember this rule while scanning clues: Augmenting paths add flow until none remain. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Smaller bipartite or greedy problems rarely need full flow machinery."
+  },
+  {
+    "id": "GRA.BP",
+    "slug": "gra-bp",
+    "name": "Bipartite and coloring",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Bipartite and coloring",
+    "signals": [
+      "Bipartite and coloring"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Bipartite and coloring",
+    "short_title": "Bipartite and coloring",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3900,
+    "summary": "Split nodes into two groups with every edge crossing between them.",
+    "key_insight": "An odd cycle makes 2-colouring impossible.",
+    "when_not_to_use": "Run colouring over every disconnected component, not just node 0.",
+    "viz": "graph",
+    "explain_md": "Think of Bipartite and coloring as a focused rule that replaces guesswork with structure. Split nodes into two groups with every edge crossing between them. Remember this rule while scanning clues: An odd cycle makes 2-colouring impossible. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Run colouring over every disconnected component, not just node 0.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Bipartite and coloring"
+    }
+  },
+  {
+    "id": "GRA.BP.1",
+    "slug": "gra-bp-1",
+    "name": "bipartite check (BFS/DFS/DSU)",
+    "parent_id": "GRA.BP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "bipartite check (BFS/DFS/DSU)",
+    "signals": [
+      "bipartite check (BFS/DFS/DSU)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "disconnected graphs"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "bipartite check (BFS/DFS/DSU)",
+    "short_title": "bipartite check (BFS/DFS/DSU)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3934,
+    "summary": "Variant of bipartite check (bfs/dfs/dsu) for recognizing and solving structured cases.",
+    "key_insight": "An odd cycle makes 2-colouring impossible.",
+    "when_not_to_use": "Run colouring over every disconnected component, not just node 0.",
+    "viz": "graph",
+    "example_input": {
+      "note": "bipartite check (BFS/DFS/DSU)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of bipartite check (BFS/DFS/DSU) as a focused rule that replaces guesswork with structure. Variant of bipartite check (bfs/dfs/dsu) for recognizing and solving structured cases. Remember this rule while scanning clues: An odd cycle makes 2-colouring impossible. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Run colouring over every disconnected component, not just node 0."
+  },
+  {
+    "id": "GRA.BP.2",
+    "slug": "gra-bp-2",
+    "name": "possible bipartition",
+    "parent_id": "GRA.BP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "possible bipartition",
+    "signals": [
+      "possible bipartition"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "disconnected graphs"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "785",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "886",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "possible bipartition",
+    "short_title": "possible bipartition",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3935,
+    "summary": "Variant of possible bipartition for recognizing and solving structured cases.",
+    "key_insight": "An odd cycle makes 2-colouring impossible.",
+    "when_not_to_use": "Run colouring over every disconnected component, not just node 0.",
+    "viz": "graph",
+    "example_input": {
+      "note": "possible bipartition"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of possible bipartition as a focused rule that replaces guesswork with structure. Variant of possible bipartition for recognizing and solving structured cases. Remember this rule while scanning clues: An odd cycle makes 2-colouring impossible. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Run colouring over every disconnected component, not just node 0."
+  },
+  {
+    "id": "GRA.BP.3",
+    "slug": "gra-bp-3",
+    "name": "odd cycle logic",
+    "parent_id": "GRA.BP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "odd cycle logic",
+    "signals": [
+      "odd cycle logic"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "disconnected graphs"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "odd cycle logic",
+    "short_title": "odd cycle logic",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3936,
+    "summary": "Variant of odd cycle logic for recognizing and solving structured cases.",
+    "key_insight": "An odd cycle makes 2-colouring impossible.",
+    "when_not_to_use": "Run colouring over every disconnected component, not just node 0.",
+    "viz": "graph",
+    "example_input": {
+      "note": "odd cycle logic"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of odd cycle logic as a focused rule that replaces guesswork with structure. Variant of odd cycle logic for recognizing and solving structured cases. Remember this rule while scanning clues: An odd cycle makes 2-colouring impossible. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Run colouring over every disconnected component, not just node 0."
+  },
+  {
+    "id": "GRA.BP.4",
+    "slug": "gra-bp-4",
+    "name": "graph coloring heuristics",
+    "parent_id": "GRA.BP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "graph coloring heuristics",
+    "signals": [
+      "graph coloring heuristics"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "disconnected graphs"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "graph coloring heuristics",
+    "short_title": "graph coloring heuristics",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3937,
+    "summary": "Variant of graph coloring heuristics for recognizing and solving structured cases.",
+    "key_insight": "An odd cycle makes 2-colouring impossible.",
+    "when_not_to_use": "Run colouring over every disconnected component, not just node 0.",
+    "viz": "graph",
+    "example_input": {
+      "note": "graph coloring heuristics"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of graph coloring heuristics as a focused rule that replaces guesswork with structure. Variant of graph coloring heuristics for recognizing and solving structured cases. Remember this rule while scanning clues: An odd cycle makes 2-colouring impossible. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Run colouring over every disconnected component, not just node 0."
+  },
+  {
+    "id": "GRA.TA",
+    "slug": "gra-ta",
+    "name": "Tree algorithms on graphs",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Tree algorithms on graphs",
+    "signals": [
+      "Tree algorithms on graphs"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Tree algorithms on graphs",
+    "short_title": "Tree algorithms on graphs",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7500,
+    "summary": "Answer tree distance, ancestor and subtree queries quickly.",
+    "key_insight": "Precompute from a root.",
+    "when_not_to_use": "General graphs with cycles require different shortest-path tools.",
+    "viz": "tree",
+    "explain_md": "Think of Tree algorithms on graphs as a focused rule that replaces guesswork with structure. Answer tree distance, ancestor and subtree queries quickly. Remember this rule while scanning clues: Precompute from a root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: General graphs with cycles require different shortest-path tools.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Tree algorithms on graphs"
+    }
+  },
+  {
+    "id": "GRA.TA.1",
+    "slug": "gra-ta-1",
+    "name": "diameter and centers",
+    "parent_id": "GRA.TA",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "diameter and centers",
+    "signals": [
+      "diameter and centers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "root choice and recursion depth"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "diameter and centers",
+    "short_title": "diameter and centers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7538,
+    "summary": "Variant of diameter and centers for recognizing and solving structured cases.",
+    "key_insight": "Precompute from a root.",
+    "when_not_to_use": "General graphs with cycles require different shortest-path tools.",
+    "viz": "tree",
+    "example_input": {
+      "note": "diameter and centers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of diameter and centers as a focused rule that replaces guesswork with structure. Variant of diameter and centers for recognizing and solving structured cases. Remember this rule while scanning clues: Precompute from a root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: General graphs with cycles require different shortest-path tools."
+  },
+  {
+    "id": "GRA.TA.2",
+    "slug": "gra-ta-2",
+    "name": "LCA (binary lifting, Euler tour + RMQ, Tarjan offline)",
+    "parent_id": "GRA.TA",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "LCA (binary lifting, Euler tour + RMQ, Tarjan offline)",
+    "signals": [
+      "LCA (binary lifting, Euler tour + RMQ, Tarjan offline)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "root choice and recursion depth"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "LCA (binary lifting, Euler tour + RMQ, Tarjan offline)",
+    "short_title": "LCA (binary lifting, Euler tour + RMQ, Tarjan offline)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7539,
+    "summary": "Variant of lca (binary lifting, euler tour + rmq, tarjan offline) for recognizing and solving structured cases.",
+    "key_insight": "Precompute from a root.",
+    "when_not_to_use": "General graphs with cycles require different shortest-path tools.",
+    "viz": "tree",
+    "example_input": {
+      "note": "LCA (binary lifting, Euler tour + RMQ, Tarjan offline)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of LCA (binary lifting, Euler tour + RMQ, Tarjan offline) as a focused rule that replaces guesswork with structure. Variant of lca (binary lifting, euler tour + rmq, tarjan offline) for recognizing and solving structured cases. Remember this rule while scanning clues: Precompute from a root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: General graphs with cycles require different shortest-path tools."
+  },
+  {
+    "id": "GRA.TA.3",
+    "slug": "gra-ta-3",
+    "name": "heavy-light decomposition",
+    "parent_id": "GRA.TA",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "heavy-light decomposition",
+    "signals": [
+      "heavy-light decomposition"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "root choice and recursion depth"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "heavy-light decomposition",
+    "short_title": "heavy-light decomposition",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7540,
+    "summary": "Variant of heavy-light decomposition for recognizing and solving structured cases.",
+    "key_insight": "Precompute from a root.",
+    "when_not_to_use": "General graphs with cycles require different shortest-path tools.",
+    "viz": "tree",
+    "example_input": {
+      "note": "heavy-light decomposition"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of heavy-light decomposition as a focused rule that replaces guesswork with structure. Variant of heavy-light decomposition for recognizing and solving structured cases. Remember this rule while scanning clues: Precompute from a root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: General graphs with cycles require different shortest-path tools."
+  },
+  {
+    "id": "GRA.TA.4",
+    "slug": "gra-ta-4",
+    "name": "centroid decomposition",
+    "parent_id": "GRA.TA",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "centroid decomposition",
+    "signals": [
+      "centroid decomposition"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "root choice and recursion depth"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "centroid decomposition",
+    "short_title": "centroid decomposition",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7541,
+    "summary": "Variant of centroid decomposition for recognizing and solving structured cases.",
+    "key_insight": "Precompute from a root.",
+    "when_not_to_use": "General graphs with cycles require different shortest-path tools.",
+    "viz": "tree",
+    "example_input": {
+      "note": "centroid decomposition"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of centroid decomposition as a focused rule that replaces guesswork with structure. Variant of centroid decomposition for recognizing and solving structured cases. Remember this rule while scanning clues: Precompute from a root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: General graphs with cycles require different shortest-path tools."
+  },
+  {
+    "id": "GRA.TA.5",
+    "slug": "gra-ta-5",
+    "name": "rerooting",
+    "parent_id": "GRA.TA",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "rerooting",
+    "signals": [
+      "rerooting"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "root choice and recursion depth"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "rerooting",
+    "short_title": "rerooting",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7542,
+    "summary": "Variant of rerooting for recognizing and solving structured cases.",
+    "key_insight": "Precompute from a root.",
+    "when_not_to_use": "General graphs with cycles require different shortest-path tools.",
+    "viz": "tree",
+    "example_input": {
+      "note": "rerooting"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of rerooting as a focused rule that replaces guesswork with structure. Variant of rerooting for recognizing and solving structured cases. Remember this rule while scanning clues: Precompute from a root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: General graphs with cycles require different shortest-path tools."
+  },
+  {
+    "id": "GRA.TA.6",
+    "slug": "gra-ta-6",
+    "name": "small-to-large merging",
+    "parent_id": "GRA.TA",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "small-to-large merging",
+    "signals": [
+      "small-to-large merging"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "root choice and recursion depth"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "small-to-large merging",
+    "short_title": "small-to-large merging",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7543,
+    "summary": "Variant of small-to-large merging for recognizing and solving structured cases.",
+    "key_insight": "Precompute from a root.",
+    "when_not_to_use": "General graphs with cycles require different shortest-path tools.",
+    "viz": "tree",
+    "example_input": {
+      "note": "small-to-large merging"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of small-to-large merging as a focused rule that replaces guesswork with structure. Variant of small-to-large merging for recognizing and solving structured cases. Remember this rule while scanning clues: Precompute from a root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: General graphs with cycles require different shortest-path tools."
+  },
+  {
+    "id": "GRA.TA.7",
+    "slug": "gra-ta-7",
+    "name": "tree isomorphism and hashing",
+    "parent_id": "GRA.TA",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "tree isomorphism and hashing",
+    "signals": [
+      "tree isomorphism and hashing"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "root choice and recursion depth"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "tree isomorphism and hashing",
+    "short_title": "tree isomorphism and hashing",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7544,
+    "summary": "Variant of tree isomorphism and hashing for recognizing and solving structured cases.",
+    "key_insight": "Precompute from a root.",
+    "when_not_to_use": "General graphs with cycles require different shortest-path tools.",
+    "viz": "tree",
+    "example_input": {
+      "note": "tree isomorphism and hashing"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of tree isomorphism and hashing as a focused rule that replaces guesswork with structure. Variant of tree isomorphism and hashing for recognizing and solving structured cases. Remember this rule while scanning clues: Precompute from a root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: General graphs with cycles require different shortest-path tools."
+  },
+  {
+    "id": "GRA.TA.8",
+    "slug": "gra-ta-8",
+    "name": "Prufer codes",
+    "parent_id": "GRA.TA",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Prufer codes",
+    "signals": [
+      "Prufer codes"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "root choice and recursion depth"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Prufer codes",
+    "short_title": "Prufer codes",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7545,
+    "summary": "Variant of prufer codes for recognizing and solving structured cases.",
+    "key_insight": "Precompute from a root.",
+    "when_not_to_use": "General graphs with cycles require different shortest-path tools.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Prufer codes"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Prufer codes as a focused rule that replaces guesswork with structure. Variant of prufer codes for recognizing and solving structured cases. Remember this rule while scanning clues: Precompute from a root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: General graphs with cycles require different shortest-path tools."
+  },
+  {
+    "id": "GRA.TA.9",
+    "slug": "gra-ta-9",
+    "name": "virtual trees",
+    "parent_id": "GRA.TA",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "virtual trees",
+    "signals": [
+      "virtual trees"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "root choice and recursion depth"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "virtual trees",
+    "short_title": "virtual trees",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7546,
+    "summary": "Variant of virtual trees for recognizing and solving structured cases.",
+    "key_insight": "Precompute from a root.",
+    "when_not_to_use": "General graphs with cycles require different shortest-path tools.",
+    "viz": "tree",
+    "example_input": {
+      "note": "virtual trees"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of virtual trees as a focused rule that replaces guesswork with structure. Variant of virtual trees for recognizing and solving structured cases. Remember this rule while scanning clues: Precompute from a root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: General graphs with cycles require different shortest-path tools."
+  },
+  {
+    "id": "GRA.TA.10",
+    "slug": "gra-ta-10",
+    "name": "binary lifting for k-th ancestor",
+    "parent_id": "GRA.TA",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "binary lifting for k-th ancestor",
+    "signals": [
+      "binary lifting for k-th ancestor"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "root choice and recursion depth"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "binary lifting for k-th ancestor",
+    "short_title": "binary lifting for k-th ancestor",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7547,
+    "summary": "Variant of binary lifting for k-th ancestor for recognizing and solving structured cases.",
+    "key_insight": "Precompute from a root.",
+    "when_not_to_use": "General graphs with cycles require different shortest-path tools.",
+    "viz": "tree",
+    "example_input": {
+      "note": "binary lifting for k-th ancestor"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of binary lifting for k-th ancestor as a focused rule that replaces guesswork with structure. Variant of binary lifting for k-th ancestor for recognizing and solving structured cases. Remember this rule while scanning clues: Precompute from a root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: General graphs with cycles require different shortest-path tools."
+  },
+  {
+    "id": "GRA.FG",
+    "slug": "gra-fg",
+    "name": "Functional graphs",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Functional graphs",
+    "signals": [
+      "Functional graphs"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Functional graphs",
+    "short_title": "Functional graphs",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7400,
+    "summary": "Handle graphs where every node has one outgoing edge.",
+    "key_insight": "Paths are a tail plus a cycle.",
+    "when_not_to_use": "Functional graphs only have out-degree 1; general graphs need DFS/BFS.",
+    "viz": "graph",
+    "explain_md": "Think of Functional graphs as a focused rule that replaces guesswork with structure. Handle graphs where every node has one outgoing edge. Remember this rule while scanning clues: Paths are a tail plus a cycle. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Functional graphs only have out-degree 1; general graphs need DFS/BFS.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Functional graphs"
+    }
+  },
+  {
+    "id": "GRA.FG.1",
+    "slug": "gra-fg-1",
+    "name": "cycle in functional graph",
+    "parent_id": "GRA.FG",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "cycle in functional graph",
+    "signals": [
+      "cycle in functional graph"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "cycle in functional graph",
+    "short_title": "cycle in functional graph",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7448,
+    "summary": "Variant of cycle in functional graph for recognizing and solving structured cases.",
+    "key_insight": "Paths are a tail plus a cycle.",
+    "when_not_to_use": "Functional graphs only have out-degree 1; general graphs need DFS/BFS.",
+    "viz": "graph",
+    "example_input": {
+      "note": "cycle in functional graph"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of cycle in functional graph as a focused rule that replaces guesswork with structure. Variant of cycle in functional graph for recognizing and solving structured cases. Remember this rule while scanning clues: Paths are a tail plus a cycle. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Functional graphs only have out-degree 1; general graphs need DFS/BFS."
+  },
+  {
+    "id": "GRA.FG.2",
+    "slug": "gra-fg-2",
+    "name": "k-th successor by binary lifting",
+    "parent_id": "GRA.FG",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "k-th successor by binary lifting",
+    "signals": [
+      "k-th successor by binary lifting"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "k-th successor by binary lifting",
+    "short_title": "k-th successor by binary lifting",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7449,
+    "summary": "Variant of k-th successor by binary lifting for recognizing and solving structured cases.",
+    "key_insight": "Paths are a tail plus a cycle.",
+    "when_not_to_use": "Functional graphs only have out-degree 1; general graphs need DFS/BFS.",
+    "viz": "graph",
+    "example_input": {
+      "note": "k-th successor by binary lifting"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of k-th successor by binary lifting as a focused rule that replaces guesswork with structure. Variant of k-th successor by binary lifting for recognizing and solving structured cases. Remember this rule while scanning clues: Paths are a tail plus a cycle. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Functional graphs only have out-degree 1; general graphs need DFS/BFS."
+  },
+  {
+    "id": "GRA.FG.3",
+    "slug": "gra-fg-3",
+    "name": "rho-shaped structure",
+    "parent_id": "GRA.FG",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "rho-shaped structure",
+    "signals": [
+      "rho-shaped structure"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "rho-shaped structure",
+    "short_title": "rho-shaped structure",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7450,
+    "summary": "Variant of rho-shaped structure for recognizing and solving structured cases.",
+    "key_insight": "Paths are a tail plus a cycle.",
+    "when_not_to_use": "Functional graphs only have out-degree 1; general graphs need DFS/BFS.",
+    "viz": "graph",
+    "example_input": {
+      "note": "rho-shaped structure"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of rho-shaped structure as a focused rule that replaces guesswork with structure. Variant of rho-shaped structure for recognizing and solving structured cases. Remember this rule while scanning clues: Paths are a tail plus a cycle. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Functional graphs only have out-degree 1; general graphs need DFS/BFS."
+  },
+  {
+    "id": "GRA.GM",
+    "slug": "gra-gm",
+    "name": "Games on graphs",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Games on graphs",
+    "signals": [
+      "Games on graphs"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Games on graphs",
+    "short_title": "Games on graphs",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7700,
+    "summary": "Label winning and losing positions backward from terminal states.",
+    "key_insight": "A position loses if every move reaches a win.",
+    "when_not_to_use": "Handle cycles carefully since draws can occur.",
+    "viz": "graph",
+    "explain_md": "Think of Games on graphs as a focused rule that replaces guesswork with structure. Label winning and losing positions backward from terminal states. Remember this rule while scanning clues: A position loses if every move reaches a win. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Handle cycles carefully since draws can occur.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Games on graphs"
+    }
+  },
+  {
+    "id": "GRA.GM.1",
+    "slug": "gra-gm-1",
+    "name": "win/lose/draw by retrograde analysis",
+    "parent_id": "GRA.GM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "win/lose/draw by retrograde analysis",
+    "signals": [
+      "win/lose/draw by retrograde analysis"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "win/lose/draw by retrograde analysis",
+    "short_title": "win/lose/draw by retrograde analysis",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7751,
+    "summary": "Variant of win/lose/draw by retrograde analysis for recognizing and solving structured cases.",
+    "key_insight": "A position loses if every move reaches a win.",
+    "when_not_to_use": "Handle cycles carefully since draws can occur.",
+    "viz": "graph",
+    "example_input": {
+      "note": "win/lose/draw by retrograde analysis"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of win/lose/draw by retrograde analysis as a focused rule that replaces guesswork with structure. Variant of win/lose/draw by retrograde analysis for recognizing and solving structured cases. Remember this rule while scanning clues: A position loses if every move reaches a win. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Handle cycles carefully since draws can occur."
+  },
+  {
+    "id": "GRA.GM.2",
+    "slug": "gra-gm-2",
+    "name": "Sprague-Grundy on DAGs (see MAT.GT)",
+    "parent_id": "GRA.GM",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sprague-Grundy on DAGs (see MAT.GT)",
+    "signals": [
+      "Sprague-Grundy on DAGs (see MAT.GT)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Sprague-Grundy on DAGs (see MAT.GT)",
+    "short_title": "Sprague-Grundy on DAGs",
+    "see_also": [
+      "MAT.GT.2",
+      "DP.GM"
+    ],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7752,
+    "summary": "Variant of sprague-grundy on dags for recognizing and solving structured cases.",
+    "key_insight": "A position loses if every move reaches a win.",
+    "when_not_to_use": "Handle cycles carefully since draws can occur.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Sprague-Grundy on DAGs"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Sprague-Grundy on DAGs as a focused rule that replaces guesswork with structure. Variant of sprague-grundy on dags for recognizing and solving structured cases. Remember this rule while scanning clues: A position loses if every move reaches a win. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Handle cycles carefully since draws can occur."
+  },
+  {
+    "id": "GRA.SPC",
+    "slug": "gra-spc",
+    "name": "Special structures",
+    "parent_id": "GRA",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Special structures",
+    "signals": [
+      "Special structures"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Special structures",
+    "short_title": "Special structures",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7800,
+    "summary": "Add extra rules directly into the graph node state.",
+    "key_insight": "Put the extra constraint inside the node.",
+    "when_not_to_use": "Watch state-space blowup when multiplying nodes by large constraint values.",
+    "viz": "grid",
+    "explain_md": "Think of Special structures as a focused rule that replaces guesswork with structure. Add extra rules directly into the graph node state. Remember this rule while scanning clues: Put the extra constraint inside the node. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch state-space blowup when multiplying nodes by large constraint values.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Special structures"
+    }
+  },
+  {
+    "id": "GRA.SPC.1",
+    "slug": "gra-spc-1",
+    "name": "planar graphs (cp-algorithms)",
+    "parent_id": "GRA.SPC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "planar graphs (cp-algorithms)",
+    "signals": [
+      "planar graphs (cp-algorithms)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "planar graphs (cp-algorithms)",
+    "short_title": "planar graphs (cp-algorithms)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7853,
+    "summary": "Variant of planar graphs (cp-algorithms) for recognizing and solving structured cases.",
+    "key_insight": "Put the extra constraint inside the node.",
+    "when_not_to_use": "Watch state-space blowup when multiplying nodes by large constraint values.",
+    "viz": "grid",
+    "example_input": {
+      "note": "planar graphs (cp-algorithms)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of planar graphs (cp-algorithms) as a focused rule that replaces guesswork with structure. Variant of planar graphs (cp-algorithms) for recognizing and solving structured cases. Remember this rule while scanning clues: Put the extra constraint inside the node. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch state-space blowup when multiplying nodes by large constraint values."
+  },
+  {
+    "id": "GRA.SPC.2",
+    "slug": "gra-spc-2",
+    "name": "grid shortest path with obstacle elimination",
+    "parent_id": "GRA.SPC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "grid shortest path with obstacle elimination",
+    "signals": [
+      "grid shortest path with obstacle elimination"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1293",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "grid shortest path with obstacle elimination",
+    "short_title": "grid shortest path with obstacle elimination",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7854,
+    "summary": "Variant of grid shortest path with obstacle elimination for recognizing and solving structured cases.",
+    "key_insight": "Put the extra constraint inside the node.",
+    "when_not_to_use": "Watch state-space blowup when multiplying nodes by large constraint values.",
+    "viz": "grid",
+    "example_input": {
+      "note": "grid shortest path with obstacle elimination"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of grid shortest path with obstacle elimination as a focused rule that replaces guesswork with structure. Variant of grid shortest path with obstacle elimination for recognizing and solving structured cases. Remember this rule while scanning clues: Put the extra constraint inside the node. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch state-space blowup when multiplying nodes by large constraint values."
+  },
+  {
+    "id": "GRA.SPC.3",
+    "slug": "gra-spc-3",
+    "name": "graph on permutations",
+    "parent_id": "GRA.SPC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "graph on permutations",
+    "signals": [
+      "graph on permutations"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "graph on permutations",
+    "short_title": "graph on permutations",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7855,
+    "summary": "Variant of graph on permutations for recognizing and solving structured cases.",
+    "key_insight": "Put the extra constraint inside the node.",
+    "when_not_to_use": "Watch state-space blowup when multiplying nodes by large constraint values.",
+    "viz": "grid",
+    "example_input": {
+      "note": "graph on permutations"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of graph on permutations as a focused rule that replaces guesswork with structure. Variant of graph on permutations for recognizing and solving structured cases. Remember this rule while scanning clues: Put the extra constraint inside the node. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch state-space blowup when multiplying nodes by large constraint values."
+  },
+  {
+    "id": "GRA.SPC.4",
+    "slug": "gra-spc-4",
+    "name": "cycle space and XOR basis on graphs",
+    "parent_id": "GRA.SPC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "cycle space and XOR basis on graphs",
+    "signals": [
+      "cycle space and XOR basis on graphs"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "cycle space and XOR basis on graphs",
+    "short_title": "cycle space and XOR basis on graphs",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 11,
+    "path_order": 7856,
+    "summary": "Variant of cycle space and xor basis on graphs for recognizing and solving structured cases.",
+    "key_insight": "Put the extra constraint inside the node.",
+    "when_not_to_use": "Watch state-space blowup when multiplying nodes by large constraint values.",
+    "viz": "grid",
+    "example_input": {
+      "note": "cycle space and XOR basis on graphs"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of cycle space and XOR basis on graphs as a focused rule that replaces guesswork with structure. Variant of cycle space and xor basis on graphs for recognizing and solving structured cases. Remember this rule while scanning clues: Put the extra constraint inside the node. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch state-space blowup when multiplying nodes by large constraint values."
+  }
+]

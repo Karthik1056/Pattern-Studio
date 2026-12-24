@@ -1,0 +1,5453 @@
+[
+  {
+    "id": "ARR",
+    "slug": "arr",
+    "name": "Arrays, hashing and linear techniques",
+    "parent_id": null,
+    "kind": "domain",
+    "track": "core",
+    "active": true,
+    "definition": "Arrays, hashing and linear techniques",
+    "signals": [
+      "Arrays, hashing and linear techniques"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "legacy_name": "Arrays, hashing and linear techniques",
+    "short_title": "Arrays, hashing and linear techniques",
+    "see_also": [],
+    "summary": "Domain grouping for arrays, hashing and linear techniques.",
+    "explain_md": "Think of Arrays, hashing and linear techniques as a focused rule that replaces guesswork with structure. Domain grouping for arrays, hashing and linear techniques. Remember this rule while scanning clues: Use the numbered roadmap stages to move from easy to hard. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid studying an entire domain flat; follow stage order.",
+    "key_insight": "Follow roadmap stages from easy to hard.",
+    "when_not_to_use": "Do not tackle Pro patterns before Basic and Core prerequisites.",
+    "viz": "concept",
+    "animation_level": "C"
+  },
+  {
+    "id": "ARR.AH",
+    "slug": "arr-ah",
+    "name": "Arrays and hashing",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Arrays and hashing",
+    "signals": [
+      "Arrays and hashing",
+      "duplicate",
+      "frequency",
+      "anagram",
+      "pair with sum",
+      "group by",
+      "first non-repeating",
+      "count of"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "legacy_name": "Arrays and hashing",
+    "short_title": "Arrays and hashing",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 600,
+    "summary": "Use a lookup table to answer seen or count queries in constant time.",
+    "key_insight": "Trade memory for speed.",
+    "when_not_to_use": "When data is sorted or memory is tight, two pointers can avoid extra hash storage.",
+    "viz": "hashmap",
+    "explain_md": "Think of Arrays and hashing as a focused rule that replaces guesswork with structure. Use a lookup table to answer seen or count queries in constant time. Remember this rule while scanning clues: Trade memory for speed. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When data is sorted or memory is tight, two pointers can avoid extra hash storage.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Arrays and hashing"
+    }
+  },
+  {
+    "id": "ARR.AH.1",
+    "slug": "arr-ah-1",
+    "name": "Frequency map / counting",
+    "parent_id": "ARR.AH",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "count occurrences, then query",
+    "signals": [
+      "Frequency map / counting"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "count occurrences, then query",
+    "traps": [
+      "map vs fixed array when range is small"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "169",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "242",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "347",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "451",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Frequency map / counting",
+    "short_title": "Frequency map / counting",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 635,
+    "summary": "Variant of frequency map / counting for recognizing and solving structured cases.",
+    "key_insight": "Trade memory for speed.",
+    "when_not_to_use": "When data is sorted or memory is tight, two pointers can avoid extra hash storage.",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "Frequency map / counting"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Frequency map / counting as a focused rule that replaces guesswork with structure. Variant of frequency map / counting for recognizing and solving structured cases. Remember this rule while scanning clues: Trade memory for speed. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When data is sorted or memory is tight, two pointers can avoid extra hash storage."
+  },
+  {
+    "id": "ARR.AH.2",
+    "slug": "arr-ah-2",
+    "name": "Hash set membership",
+    "parent_id": "ARR.AH",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "dedupe and O(1) existence",
+    "signals": [
+      "Hash set membership"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "dedupe and O(1) existence",
+    "traps": [
+      "forgetting to start sequences only at their beginning (128)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "128",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "217",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "349",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Hash set membership",
+    "short_title": "Hash set membership",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 636,
+    "summary": "Variant of hash set membership for recognizing and solving structured cases.",
+    "key_insight": "Trade memory for speed.",
+    "when_not_to_use": "When data is sorted or memory is tight, two pointers can avoid extra hash storage.",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "Hash set membership"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Hash set membership as a focused rule that replaces guesswork with structure. Variant of hash set membership for recognizing and solving structured cases. Remember this rule while scanning clues: Trade memory for speed. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When data is sorted or memory is tight, two pointers can avoid extra hash storage."
+  },
+  {
+    "id": "ARR.AH.3",
+    "slug": "arr-ah-3",
+    "name": "Complement lookup",
+    "parent_id": "ARR.AH",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "store seen values, look up target - x",
+    "signals": [
+      "Complement lookup"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "store seen values, look up target - x",
+    "traps": [
+      "sorted input suggests two pointers instead"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "454",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "560",
+        "title": "Subarray Sum Equals K",
+        "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+        "verified": true
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Complement lookup",
+    "short_title": "Complement lookup",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 637,
+    "summary": "Variant of complement lookup for recognizing and solving structured cases.",
+    "key_insight": "Trade memory for speed.",
+    "when_not_to_use": "When data is sorted or memory is tight, two pointers can avoid extra hash storage.",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "Complement lookup"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Complement lookup as a focused rule that replaces guesswork with structure. Variant of complement lookup for recognizing and solving structured cases. Remember this rule while scanning clues: Trade memory for speed. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When data is sorted or memory is tight, two pointers can avoid extra hash storage."
+  },
+  {
+    "id": "ARR.AH.4",
+    "slug": "arr-ah-4",
+    "name": "Group by canonical key",
+    "parent_id": "ARR.AH",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "sorted string, count tuple, normalized form",
+    "signals": [
+      "Group by canonical key"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "sorted string, count tuple, normalized form",
+    "traps": [
+      "mutable keys; collisions of naive keys"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "49",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "205",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "290",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Group by canonical key",
+    "short_title": "Group by canonical key",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 638,
+    "summary": "Variant of group by canonical key for recognizing and solving structured cases.",
+    "key_insight": "Trade memory for speed.",
+    "when_not_to_use": "When data is sorted or memory is tight, two pointers can avoid extra hash storage.",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "Group by canonical key"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Group by canonical key as a focused rule that replaces guesswork with structure. Variant of group by canonical key for recognizing and solving structured cases. Remember this rule while scanning clues: Trade memory for speed. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When data is sorted or memory is tight, two pointers can avoid extra hash storage."
+  },
+  {
+    "id": "ARR.AH.5",
+    "slug": "arr-ah-5",
+    "name": "Index as hash",
+    "parent_id": "ARR.AH",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "values in 1..n used as indices",
+    "signals": [
+      "Index as hash"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "values in 1..n used as indices",
+    "traps": [
+      "modifying input may be disallowed"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "41",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "442",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "448",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Index as hash",
+    "short_title": "Index as hash",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 639,
+    "summary": "Variant of index as hash for recognizing and solving structured cases.",
+    "key_insight": "Trade memory for speed.",
+    "when_not_to_use": "When data is sorted or memory is tight, two pointers can avoid extra hash storage.",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "Index as hash"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Index as hash as a focused rule that replaces guesswork with structure. Variant of index as hash for recognizing and solving structured cases. Remember this rule while scanning clues: Trade memory for speed. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When data is sorted or memory is tight, two pointers can avoid extra hash storage."
+  },
+  {
+    "id": "ARR.AH.6",
+    "slug": "arr-ah-6",
+    "name": "Structural hashing",
+    "parent_id": "ARR.AH",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "encode board/state as set keys",
+    "signals": [
+      "Structural hashing"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "encode board/state as set keys",
+    "traps": [
+      "key encoding ambiguity"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "36",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "271",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "706",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Structural hashing",
+    "short_title": "Structural hashing",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 640,
+    "summary": "Variant of structural hashing for recognizing and solving structured cases.",
+    "key_insight": "Trade memory for speed.",
+    "when_not_to_use": "When data is sorted or memory is tight, two pointers can avoid extra hash storage.",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "Structural hashing"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Structural hashing as a focused rule that replaces guesswork with structure. Variant of structural hashing for recognizing and solving structured cases. Remember this rule while scanning clues: Trade memory for speed. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When data is sorted or memory is tight, two pointers can avoid extra hash storage."
+  },
+  {
+    "id": "ARR.AH.7",
+    "slug": "arr-ah-7",
+    "name": "Bucket by frequency",
+    "parent_id": "ARR.AH",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "array of buckets indexed by count",
+    "signals": [
+      "Bucket by frequency"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "array of buckets indexed by count",
+    "traps": [
+      "k > distinct count"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "347",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "451",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Bucket by frequency",
+    "short_title": "Bucket by frequency",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 641,
+    "summary": "Variant of bucket by frequency for recognizing and solving structured cases.",
+    "key_insight": "Trade memory for speed.",
+    "when_not_to_use": "When data is sorted or memory is tight, two pointers can avoid extra hash storage.",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "Bucket by frequency"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Bucket by frequency as a focused rule that replaces guesswork with structure. Variant of bucket by frequency for recognizing and solving structured cases. Remember this rule while scanning clues: Trade memory for speed. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When data is sorted or memory is tight, two pointers can avoid extra hash storage."
+  },
+  {
+    "id": "ARR.AH.8",
+    "slug": "arr-ah-8",
+    "name": "Hash map of lists / multimap",
+    "parent_id": "ARR.AH",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "value to all indices",
+    "signals": [
+      "Hash map of lists / multimap"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "value to all indices",
+    "traps": [
+      "stale entries after deletes"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "380",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "381",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "981",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Hash map of lists / multimap",
+    "short_title": "Hash map of lists / multimap",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 642,
+    "summary": "Variant of hash map of lists / multimap for recognizing and solving structured cases.",
+    "key_insight": "Trade memory for speed.",
+    "when_not_to_use": "When data is sorted or memory is tight, two pointers can avoid extra hash storage.",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "Hash map of lists / multimap"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Hash map of lists / multimap as a focused rule that replaces guesswork with structure. Variant of hash map of lists / multimap for recognizing and solving structured cases. Remember this rule while scanning clues: Trade memory for speed. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When data is sorted or memory is tight, two pointers can avoid extra hash storage."
+  },
+  {
+    "id": "ARR.TP",
+    "slug": "arr-tp",
+    "name": "Two pointers",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Two pointers",
+    "signals": [
+      "Two pointers",
+      "sorted array",
+      "pair/triplet",
+      "in place",
+      "remove duplicates",
+      "merge",
+      "palindrome",
+      "closest sum"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Two pointers",
+    "short_title": "Two pointers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1100,
+    "summary": "Move two markers through a sequence, discarding options that cannot work.",
+    "key_insight": "Every move discards options.",
+    "when_not_to_use": "If data is unsorted and you need original indices, use a hash map or sort index pairs.",
+    "viz": "array",
+    "explain_md": "Think of Two pointers as a focused rule that replaces guesswork with structure. Move two markers through a sequence, discarding options that cannot work. Remember this rule while scanning clues: Every move discards options. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If data is unsorted and you need original indices, use a hash map or sort index pairs.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Two pointers"
+    }
+  },
+  {
+    "id": "ARR.TP.1",
+    "slug": "arr-tp-1",
+    "name": "Opposite ends on sorted data",
+    "parent_id": "ARR.TP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "move the pointer that cannot improve",
+    "signals": [
+      "Opposite ends on sorted data"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "move the pointer that cannot improve",
+    "traps": [
+      "skipping duplicates in k-sum"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "11",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "15",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "16",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "18",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "125",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "167",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Opposite ends on sorted data",
+    "short_title": "Opposite ends on sorted data",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1143,
+    "summary": "Variant of opposite ends on sorted data for recognizing and solving structured cases.",
+    "key_insight": "Every move discards options.",
+    "when_not_to_use": "If data is unsorted and you need original indices, use a hash map or sort index pairs.",
+    "viz": "array",
+    "example_input": {
+      "note": "Opposite ends on sorted data"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of Opposite ends on sorted data as a focused rule that replaces guesswork with structure. Variant of opposite ends on sorted data for recognizing and solving structured cases. Remember this rule while scanning clues: Every move discards options. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If data is unsorted and you need original indices, use a hash map or sort index pairs."
+  },
+  {
+    "id": "ARR.TP.2",
+    "slug": "arr-tp-2",
+    "name": "Same-direction read/write",
+    "parent_id": "ARR.TP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "slow writes, fast reads",
+    "signals": [
+      "Same-direction read/write"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "slow writes, fast reads",
+    "traps": [
+      "off-by-one on returned length"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "26",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "27",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "80",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "283",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Same-direction read/write",
+    "short_title": "Same-direction read/write",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1144,
+    "summary": "Variant of same-direction read/write for recognizing and solving structured cases.",
+    "key_insight": "Every move discards options.",
+    "when_not_to_use": "If data is unsorted and you need original indices, use a hash map or sort index pairs.",
+    "viz": "array",
+    "example_input": {
+      "note": "Same-direction read/write"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Same-direction read/write as a focused rule that replaces guesswork with structure. Variant of same-direction read/write for recognizing and solving structured cases. Remember this rule while scanning clues: Every move discards options. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If data is unsorted and you need original indices, use a hash map or sort index pairs."
+  },
+  {
+    "id": "ARR.TP.3",
+    "slug": "arr-tp-3",
+    "name": "Partition / Dutch flag",
+    "parent_id": "ARR.TP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "three regions with invariants",
+    "signals": [
+      "Partition / Dutch flag"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "three regions with invariants",
+    "traps": [
+      "swapping with the wrong pointer when value is 2"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "75",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "905",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "922",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Partition / Dutch flag",
+    "short_title": "Partition / Dutch flag",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1145,
+    "summary": "Variant of partition / dutch flag for recognizing and solving structured cases.",
+    "key_insight": "Every move discards options.",
+    "when_not_to_use": "If data is unsorted and you need original indices, use a hash map or sort index pairs.",
+    "viz": "array",
+    "example_input": {
+      "note": "Partition / Dutch flag"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Partition / Dutch flag as a focused rule that replaces guesswork with structure. Variant of partition / dutch flag for recognizing and solving structured cases. Remember this rule while scanning clues: Every move discards options. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If data is unsorted and you need original indices, use a hash map or sort index pairs."
+  },
+  {
+    "id": "ARR.TP.4",
+    "slug": "arr-tp-4",
+    "name": "Merge two sorted sequences",
+    "parent_id": "ARR.TP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "advance the smaller",
+    "signals": [
+      "Merge two sorted sequences"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "advance the smaller",
+    "traps": [
+      "overwriting unread data when merging in place"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "21",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "88",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "977",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Merge two sorted sequences",
+    "short_title": "Merge two sorted sequences",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1146,
+    "summary": "Variant of merge two sorted sequences for recognizing and solving structured cases.",
+    "key_insight": "Every move discards options.",
+    "when_not_to_use": "If data is unsorted and you need original indices, use a hash map or sort index pairs.",
+    "viz": "array",
+    "example_input": {
+      "note": "Merge two sorted sequences"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Merge two sorted sequences as a focused rule that replaces guesswork with structure. Variant of merge two sorted sequences for recognizing and solving structured cases. Remember this rule while scanning clues: Every move discards options. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If data is unsorted and you need original indices, use a hash map or sort index pairs."
+  },
+  {
+    "id": "ARR.TP.5",
+    "slug": "arr-tp-5",
+    "name": "Subsequence matching",
+    "parent_id": "ARR.TP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "pointer per sequence",
+    "signals": [
+      "Subsequence matching"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "pointer per sequence",
+    "traps": [
+      "not resetting after mismatch"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "392",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "524",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Subsequence matching",
+    "short_title": "Subsequence matching",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1147,
+    "summary": "Variant of subsequence matching for recognizing and solving structured cases.",
+    "key_insight": "Every move discards options.",
+    "when_not_to_use": "If data is unsorted and you need original indices, use a hash map or sort index pairs.",
+    "viz": "array",
+    "example_input": {
+      "note": "Subsequence matching"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Subsequence matching as a focused rule that replaces guesswork with structure. Variant of subsequence matching for recognizing and solving structured cases. Remember this rule while scanning clues: Every move discards options. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If data is unsorted and you need original indices, use a hash map or sort index pairs."
+  },
+  {
+    "id": "ARR.TP.6",
+    "slug": "arr-tp-6",
+    "name": "Bounded by both sides",
+    "parent_id": "ARR.TP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "water held = min(left max, right max) - h",
+    "signals": [
+      "Bounded by both sides"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "water held = min(left max, right max) - h",
+    "traps": [
+      "moving the larger side"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "11",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "42",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Bounded by both sides",
+    "short_title": "Bounded by both sides",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1148,
+    "summary": "Variant of bounded by both sides for recognizing and solving structured cases.",
+    "key_insight": "Every move discards options.",
+    "when_not_to_use": "If data is unsorted and you need original indices, use a hash map or sort index pairs.",
+    "viz": "array",
+    "example_input": {
+      "note": "Bounded by both sides"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Bounded by both sides as a focused rule that replaces guesswork with structure. Variant of bounded by both sides for recognizing and solving structured cases. Remember this rule while scanning clues: Every move discards options. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If data is unsorted and you need original indices, use a hash map or sort index pairs."
+  },
+  {
+    "id": "ARR.TP.7",
+    "slug": "arr-tp-7",
+    "name": "Palindrome with one skip",
+    "parent_id": "ARR.TP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "on mismatch try skipping either side",
+    "signals": [
+      "Palindrome with one skip"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "on mismatch try skipping either side",
+    "traps": [
+      "trying only one skip"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "125",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "680",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Palindrome with one skip",
+    "short_title": "Palindrome with one skip",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1149,
+    "summary": "Variant of palindrome with one skip for recognizing and solving structured cases.",
+    "key_insight": "Every move discards options.",
+    "when_not_to_use": "If data is unsorted and you need original indices, use a hash map or sort index pairs.",
+    "viz": "array",
+    "example_input": {
+      "note": "Palindrome with one skip"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Palindrome with one skip as a focused rule that replaces guesswork with structure. Variant of palindrome with one skip for recognizing and solving structured cases. Remember this rule while scanning clues: Every move discards options. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If data is unsorted and you need original indices, use a hash map or sort index pairs."
+  },
+  {
+    "id": "ARR.TP.8",
+    "slug": "arr-tp-8",
+    "name": "Pointers on two arrays",
+    "parent_id": "ARR.TP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "intersection by sorted walk",
+    "signals": [
+      "Pointers on two arrays"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "intersection by sorted walk",
+    "traps": [
+      "duplicate handling"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "349",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "350",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "986",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Pointers on two arrays",
+    "short_title": "Pointers on two arrays",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1150,
+    "summary": "Variant of pointers on two arrays for recognizing and solving structured cases.",
+    "key_insight": "Every move discards options.",
+    "when_not_to_use": "If data is unsorted and you need original indices, use a hash map or sort index pairs.",
+    "viz": "array",
+    "example_input": {
+      "note": "Pointers on two arrays"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Pointers on two arrays as a focused rule that replaces guesswork with structure. Variant of pointers on two arrays for recognizing and solving structured cases. Remember this rule while scanning clues: Every move discards options. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If data is unsorted and you need original indices, use a hash map or sort index pairs."
+  },
+  {
+    "id": "ARR.TP.9",
+    "slug": "arr-tp-9",
+    "name": "K-sum reduction",
+    "parent_id": "ARR.TP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "fix k-2 elements, two pointers inside",
+    "signals": [
+      "K-sum reduction"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "fix k-2 elements, two pointers inside",
+    "traps": [
+      "overflow in sums"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "15",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "18",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "923",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "K-sum reduction",
+    "short_title": "K-sum reduction",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1151,
+    "summary": "Variant of k-sum reduction for recognizing and solving structured cases.",
+    "key_insight": "Every move discards options.",
+    "when_not_to_use": "If data is unsorted and you need original indices, use a hash map or sort index pairs.",
+    "viz": "array",
+    "example_input": {
+      "note": "K-sum reduction"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of K-sum reduction as a focused rule that replaces guesswork with structure. Variant of k-sum reduction for recognizing and solving structured cases. Remember this rule while scanning clues: Every move discards options. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If data is unsorted and you need original indices, use a hash map or sort index pairs."
+  },
+  {
+    "id": "ARR.FS",
+    "slug": "arr-fs",
+    "name": "Fast and slow pointers",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Fast and slow pointers",
+    "signals": [
+      "Fast and slow pointers",
+      "cycle",
+      "middle of list",
+      "kth from end",
+      "happy number",
+      "duplicate in 1..n"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Fast and slow pointers",
+    "short_title": "Fast and slow pointers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2500,
+    "summary": "Move a slow and a fast pointer to find loops and middles.",
+    "key_insight": "The faster pointer laps the slower one inside a loop.",
+    "when_not_to_use": "For indexed arrays without next-links, simple arithmetic finds the middle directly.",
+    "viz": "graph",
+    "explain_md": "Think of Fast and slow pointers as a focused rule that replaces guesswork with structure. Move a slow and a fast pointer to find loops and middles. Remember this rule while scanning clues: The faster pointer laps the slower one inside a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For indexed arrays without next-links, simple arithmetic finds the middle directly.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Fast and slow pointers"
+    }
+  },
+  {
+    "id": "ARR.FS.1",
+    "slug": "arr-fs-1",
+    "name": "Cycle detection",
+    "parent_id": "ARR.FS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Cycle detection",
+    "signals": [
+      "Cycle detection"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "confusing node equality with value equality"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "141",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Cycle detection",
+    "short_title": "Cycle detection",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2552,
+    "summary": "Variant of cycle detection for recognizing and solving structured cases.",
+    "key_insight": "The faster pointer laps the slower one inside a loop.",
+    "when_not_to_use": "For indexed arrays without next-links, simple arithmetic finds the middle directly.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Cycle detection"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Cycle detection as a focused rule that replaces guesswork with structure. Variant of cycle detection for recognizing and solving structured cases. Remember this rule while scanning clues: The faster pointer laps the slower one inside a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For indexed arrays without next-links, simple arithmetic finds the middle directly."
+  },
+  {
+    "id": "ARR.FS.2",
+    "slug": "arr-fs-2",
+    "name": "Cycle entry point (Floyd phase 2)",
+    "parent_id": "ARR.FS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Cycle entry point (Floyd phase 2)",
+    "signals": [
+      "Cycle entry point (Floyd phase 2)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "not resetting one pointer to the head"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "142",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "287",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Cycle entry point (Floyd phase 2)",
+    "short_title": "Cycle entry point (Floyd phase 2)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2553,
+    "summary": "Variant of cycle entry point (floyd phase 2) for recognizing and solving structured cases.",
+    "key_insight": "The faster pointer laps the slower one inside a loop.",
+    "when_not_to_use": "For indexed arrays without next-links, simple arithmetic finds the middle directly.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Cycle entry point (Floyd phase 2)"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of Cycle entry point (Floyd phase 2) as a focused rule that replaces guesswork with structure. Variant of cycle entry point (floyd phase 2) for recognizing and solving structured cases. Remember this rule while scanning clues: The faster pointer laps the slower one inside a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For indexed arrays without next-links, simple arithmetic finds the middle directly."
+  },
+  {
+    "id": "ARR.FS.3",
+    "slug": "arr-fs-3",
+    "name": "Middle of list",
+    "parent_id": "ARR.FS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Middle of list",
+    "signals": [
+      "Middle of list"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "even length: which middle"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "143",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "234",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "876",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Middle of list",
+    "short_title": "Middle of list",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2554,
+    "summary": "Variant of middle of list for recognizing and solving structured cases.",
+    "key_insight": "The faster pointer laps the slower one inside a loop.",
+    "when_not_to_use": "For indexed arrays without next-links, simple arithmetic finds the middle directly.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Middle of list"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Middle of list as a focused rule that replaces guesswork with structure. Variant of middle of list for recognizing and solving structured cases. Remember this rule while scanning clues: The faster pointer laps the slower one inside a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For indexed arrays without next-links, simple arithmetic finds the middle directly."
+  },
+  {
+    "id": "ARR.FS.4",
+    "slug": "arr-fs-4",
+    "name": "Kth from end with gap",
+    "parent_id": "ARR.FS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Kth from end with gap",
+    "signals": [
+      "Kth from end with gap"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "removing the head node (use a dummy)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "19",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Kth from end with gap",
+    "short_title": "Kth from end with gap",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2555,
+    "summary": "Variant of kth from end with gap for recognizing and solving structured cases.",
+    "key_insight": "The faster pointer laps the slower one inside a loop.",
+    "when_not_to_use": "For indexed arrays without next-links, simple arithmetic finds the middle directly.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Kth from end with gap"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Kth from end with gap as a focused rule that replaces guesswork with structure. Variant of kth from end with gap for recognizing and solving structured cases. Remember this rule while scanning clues: The faster pointer laps the slower one inside a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For indexed arrays without next-links, simple arithmetic finds the middle directly."
+  },
+  {
+    "id": "ARR.FS.5",
+    "slug": "arr-fs-5",
+    "name": "Functional-graph cycles on arrays/numbers",
+    "parent_id": "ARR.FS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Functional-graph cycles on arrays/numbers",
+    "signals": [
+      "Functional-graph cycles on arrays/numbers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "integer overflow in digit sums"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "202",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "457",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Functional-graph cycles on arrays/numbers",
+    "short_title": "Functional-graph cycles on arrays/numbers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2556,
+    "summary": "Variant of functional-graph cycles on arrays/numbers for recognizing and solving structured cases.",
+    "key_insight": "The faster pointer laps the slower one inside a loop.",
+    "when_not_to_use": "For indexed arrays without next-links, simple arithmetic finds the middle directly.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Functional-graph cycles on arrays/numbers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Functional-graph cycles on arrays/numbers as a focused rule that replaces guesswork with structure. Variant of functional-graph cycles on arrays/numbers for recognizing and solving structured cases. Remember this rule while scanning clues: The faster pointer laps the slower one inside a loop. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For indexed arrays without next-links, simple arithmetic finds the middle directly."
+  },
+  {
+    "id": "ARR.SW",
+    "slug": "arr-sw",
+    "name": "Sliding window",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sliding window",
+    "signals": [
+      "Sliding window",
+      "contiguous subarray/substring",
+      "longest/shortest/at most K/exactly K/count",
+      "fixed size K",
+      "circular wrap"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Sliding window",
+    "short_title": "Sliding window",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1300,
+    "summary": "Slide a frame along a row, adding the new item and dropping the old one.",
+    "key_insight": "Update, do not recompute.",
+    "when_not_to_use": "If values can be negative and the rule is about sums, use prefix sums with a hash map.",
+    "viz": "array",
+    "explain_md": "Think of Sliding window as a focused rule that replaces guesswork with structure. Slide a frame along a row, adding the new item and dropping the old one. Remember this rule while scanning clues: Update, do not recompute. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values can be negative and the rule is about sums, use prefix sums with a hash map.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Sliding window"
+    }
+  },
+  {
+    "id": "ARR.SW.1",
+    "slug": "arr-sw-1",
+    "name": "Fixed size window",
+    "parent_id": "ARR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "add new, drop old",
+    "signals": [
+      "Fixed size window"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": "Recompute the aggregate for each length-K interval.",
+    "optimization": "add new, drop old",
+    "traps": [
+      "forgetting the first window"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "438",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "567",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "643",
+        "title": "Maximum Average Subarray I",
+        "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1343",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1456",
+        "title": "Maximum Number of Vowels in a Substring of Given Length",
+        "url": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/",
+        "verified": true
+      },
+      {
+        "source": "cses",
+        "source_id": "3220",
+        "title": "Sliding Window Sum",
+        "url": "https://cses.fi/problemset/task/3220/",
+        "verified": true
+      }
+    ],
+    "legacy_name": "Fixed size window",
+    "short_title": "Fixed size window",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1357,
+    "summary": "Slide a window of exactly K items, updating the total by adding the new item and dropping the old one.",
+    "key_insight": "Update, do not recompute.",
+    "viz": "array",
+    "example_input": {
+      "array": [
+        2,
+        1,
+        5,
+        1,
+        3,
+        2
+      ],
+      "k": 3
+    },
+    "when_not_to_use": "If window length is not fixed, switch to a variable expand-and-shrink window.",
+    "animation_level": "A",
+    "explain_md": "Think of Fixed size window as a focused rule that replaces guesswork with structure. Slide a window of exactly K items, updating the total by adding the new item and dropping the old one. Remember this rule while scanning clues: Update, do not recompute. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If window length is not fixed, switch to a variable expand-and-shrink window."
+  },
+  {
+    "id": "ARR.SW.2",
+    "slug": "arr-sw-2",
+    "name": "Variable, longest valid",
+    "parent_id": "ARR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "expand always, shrink while invalid",
+    "signals": [
+      "Variable, longest valid"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": "Enumerate every interval and keep the longest valid one.",
+    "optimization": "expand always, shrink while invalid",
+    "traps": [
+      "shrink with while, not if"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "3",
+        "title": "Longest Substring Without Repeating Characters",
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "159",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "340",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "424",
+        "title": "Longest Repeating Character Replacement",
+        "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "904",
+        "title": "Fruit Into Baskets",
+        "url": "https://leetcode.com/problems/fruit-into-baskets/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1004",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1493",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1658",
+        "title": "Minimum Operations to Reduce X to Zero",
+        "url": "https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1695",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "2024",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "legacy_name": "Variable, longest valid",
+    "short_title": "Variable, longest valid",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1358,
+    "summary": "Grow the window every step and shrink from the left only when a rule breaks, tracking the longest valid length.",
+    "key_insight": "Shrink with a loop until valid again.",
+    "viz": "string",
+    "example_input": {
+      "text": "abcabcbb"
+    },
+    "when_not_to_use": "Do not use a single if to shrink when multiple duplicates may exist.",
+    "animation_level": "A",
+    "explain_md": "Think of Variable, longest valid as a focused rule that replaces guesswork with structure. Grow the window every step and shrink from the left only when a rule breaks, tracking the longest valid length. Remember this rule while scanning clues: Shrink with a loop until valid again. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not use a single if to shrink when multiple duplicates may exist."
+  },
+  {
+    "id": "ARR.SW.3",
+    "slug": "arr-sw-3",
+    "name": "Variable, shortest valid",
+    "parent_id": "ARR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Find the smallest window that satisfies all requirements.",
+    "signals": [
+      "Variable, shortest valid"
+    ],
+    "aliases": [
+      "minimum window",
+      "shortest window"
+    ],
+    "prerequisites": [
+      "ARR.TP.2",
+      "ARR.AH.1"
+    ],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": "Check every contiguous interval and keep the smallest valid one.",
+    "optimization": "Expand until valid, then shrink while validity holds.",
+    "traps": [
+      "Negative values can break monotonicity."
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "76",
+        "title": "Minimum Window Substring",
+        "url": "https://leetcode.com/problems/minimum-window-substring/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "209",
+        "title": "Minimum Size Subarray Sum",
+        "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "3097",
+        "title": "Shortest Subarray With OR at Least K II",
+        "url": "https://leetcode.com/problems/shortest-subarray-with-or-at-least-k-ii/description/",
+        "verified": true
+      }
+    ],
+    "legacy_name": "Variable, shortest valid",
+    "short_title": "Variable, shortest valid",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1359,
+    "summary": "Grow until the rule holds, then shrink as far as it still holds, recording the shortest length.",
+    "key_insight": "Record the length after each shrink.",
+    "viz": "array",
+    "example_input": {
+      "array": [
+        2,
+        3,
+        1,
+        2,
+        4,
+        3
+      ],
+      "target": 7
+    },
+    "when_not_to_use": "Negatives break monotonicity; use prefix sums with a deque instead.",
+    "animation_level": "A",
+    "explain_md": "Think of Variable, shortest valid as a focused rule that replaces guesswork with structure. Grow until the rule holds, then shrink as far as it still holds, recording the shortest length. Remember this rule while scanning clues: Record the length after each shrink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Negatives break monotonicity; use prefix sums with a deque instead."
+  },
+  {
+    "id": "ARR.SW.4",
+    "slug": "arr-sw-4",
+    "name": "Counting subarrays",
+    "parent_id": "ARR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "exactly K = atMost(K) - atMost(K-1); count windows ending at r",
+    "signals": [
+      "Counting subarrays"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": "Test each possible interval independently and count matches.",
+    "optimization": "exactly K = atMost(K) - atMost(K-1); count windows ending at r",
+    "traps": [
+      "K = 0 edge case"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "713",
+        "title": "Subarray Product Less Than K",
+        "url": "https://leetcode.com/problems/subarray-product-less-than-k/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "930",
+        "title": "Binary Subarrays With Sum",
+        "url": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "992",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1248",
+        "title": "Count Number of Nice Subarrays",
+        "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1358",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "legacy_name": "Counting subarrays",
+    "short_title": "Counting subarrays",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1360,
+    "summary": "For each right end, count how many valid windows end there using the left edge.",
+    "key_insight": "Windows ending at r number r - l + 1.",
+    "viz": "array",
+    "example_input": {
+      "array": [
+        10,
+        5,
+        2,
+        6
+      ],
+      "limit": 100
+    },
+    "when_not_to_use": "If values can be negative or zero, monotonicity of the product breaks.",
+    "animation_level": "A",
+    "explain_md": "Think of Counting subarrays as a focused rule that replaces guesswork with structure. For each right end, count how many valid windows end there using the left edge. Remember this rule while scanning clues: Windows ending at r number r - l + 1. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values can be negative or zero, monotonicity of the product breaks."
+  },
+  {
+    "id": "ARR.SW.5",
+    "slug": "arr-sw-5",
+    "name": "Window with need/have counters",
+    "parent_id": "ARR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "track how many requirements are satisfied",
+    "signals": [
+      "Window with need/have counters"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": "Compare the full frequency requirement against each interval.",
+    "optimization": "track how many requirements are satisfied",
+    "traps": [
+      "updating the satisfied count on both add and remove"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "30",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "76",
+        "title": "Minimum Window Substring",
+        "url": "https://leetcode.com/problems/minimum-window-substring/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "438",
+        "title": "Find All Anagrams in a String",
+        "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "567",
+        "title": "Permutation in String",
+        "url": "https://leetcode.com/problems/permutation-in-string/",
+        "verified": true
+      }
+    ],
+    "legacy_name": "Window with need/have counters",
+    "short_title": "Window with need/have counters",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1361,
+    "summary": "Track what the window must contain and how many requirements are met, shrinking while all hold.",
+    "key_insight": "Update the met count on both add and remove.",
+    "viz": "string",
+    "example_input": {
+      "s": "ADOBECODEBANC",
+      "t": "ABC"
+    },
+    "when_not_to_use": "Do not recount the whole frequency map at each step; update only changed letters.",
+    "animation_level": "A",
+    "explain_md": "Think of Window with need/have counters as a focused rule that replaces guesswork with structure. Track what the window must contain and how many requirements are met, shrinking while all hold. Remember this rule while scanning clues: Update the met count on both add and remove. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not recount the whole frequency map at each step; update only changed letters."
+  },
+  {
+    "id": "ARR.SW.6",
+    "slug": "arr-sw-6",
+    "name": "Window with monotonic deque",
+    "parent_id": "ARR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "max/min of window in O(1)",
+    "signals": [
+      "Window with monotonic deque"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": "Scan each window again to find its maximum or minimum.",
+    "optimization": "max/min of window in O(1)",
+    "traps": [
+      "storing indices vs values"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "239",
+        "title": "Sliding Window Maximum",
+        "url": "https://leetcode.com/problems/sliding-window-maximum/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1438",
+        "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+        "url": "https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1696",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "cses",
+        "source_id": "3221",
+        "title": "Sliding Window Minimum",
+        "url": "https://cses.fi/problemset/task/3221/",
+        "verified": true
+      }
+    ],
+    "legacy_name": "Window with monotonic deque",
+    "short_title": "Window with monotonic deque",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1362,
+    "summary": "Keep a queue of indices whose values only decrease so the front is always the window maximum.",
+    "key_insight": "Drop smaller items behind a bigger new one.",
+    "viz": "array",
+    "example_input": {
+      "array": [
+        1,
+        3,
+        -1,
+        -3,
+        5,
+        3,
+        6,
+        7
+      ],
+      "k": 3
+    },
+    "when_not_to_use": "Store indices, not values, so you can evict expired positions cleanly.",
+    "animation_level": "A",
+    "explain_md": "Think of Window with monotonic deque as a focused rule that replaces guesswork with structure. Keep a queue of indices whose values only decrease so the front is always the window maximum. Remember this rule while scanning clues: Drop smaller items behind a bigger new one. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Store indices, not values, so you can evict expired positions cleanly."
+  },
+  {
+    "id": "ARR.SW.7",
+    "slug": "arr-sw-7",
+    "name": "Window with ordered structure",
+    "parent_id": "ARR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "median or nearest value in window",
+    "signals": [
+      "Window with ordered structure"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": "Sort each window, then read its median or search for its nearest value.",
+    "optimization": "median or nearest value in window",
+    "traps": [
+      "lazy deletion bugs"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "220",
+        "title": "Contains Duplicate III",
+        "url": "https://leetcode.com/problems/contains-duplicate-iii/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "480",
+        "title": "Sliding Window Median",
+        "url": "https://leetcode.com/problems/sliding-window-median/",
+        "verified": true
+      },
+      {
+        "source": "cses",
+        "source_id": "1077",
+        "title": "Sliding Window Cost",
+        "url": "https://cses.fi/problemset/task/1077/",
+        "verified": true
+      }
+    ],
+    "legacy_name": "Window with ordered structure",
+    "short_title": "Window with ordered structure",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1363,
+    "summary": "Keep window items in sorted order to read the median or nearest value.",
+    "key_insight": "Insert and remove in sorted order.",
+    "viz": "array",
+    "example_input": {
+      "array": [
+        1,
+        3,
+        -1,
+        -3,
+        5,
+        3,
+        6,
+        7
+      ],
+      "k": 3
+    },
+    "when_not_to_use": "A plain monotonic deque cannot find medians; use two heaps or an ordered multiset.",
+    "animation_level": "A",
+    "explain_md": "Think of Window with ordered structure as a focused rule that replaces guesswork with structure. Keep window items in sorted order to read the median or nearest value. Remember this rule while scanning clues: Insert and remove in sorted order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: A plain monotonic deque cannot find medians; use two heaps or an ordered multiset."
+  },
+  {
+    "id": "ARR.SW.8",
+    "slug": "arr-sw-8",
+    "name": "Circular window",
+    "parent_id": "ARR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "index modulo n, or double the array",
+    "signals": [
+      "Circular window"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": "For each starting index, visit every item in the wrapped window.",
+    "optimization": "index modulo n, or double the array",
+    "traps": [
+      "K = n makes size ambiguous if sized from l and r"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "918",
+        "title": "Maximum Sum Circular Subarray",
+        "url": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1423",
+        "title": "Maximum Points You Can Obtain from Cards",
+        "url": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "2134",
+        "title": "Minimum Swaps to Group All 1's Together II",
+        "url": "https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together-ii/",
+        "verified": true
+      },
+      {
+        "source": "original",
+        "source_id": "ring-road-lamps",
+        "title": "Ring Road Lamps",
+        "url": null,
+        "verified": true
+      }
+    ],
+    "legacy_name": "Circular window",
+    "short_title": "Circular window",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1364,
+    "summary": "Treat the array as a ring so a window may wrap from the end to the start.",
+    "key_insight": "Index with modulo, count N windows.",
+    "viz": "array",
+    "example_input": {
+      "array": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "k": 3
+    },
+    "when_not_to_use": "Count at most N wrap windows so you do not loop forever.",
+    "animation_level": "A",
+    "explain_md": "Think of Circular window as a focused rule that replaces guesswork with structure. Treat the array as a ring so a window may wrap from the end to the start. Remember this rule while scanning clues: Index with modulo, count N windows. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Count at most N wrap windows so you do not loop forever."
+  },
+  {
+    "id": "ARR.SW.9",
+    "slug": "arr-sw-9",
+    "name": "Multi-constraint window",
+    "parent_id": "ARR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Maintain a contiguous window subject to multiple conditions.",
+    "signals": [
+      "Multi-constraint window"
+    ],
+    "aliases": [
+      "Spike Control"
+    ],
+    "prerequisites": [
+      "ARR.SW.2"
+    ],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": "Check every range against all limits.",
+    "optimization": "Update each tracked condition on insertion and shrink until all conditions hold.",
+    "traps": [
+      "Use the correct inclusive boundary for each condition."
+    ],
+    "canonical": [
+      {
+        "source": "original",
+        "source_id": "spike-control",
+        "title": "Spike Control",
+        "url": null,
+        "verified": true
+      },
+      {
+        "source": "original",
+        "source_id": "tram-sampling",
+        "title": "Tram Sampling",
+        "url": null,
+        "verified": true
+      },
+      {
+        "source": "original",
+        "source_id": "kiln-rotation",
+        "title": "Kiln Rotation",
+        "url": null,
+        "verified": true
+      }
+    ],
+    "legacy_name": "Multi-constraint window",
+    "short_title": "Multi-constraint window",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1365,
+    "summary": "Keep several rules true at once, shrinking until all hold.",
+    "key_insight": "Shrink until every rule holds.",
+    "viz": "array",
+    "example_input": {
+      "array": [
+        10,
+        3,
+        2,
+        9,
+        1,
+        1,
+        1
+      ],
+      "max_spikes": 1,
+      "max_sum": 14
+    },
+    "when_not_to_use": "Check every constraint inside the shrink loop, not just the newest one.",
+    "animation_level": "A",
+    "explain_md": "Think of Multi-constraint window as a focused rule that replaces guesswork with structure. Keep several rules true at once, shrinking until all hold. Remember this rule while scanning clues: Shrink until every rule holds. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check every constraint inside the shrink loop, not just the newest one."
+  },
+  {
+    "id": "ARR.SW.10",
+    "slug": "arr-sw-10",
+    "name": "Frequency-tracking fixed window",
+    "parent_id": "ARR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Maintain a derived frequency aggregate in a fixed-size window.",
+    "signals": [
+      "Frequency-tracking fixed window"
+    ],
+    "aliases": [
+      "Duplicate Pairs"
+    ],
+    "prerequisites": [
+      "ARR.SW.1"
+    ],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": "Recount all frequencies independently in every window.",
+    "optimization": "Adjust the aggregate before and after changing each frequency.",
+    "traps": [
+      "A frequency may leave the counted value on insertion or removal."
+    ],
+    "canonical": [
+      {
+        "source": "original",
+        "source_id": "duplicate-pairs",
+        "title": "Duplicate Pairs",
+        "url": null,
+        "verified": true
+      },
+      {
+        "source": "cses",
+        "source_id": "3222",
+        "title": "Sliding Window Distinct Values",
+        "url": "https://cses.fi/problemset/task/3222/",
+        "verified": true
+      },
+      {
+        "source": "cses",
+        "source_id": "3224",
+        "title": "Sliding Window Mode",
+        "url": "https://cses.fi/problemset/task/3224/",
+        "verified": true
+      }
+    ],
+    "legacy_name": "Frequency-tracking fixed window",
+    "short_title": "Frequency-tracking fixed window",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1366,
+    "summary": "Keep a derived count, updating only the two items entering and leaving.",
+    "key_insight": "Check before and after for the item that changed.",
+    "viz": "array",
+    "example_input": {
+      "array": [
+        1,
+        2,
+        1,
+        2,
+        3,
+        3
+      ],
+      "k": 4
+    },
+    "when_not_to_use": "Avoid rescanning all frequencies on every slide.",
+    "animation_level": "A",
+    "explain_md": "Think of Frequency-tracking fixed window as a focused rule that replaces guesswork with structure. Keep a derived count, updating only the two items entering and leaving. Remember this rule while scanning clues: Check before and after for the item that changed. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid rescanning all frequencies on every slide."
+  },
+  {
+    "id": "ARR.SW.T",
+    "slug": "arr-sw-t",
+    "name": "Trap: looks like a window, is not",
+    "parent_id": "ARR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "negatives or non-monotone validity",
+    "signals": [
+      "Trap: looks like a window, is not"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": "Enumerate windows and test the condition, including negative values.",
+    "optimization": "Choose a prefix-state method when growing the window can change validity in either direction.",
+    "traps": [
+      "assuming \"expand then shrink\" works"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "560",
+        "title": "Subarray Sum Equals K",
+        "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "862",
+        "title": "Shortest Subarray with Sum at Least K",
+        "url": "https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "523",
+        "title": "Continuous Subarray Sum",
+        "url": "https://leetcode.com/problems/continuous-subarray-sum/",
+        "verified": true
+      }
+    ],
+    "legacy_name": "Trap: looks like a window, is not",
+    "short_title": "Trap: looks like a window, is not",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1367,
+    "summary": "With negative numbers, growing the window no longer raises the sum, so shrinking misses answers.",
+    "key_insight": "Check that the rule moves one way as the window grows.",
+    "viz": "array",
+    "example_input": {
+      "array": [
+        84,
+        -37,
+        32,
+        40,
+        95
+      ],
+      "target": 167
+    },
+    "when_not_to_use": "Never apply plain sliding window sum shrink when negative values are present.",
+    "animation_level": "A",
+    "explain_md": "Think of Trap: looks like a window, is not as a focused rule that replaces guesswork with structure. With negative numbers, growing the window no longer raises the sum, so shrinking misses answers. Remember this rule while scanning clues: Check that the rule moves one way as the window grows. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Never apply plain sliding window sum shrink when negative values are present."
+  },
+  {
+    "id": "ARR.PS",
+    "slug": "arr-ps",
+    "name": "Prefix sums, difference arrays, sweeps",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Prefix sums, difference arrays, sweeps",
+    "signals": [
+      "Prefix sums, difference arrays, sweeps",
+      "range sum",
+      "subarray sum equals",
+      "number of subarrays divisible by",
+      "range update then query",
+      "XOR of range"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Prefix sums, difference arrays, sweeps",
+    "short_title": "Prefix sums, difference arrays, sweeps",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1200,
+    "summary": "Precompute running totals so any range sum is one subtraction.",
+    "key_insight": "Range sum is the difference of two prefixes.",
+    "when_not_to_use": "If values update frequently between queries, use a Fenwick or segment tree instead.",
+    "viz": "array",
+    "explain_md": "Think of Prefix sums, difference arrays, sweeps as a focused rule that replaces guesswork with structure. Precompute running totals so any range sum is one subtraction. Remember this rule while scanning clues: Range sum is the difference of two prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values update frequently between queries, use a Fenwick or segment tree instead.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Prefix sums, difference arrays, sweeps"
+    }
+  },
+  {
+    "id": "ARR.PS.1",
+    "slug": "arr-ps-1",
+    "name": "1D prefix sums",
+    "parent_id": "ARR.PS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "sum(l..r) = P[r+1] - P[l]",
+    "signals": [
+      "1D prefix sums"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "sum(l..r) = P[r+1] - P[l]",
+    "traps": [
+      "off-by-one indexing"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "303",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "724",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "cses",
+        "source_id": "1646",
+        "title": "Static Range Sum Queries",
+        "url": "https://cses.fi/problemset/task/1646/",
+        "verified": true
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "1D prefix sums",
+    "short_title": "1D prefix sums",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1268,
+    "summary": "Variant of 1d prefix sums for recognizing and solving structured cases.",
+    "key_insight": "Range sum is the difference of two prefixes.",
+    "when_not_to_use": "If values update frequently between queries, use a Fenwick or segment tree instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "1D prefix sums"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of 1D prefix sums as a focused rule that replaces guesswork with structure. Variant of 1d prefix sums for recognizing and solving structured cases. Remember this rule while scanning clues: Range sum is the difference of two prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values update frequently between queries, use a Fenwick or segment tree instead."
+  },
+  {
+    "id": "ARR.PS.2",
+    "slug": "arr-ps-2",
+    "name": "Prefix + hash map",
+    "parent_id": "ARR.PS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "count prior prefixes equal to P - K",
+    "signals": [
+      "Prefix + hash map"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "count prior prefixes equal to P - K",
+    "traps": [
+      "seed the map with prefix 0; negative modulo"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "523",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "525",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "560",
+        "title": "Subarray Sum Equals K",
+        "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "974",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Prefix + hash map",
+    "short_title": "Prefix + hash map",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1269,
+    "summary": "Variant of prefix + hash map for recognizing and solving structured cases.",
+    "key_insight": "Range sum is the difference of two prefixes.",
+    "when_not_to_use": "If values update frequently between queries, use a Fenwick or segment tree instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "Prefix + hash map"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of Prefix + hash map as a focused rule that replaces guesswork with structure. Variant of prefix + hash map for recognizing and solving structured cases. Remember this rule while scanning clues: Range sum is the difference of two prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values update frequently between queries, use a Fenwick or segment tree instead."
+  },
+  {
+    "id": "ARR.PS.3",
+    "slug": "arr-ps-3",
+    "name": "2D prefix sums",
+    "parent_id": "ARR.PS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "inclusion-exclusion of rectangles",
+    "signals": [
+      "2D prefix sums"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "inclusion-exclusion of rectangles",
+    "traps": [
+      "1-based padding"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "304",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1314",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "2D prefix sums",
+    "short_title": "2D prefix sums",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1270,
+    "summary": "Variant of 2d prefix sums for recognizing and solving structured cases.",
+    "key_insight": "Range sum is the difference of two prefixes.",
+    "when_not_to_use": "If values update frequently between queries, use a Fenwick or segment tree instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "2D prefix sums"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of 2D prefix sums as a focused rule that replaces guesswork with structure. Variant of 2d prefix sums for recognizing and solving structured cases. Remember this rule while scanning clues: Range sum is the difference of two prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values update frequently between queries, use a Fenwick or segment tree instead."
+  },
+  {
+    "id": "ARR.PS.4",
+    "slug": "arr-ps-4",
+    "name": "Difference array",
+    "parent_id": "ARR.PS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "range add in O(1), rebuild by prefix",
+    "signals": [
+      "Difference array"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "range add in O(1), rebuild by prefix",
+    "traps": [
+      "end index + 1 overflow"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "370",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1094",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1109",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Difference array",
+    "short_title": "Difference array",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1271,
+    "summary": "Variant of difference array for recognizing and solving structured cases.",
+    "key_insight": "Range sum is the difference of two prefixes.",
+    "when_not_to_use": "If values update frequently between queries, use a Fenwick or segment tree instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "Difference array"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Difference array as a focused rule that replaces guesswork with structure. Variant of difference array for recognizing and solving structured cases. Remember this rule while scanning clues: Range sum is the difference of two prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values update frequently between queries, use a Fenwick or segment tree instead."
+  },
+  {
+    "id": "ARR.PS.5",
+    "slug": "arr-ps-5",
+    "name": "Prefix XOR",
+    "parent_id": "ARR.PS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "XOR of range = Px[r+1] ^ Px[l]",
+    "signals": [
+      "Prefix XOR"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "XOR of range = Px[r+1] ^ Px[l]",
+    "traps": [
+      "confusing with sum"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1310",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1442",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Prefix XOR",
+    "short_title": "Prefix XOR",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1272,
+    "summary": "Variant of prefix xor for recognizing and solving structured cases.",
+    "key_insight": "Range sum is the difference of two prefixes.",
+    "when_not_to_use": "If values update frequently between queries, use a Fenwick or segment tree instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "Prefix XOR"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Prefix XOR as a focused rule that replaces guesswork with structure. Variant of prefix xor for recognizing and solving structured cases. Remember this rule while scanning clues: Range sum is the difference of two prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values update frequently between queries, use a Fenwick or segment tree instead."
+  },
+  {
+    "id": "ARR.PS.6",
+    "slug": "arr-ps-6",
+    "name": "Prefix/suffix aggregates",
+    "parent_id": "ARR.PS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "product, max, min from both sides",
+    "signals": [
+      "Prefix/suffix aggregates"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "product, max, min from both sides",
+    "traps": [
+      "division by zero in product"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "42",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "135",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "238",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Prefix/suffix aggregates",
+    "short_title": "Prefix/suffix aggregates",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1273,
+    "summary": "Variant of prefix/suffix aggregates for recognizing and solving structured cases.",
+    "key_insight": "Range sum is the difference of two prefixes.",
+    "when_not_to_use": "If values update frequently between queries, use a Fenwick or segment tree instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "Prefix/suffix aggregates"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Prefix/suffix aggregates as a focused rule that replaces guesswork with structure. Variant of prefix/suffix aggregates for recognizing and solving structured cases. Remember this rule while scanning clues: Range sum is the difference of two prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values update frequently between queries, use a Fenwick or segment tree instead."
+  },
+  {
+    "id": "ARR.PS.7",
+    "slug": "arr-ps-7",
+    "name": "Prefix parity / bitmask state",
+    "parent_id": "ARR.PS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "state mask as prefix key",
+    "signals": [
+      "Prefix parity / bitmask state"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "state mask as prefix key",
+    "traps": [
+      "mask width"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1371",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Prefix parity / bitmask state",
+    "short_title": "Prefix parity / bitmask state",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1274,
+    "summary": "Variant of prefix parity / bitmask state for recognizing and solving structured cases.",
+    "key_insight": "Range sum is the difference of two prefixes.",
+    "when_not_to_use": "If values update frequently between queries, use a Fenwick or segment tree instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "Prefix parity / bitmask state"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Prefix parity / bitmask state as a focused rule that replaces guesswork with structure. Variant of prefix parity / bitmask state for recognizing and solving structured cases. Remember this rule while scanning clues: Range sum is the difference of two prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values update frequently between queries, use a Fenwick or segment tree instead."
+  },
+  {
+    "id": "ARR.PS.8",
+    "slug": "arr-ps-8",
+    "name": "Prefix + binary search",
+    "parent_id": "ARR.PS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "weighted random, first index with sum >= x",
+    "signals": [
+      "Prefix + binary search"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "weighted random, first index with sum >= x",
+    "traps": [
+      "duplicates in prefix"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "528",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Prefix + binary search",
+    "short_title": "Prefix + binary search",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1275,
+    "summary": "Variant of prefix + binary search for recognizing and solving structured cases.",
+    "key_insight": "Range sum is the difference of two prefixes.",
+    "when_not_to_use": "If values update frequently between queries, use a Fenwick or segment tree instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "Prefix + binary search"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Prefix + binary search as a focused rule that replaces guesswork with structure. Variant of prefix + binary search for recognizing and solving structured cases. Remember this rule while scanning clues: Range sum is the difference of two prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values update frequently between queries, use a Fenwick or segment tree instead."
+  },
+  {
+    "id": "ARR.PS.9",
+    "slug": "arr-ps-9",
+    "name": "Prefix min/max for pair optimization",
+    "parent_id": "ARR.PS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "best earlier value so far",
+    "signals": [
+      "Prefix min/max for pair optimization"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "best earlier value so far",
+    "traps": [
+      "using future data"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "121",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1014",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Prefix min/max for pair optimization",
+    "short_title": "Prefix min/max for pair optimization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1276,
+    "summary": "Variant of prefix min/max for pair optimization for recognizing and solving structured cases.",
+    "key_insight": "Range sum is the difference of two prefixes.",
+    "when_not_to_use": "If values update frequently between queries, use a Fenwick or segment tree instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "Prefix min/max for pair optimization"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Prefix min/max for pair optimization as a focused rule that replaces guesswork with structure. Variant of prefix min/max for pair optimization for recognizing and solving structured cases. Remember this rule while scanning clues: Range sum is the difference of two prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If values update frequently between queries, use a Fenwick or segment tree instead."
+  },
+  {
+    "id": "ARR.KD",
+    "slug": "arr-kd",
+    "name": "Kadane and subarray optimization",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Kadane and subarray optimization",
+    "signals": [
+      "Kadane and subarray optimization",
+      "maximum sum subarray",
+      "best contiguous",
+      "maximum product",
+      "circular"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Kadane and subarray optimization",
+    "short_title": "Kadane and subarray optimization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1400,
+    "summary": "Walk once keeping the best sum ending here, restarting when it goes negative.",
+    "key_insight": "A negative running total never helps.",
+    "when_not_to_use": "If the constraint requires exact length or product sign flips, track extra state.",
+    "viz": "array",
+    "explain_md": "Think of Kadane and subarray optimization as a focused rule that replaces guesswork with structure. Walk once keeping the best sum ending here, restarting when it goes negative. Remember this rule while scanning clues: A negative running total never helps. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the constraint requires exact length or product sign flips, track extra state.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Kadane and subarray optimization"
+    }
+  },
+  {
+    "id": "ARR.KD.1",
+    "slug": "arr-kd-1",
+    "name": "Max subarray",
+    "parent_id": "ARR.KD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Max subarray",
+    "signals": [
+      "Max subarray"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "all-negative arrays"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "53",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "cses",
+        "source_id": "1643",
+        "title": "Maximum Subarray Sum",
+        "url": "https://cses.fi/problemset/task/1643/",
+        "verified": true
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Max subarray",
+    "short_title": "Max subarray",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1477,
+    "summary": "Variant of max subarray for recognizing and solving structured cases.",
+    "key_insight": "A negative running total never helps.",
+    "when_not_to_use": "If the constraint requires exact length or product sign flips, track extra state.",
+    "viz": "array",
+    "example_input": {
+      "note": "Max subarray"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Max subarray as a focused rule that replaces guesswork with structure. Variant of max subarray for recognizing and solving structured cases. Remember this rule while scanning clues: A negative running total never helps. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the constraint requires exact length or product sign flips, track extra state."
+  },
+  {
+    "id": "ARR.KD.2",
+    "slug": "arr-kd-2",
+    "name": "Circular max subarray",
+    "parent_id": "ARR.KD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Circular max subarray",
+    "signals": [
+      "Circular max subarray"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "total minus min-subarray fails when all negative"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "918",
+        "title": "Maximum Sum Circular Subarray",
+        "url": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
+        "verified": true
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Circular max subarray",
+    "short_title": "Circular max subarray",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1478,
+    "summary": "Variant of circular max subarray for recognizing and solving structured cases.",
+    "key_insight": "A negative running total never helps.",
+    "when_not_to_use": "If the constraint requires exact length or product sign flips, track extra state.",
+    "viz": "array",
+    "example_input": {
+      "note": "Circular max subarray"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Circular max subarray as a focused rule that replaces guesswork with structure. Variant of circular max subarray for recognizing and solving structured cases. Remember this rule while scanning clues: A negative running total never helps. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the constraint requires exact length or product sign flips, track extra state."
+  },
+  {
+    "id": "ARR.KD.3",
+    "slug": "arr-kd-3",
+    "name": "Max product (track min and max)",
+    "parent_id": "ARR.KD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Max product (track min and max)",
+    "signals": [
+      "Max product (track min and max)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "zeros reset the run"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "152",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Max product (track min and max)",
+    "short_title": "Max product (track min and max)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1479,
+    "summary": "Variant of max product (track min and max) for recognizing and solving structured cases.",
+    "key_insight": "A negative running total never helps.",
+    "when_not_to_use": "If the constraint requires exact length or product sign flips, track extra state.",
+    "viz": "array",
+    "example_input": {
+      "note": "Max product (track min and max)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Max product (track min and max) as a focused rule that replaces guesswork with structure. Variant of max product (track min and max) for recognizing and solving structured cases. Remember this rule while scanning clues: A negative running total never helps. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the constraint requires exact length or product sign flips, track extra state."
+  },
+  {
+    "id": "ARR.KD.4",
+    "slug": "arr-kd-4",
+    "name": "With one deletion/skip",
+    "parent_id": "ARR.KD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "With one deletion/skip",
+    "signals": [
+      "With one deletion/skip"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "two-state DP"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1186",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "With one deletion/skip",
+    "short_title": "With one deletion/skip",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1480,
+    "summary": "Variant of with one deletion/skip for recognizing and solving structured cases.",
+    "key_insight": "A negative running total never helps.",
+    "when_not_to_use": "If the constraint requires exact length or product sign flips, track extra state.",
+    "viz": "array",
+    "example_input": {
+      "note": "With one deletion/skip"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of With one deletion/skip as a focused rule that replaces guesswork with structure. Variant of with one deletion/skip for recognizing and solving structured cases. Remember this rule while scanning clues: A negative running total never helps. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the constraint requires exact length or product sign flips, track extra state."
+  },
+  {
+    "id": "ARR.KD.5",
+    "slug": "arr-kd-5",
+    "name": "2D Kadane over row pairs",
+    "parent_id": "ARR.KD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "2D Kadane over row pairs",
+    "signals": [
+      "2D Kadane over row pairs"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "O(rows^2  cols) cost"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "363",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1074",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "2D Kadane over row pairs",
+    "short_title": "2D Kadane over row pairs",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1481,
+    "summary": "Variant of 2d kadane over row pairs for recognizing and solving structured cases.",
+    "key_insight": "A negative running total never helps.",
+    "when_not_to_use": "If the constraint requires exact length or product sign flips, track extra state.",
+    "viz": "array",
+    "example_input": {
+      "note": "2D Kadane over row pairs"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of 2D Kadane over row pairs as a focused rule that replaces guesswork with structure. Variant of 2d kadane over row pairs for recognizing and solving structured cases. Remember this rule while scanning clues: A negative running total never helps. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the constraint requires exact length or product sign flips, track extra state."
+  },
+  {
+    "id": "ARR.KD.6",
+    "slug": "arr-kd-6",
+    "name": "Best buy/sell (single transaction)",
+    "parent_id": "ARR.KD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Best buy/sell (single transaction)",
+    "signals": [
+      "Best buy/sell (single transaction)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "selling before buying"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "121",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Best buy/sell (single transaction)",
+    "short_title": "Best buy/sell (single transaction)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1482,
+    "summary": "Variant of best buy/sell (single transaction) for recognizing and solving structured cases.",
+    "key_insight": "A negative running total never helps.",
+    "when_not_to_use": "If the constraint requires exact length or product sign flips, track extra state.",
+    "viz": "array",
+    "example_input": {
+      "note": "Best buy/sell (single transaction)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Best buy/sell (single transaction) as a focused rule that replaces guesswork with structure. Variant of best buy/sell (single transaction) for recognizing and solving structured cases. Remember this rule while scanning clues: A negative running total never helps. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the constraint requires exact length or product sign flips, track extra state."
+  },
+  {
+    "id": "ARR.CS",
+    "slug": "arr-cs",
+    "name": "Cyclic sort and in-place index tricks",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Cyclic sort and in-place index tricks",
+    "signals": [
+      "Cyclic sort and in-place index tricks",
+      "numbers in range 1..n",
+      "missing",
+      "duplicate",
+      "O(1) extra space",
+      "first missing positive"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Cyclic sort and in-place index tricks",
+    "short_title": "Cyclic sort and in-place index tricks",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1500,
+    "summary": "Swap each number into the slot that matches its value, then spot what is out of place.",
+    "key_insight": "Value v belongs at index v - 1.",
+    "when_not_to_use": "Do not use cyclic sort when values are arbitrary or outside the 1..n range.",
+    "viz": "array",
+    "explain_md": "Think of Cyclic sort and in-place index tricks as a focused rule that replaces guesswork with structure. Swap each number into the slot that matches its value, then spot what is out of place. Remember this rule while scanning clues: Value v belongs at index v - 1. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not use cyclic sort when values are arbitrary or outside the 1..n range.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Cyclic sort and in-place index tricks"
+    }
+  },
+  {
+    "id": "ARR.CS.1",
+    "slug": "arr-cs-1",
+    "name": "Swap each value into its index",
+    "parent_id": "ARR.CS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Swap each value into its index",
+    "signals": [
+      "Swap each value into its index"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "infinite loop on duplicates"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "41",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "268",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "442",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "448",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Swap each value into its index",
+    "short_title": "Swap each value into its index",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1583,
+    "summary": "Variant of swap each value into its index for recognizing and solving structured cases.",
+    "key_insight": "Value v belongs at index v - 1.",
+    "when_not_to_use": "Do not use cyclic sort when values are arbitrary or outside the 1..n range.",
+    "viz": "array",
+    "example_input": {
+      "note": "Swap each value into its index"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Swap each value into its index as a focused rule that replaces guesswork with structure. Variant of swap each value into its index for recognizing and solving structured cases. Remember this rule while scanning clues: Value v belongs at index v - 1. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not use cyclic sort when values are arbitrary or outside the 1..n range."
+  },
+  {
+    "id": "ARR.CS.2",
+    "slug": "arr-cs-2",
+    "name": "Sign marking",
+    "parent_id": "ARR.CS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sign marking",
+    "signals": [
+      "Sign marking"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "reading abs()"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "442",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "448",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Sign marking",
+    "short_title": "Sign marking",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1584,
+    "summary": "Variant of sign marking for recognizing and solving structured cases.",
+    "key_insight": "Value v belongs at index v - 1.",
+    "when_not_to_use": "Do not use cyclic sort when values are arbitrary or outside the 1..n range.",
+    "viz": "array",
+    "example_input": {
+      "note": "Sign marking"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Sign marking as a focused rule that replaces guesswork with structure. Variant of sign marking for recognizing and solving structured cases. Remember this rule while scanning clues: Value v belongs at index v - 1. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not use cyclic sort when values are arbitrary or outside the 1..n range."
+  },
+  {
+    "id": "ARR.CS.3",
+    "slug": "arr-cs-3",
+    "name": "Duplicate + missing pair",
+    "parent_id": "ARR.CS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Duplicate + missing pair",
+    "signals": [
+      "Duplicate + missing pair"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "confusing which is which"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "645",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Duplicate + missing pair",
+    "short_title": "Duplicate + missing pair",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1585,
+    "summary": "Variant of duplicate + missing pair for recognizing and solving structured cases.",
+    "key_insight": "Value v belongs at index v - 1.",
+    "when_not_to_use": "Do not use cyclic sort when values are arbitrary or outside the 1..n range.",
+    "viz": "array",
+    "example_input": {
+      "note": "Duplicate + missing pair"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Duplicate + missing pair as a focused rule that replaces guesswork with structure. Variant of duplicate + missing pair for recognizing and solving structured cases. Remember this rule while scanning clues: Value v belongs at index v - 1. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not use cyclic sort when values are arbitrary or outside the 1..n range."
+  },
+  {
+    "id": "ARR.CS.4",
+    "slug": "arr-cs-4",
+    "name": "XOR / sum identities",
+    "parent_id": "ARR.CS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "XOR / sum identities",
+    "signals": [
+      "XOR / sum identities"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "overflow in sums"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "136",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "260",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "268",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "XOR / sum identities",
+    "short_title": "XOR / sum identities",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1586,
+    "summary": "Variant of xor / sum identities for recognizing and solving structured cases.",
+    "key_insight": "Value v belongs at index v - 1.",
+    "when_not_to_use": "Do not use cyclic sort when values are arbitrary or outside the 1..n range.",
+    "viz": "array",
+    "example_input": {
+      "note": "XOR / sum identities"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of XOR / sum identities as a focused rule that replaces guesswork with structure. Variant of xor / sum identities for recognizing and solving structured cases. Remember this rule while scanning clues: Value v belongs at index v - 1. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Do not use cyclic sort when values are arbitrary or outside the 1..n range."
+  },
+  {
+    "id": "ARR.SO",
+    "slug": "arr-so",
+    "name": "Sorting-based patterns",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sorting-based patterns",
+    "signals": [
+      "Sorting-based patterns",
+      "sort then...",
+      "largest number",
+      "closest pair",
+      "k-th",
+      "custom order",
+      "intervals\" (see SRC.IV)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "legacy_name": "Sorting-based patterns",
+    "short_title": "Sorting-based patterns",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 700,
+    "summary": "Sort first so neighbours reveal answers such as gaps and duplicates.",
+    "key_insight": "Sorting turns hidden structure into adjacency.",
+    "when_not_to_use": "Avoid sorting when original index order matters or O(n) hashing suffices.",
+    "viz": "array",
+    "explain_md": "Think of Sorting-based patterns as a focused rule that replaces guesswork with structure. Sort first so neighbours reveal answers such as gaps and duplicates. Remember this rule while scanning clues: Sorting turns hidden structure into adjacency. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid sorting when original index order matters or O(n) hashing suffices.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Sorting-based patterns"
+    }
+  },
+  {
+    "id": "ARR.SO.1",
+    "slug": "arr-so-1",
+    "name": "Sort then scan adjacent",
+    "parent_id": "ARR.SO",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sort then scan adjacent",
+    "signals": [
+      "Sort then scan adjacent"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "56",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "164",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "976",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Sort then scan adjacent",
+    "short_title": "Sort then scan adjacent",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 787,
+    "summary": "Variant of sort then scan adjacent for recognizing and solving structured cases.",
+    "key_insight": "Sorting turns hidden structure into adjacency.",
+    "when_not_to_use": "Avoid sorting when original index order matters or O(n) hashing suffices.",
+    "viz": "array",
+    "example_input": {
+      "note": "Sort then scan adjacent"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Sort then scan adjacent as a focused rule that replaces guesswork with structure. Variant of sort then scan adjacent for recognizing and solving structured cases. Remember this rule while scanning clues: Sorting turns hidden structure into adjacency. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid sorting when original index order matters or O(n) hashing suffices."
+  },
+  {
+    "id": "ARR.SO.2",
+    "slug": "arr-so-2",
+    "name": "Custom comparator",
+    "parent_id": "ARR.SO",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Custom comparator",
+    "signals": [
+      "Custom comparator"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "179",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "406",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "937",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Custom comparator",
+    "short_title": "Custom comparator",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 788,
+    "summary": "Variant of custom comparator for recognizing and solving structured cases.",
+    "key_insight": "Sorting turns hidden structure into adjacency.",
+    "when_not_to_use": "Avoid sorting when original index order matters or O(n) hashing suffices.",
+    "viz": "array",
+    "example_input": {
+      "note": "Custom comparator"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Custom comparator as a focused rule that replaces guesswork with structure. Variant of custom comparator for recognizing and solving structured cases. Remember this rule while scanning clues: Sorting turns hidden structure into adjacency. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid sorting when original index order matters or O(n) hashing suffices."
+  },
+  {
+    "id": "ARR.SO.3",
+    "slug": "arr-so-3",
+    "name": "Counting / bucket / radix",
+    "parent_id": "ARR.SO",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Counting / bucket / radix",
+    "signals": [
+      "Counting / bucket / radix"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "75",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "164",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "347",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "451",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Counting / bucket / radix",
+    "short_title": "Counting / bucket / radix",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 789,
+    "summary": "Variant of counting / bucket / radix for recognizing and solving structured cases.",
+    "key_insight": "Sorting turns hidden structure into adjacency.",
+    "when_not_to_use": "Avoid sorting when original index order matters or O(n) hashing suffices.",
+    "viz": "array",
+    "example_input": {
+      "note": "Counting / bucket / radix"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Counting / bucket / radix as a focused rule that replaces guesswork with structure. Variant of counting / bucket / radix for recognizing and solving structured cases. Remember this rule while scanning clues: Sorting turns hidden structure into adjacency. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid sorting when original index order matters or O(n) hashing suffices."
+  },
+  {
+    "id": "ARR.SO.4",
+    "slug": "arr-so-4",
+    "name": "Merge sort for counting inversions",
+    "parent_id": "ARR.SO",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Merge sort for counting inversions",
+    "signals": [
+      "Merge sort for counting inversions"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "315",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "327",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "493",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Merge sort for counting inversions",
+    "short_title": "Merge sort for counting inversions",
+    "see_also": [
+      "SRC.DC.1"
+    ],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 790,
+    "summary": "Variant of merge sort for counting inversions for recognizing and solving structured cases.",
+    "key_insight": "Sorting turns hidden structure into adjacency.",
+    "when_not_to_use": "Avoid sorting when original index order matters or O(n) hashing suffices.",
+    "viz": "array",
+    "example_input": {
+      "note": "Merge sort for counting inversions"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Merge sort for counting inversions as a focused rule that replaces guesswork with structure. Variant of merge sort for counting inversions for recognizing and solving structured cases. Remember this rule while scanning clues: Sorting turns hidden structure into adjacency. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid sorting when original index order matters or O(n) hashing suffices."
+  },
+  {
+    "id": "ARR.SO.5",
+    "slug": "arr-so-5",
+    "name": "Quickselect",
+    "parent_id": "ARR.SO",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Quickselect",
+    "signals": [
+      "Quickselect"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "215",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "973",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Quickselect",
+    "short_title": "Quickselect",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 791,
+    "summary": "Variant of quickselect for recognizing and solving structured cases.",
+    "key_insight": "Sorting turns hidden structure into adjacency.",
+    "when_not_to_use": "Avoid sorting when original index order matters or O(n) hashing suffices.",
+    "viz": "array",
+    "example_input": {
+      "note": "Quickselect"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Quickselect as a focused rule that replaces guesswork with structure. Variant of quickselect for recognizing and solving structured cases. Remember this rule while scanning clues: Sorting turns hidden structure into adjacency. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid sorting when original index order matters or O(n) hashing suffices."
+  },
+  {
+    "id": "ARR.SO.6",
+    "slug": "arr-so-6",
+    "name": "Sort by one key then heap/ordered set",
+    "parent_id": "ARR.SO",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sort by one key then heap/ordered set",
+    "signals": [
+      "Sort by one key then heap/ordered set"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "253",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "435",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1353",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Sort by one key then heap/ordered set",
+    "short_title": "Sort by one key then heap/ordered set",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 792,
+    "summary": "Variant of sort by one key then heap/ordered set for recognizing and solving structured cases.",
+    "key_insight": "Sorting turns hidden structure into adjacency.",
+    "when_not_to_use": "Avoid sorting when original index order matters or O(n) hashing suffices.",
+    "viz": "array",
+    "example_input": {
+      "note": "Sort by one key then heap/ordered set"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Sort by one key then heap/ordered set as a focused rule that replaces guesswork with structure. Variant of sort by one key then heap/ordered set for recognizing and solving structured cases. Remember this rule while scanning clues: Sorting turns hidden structure into adjacency. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid sorting when original index order matters or O(n) hashing suffices."
+  },
+  {
+    "id": "ARR.SO.7",
+    "slug": "arr-so-7",
+    "name": "Sorting algorithms themselves",
+    "parent_id": "ARR.SO",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sorting algorithms themselves",
+    "signals": [
+      "Sorting algorithms themselves"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 1,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Sorting algorithms themselves",
+    "short_title": "Sorting algorithms themselves",
+    "see_also": [],
+    "level_label": "basic",
+    "stage": 2,
+    "path_order": 793,
+    "summary": "Variant of sorting algorithms themselves for recognizing and solving structured cases.",
+    "key_insight": "Sorting turns hidden structure into adjacency.",
+    "when_not_to_use": "Avoid sorting when original index order matters or O(n) hashing suffices.",
+    "viz": "array",
+    "example_input": {
+      "note": "Sorting algorithms themselves"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Sorting algorithms themselves as a focused rule that replaces guesswork with structure. Variant of sorting algorithms themselves for recognizing and solving structured cases. Remember this rule while scanning clues: Sorting turns hidden structure into adjacency. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid sorting when original index order matters or O(n) hashing suffices."
+  },
+  {
+    "id": "ARR.MS",
+    "slug": "arr-ms",
+    "name": "Monotonic stack and queue",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Monotonic stack and queue",
+    "signals": [
+      "Monotonic stack and queue",
+      "next greater/smaller",
+      "span",
+      "histogram",
+      "sum of subarray minimums",
+      "remove k digits for smallest",
+      "sliding window maximum"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Monotonic stack and queue",
+    "short_title": "Monotonic stack and queue",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2000,
+    "summary": "Keep a stack whose values only go one way to find next greater or smaller items.",
+    "key_insight": "Each item is pushed and popped once.",
+    "when_not_to_use": "When you need arbitrary range max queries, use a deque or segment tree.",
+    "viz": "stack_queue",
+    "explain_md": "Think of Monotonic stack and queue as a focused rule that replaces guesswork with structure. Keep a stack whose values only go one way to find next greater or smaller items. Remember this rule while scanning clues: Each item is pushed and popped once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When you need arbitrary range max queries, use a deque or segment tree.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Monotonic stack and queue"
+    }
+  },
+  {
+    "id": "ARR.MS.1",
+    "slug": "arr-ms-1",
+    "name": "Next greater / smaller element",
+    "parent_id": "ARR.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Next greater / smaller element",
+    "signals": [
+      "Next greater / smaller element"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "strict vs non-strict with duplicates"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "496",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "503",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "739",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "901",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Next greater / smaller element",
+    "short_title": "Next greater / smaller element",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2094,
+    "summary": "Variant of next greater / smaller element for recognizing and solving structured cases.",
+    "key_insight": "Each item is pushed and popped once.",
+    "when_not_to_use": "When you need arbitrary range max queries, use a deque or segment tree.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Next greater / smaller element"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of Next greater / smaller element as a focused rule that replaces guesswork with structure. Variant of next greater / smaller element for recognizing and solving structured cases. Remember this rule while scanning clues: Each item is pushed and popped once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When you need arbitrary range max queries, use a deque or segment tree."
+  },
+  {
+    "id": "ARR.MS.2",
+    "slug": "arr-ms-2",
+    "name": "Largest rectangle in histogram",
+    "parent_id": "ARR.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Largest rectangle in histogram",
+    "signals": [
+      "Largest rectangle in histogram"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "sentinel bars"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "84",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "85",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Largest rectangle in histogram",
+    "short_title": "Largest rectangle in histogram",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2095,
+    "summary": "Variant of largest rectangle in histogram for recognizing and solving structured cases.",
+    "key_insight": "Each item is pushed and popped once.",
+    "when_not_to_use": "When you need arbitrary range max queries, use a deque or segment tree.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Largest rectangle in histogram"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Largest rectangle in histogram as a focused rule that replaces guesswork with structure. Variant of largest rectangle in histogram for recognizing and solving structured cases. Remember this rule while scanning clues: Each item is pushed and popped once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When you need arbitrary range max queries, use a deque or segment tree."
+  },
+  {
+    "id": "ARR.MS.3",
+    "slug": "arr-ms-3",
+    "name": "Contribution of each element",
+    "parent_id": "ARR.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Contribution of each element",
+    "signals": [
+      "Contribution of each element"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "double counting equal values (left strict, right non-strict)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "907",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "2104",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Contribution of each element",
+    "short_title": "Contribution of each element",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2096,
+    "summary": "Variant of contribution of each element for recognizing and solving structured cases.",
+    "key_insight": "Each item is pushed and popped once.",
+    "when_not_to_use": "When you need arbitrary range max queries, use a deque or segment tree.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Contribution of each element"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Contribution of each element as a focused rule that replaces guesswork with structure. Variant of contribution of each element for recognizing and solving structured cases. Remember this rule while scanning clues: Each item is pushed and popped once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When you need arbitrary range max queries, use a deque or segment tree."
+  },
+  {
+    "id": "ARR.MS.4",
+    "slug": "arr-ms-4",
+    "name": "Lexicographic greedy with stack",
+    "parent_id": "ARR.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Lexicographic greedy with stack",
+    "signals": [
+      "Lexicographic greedy with stack"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "needing future counts"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "316",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "321",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "402",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1081",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Lexicographic greedy with stack",
+    "short_title": "Lexicographic greedy with stack",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2097,
+    "summary": "Variant of lexicographic greedy with stack for recognizing and solving structured cases.",
+    "key_insight": "Each item is pushed and popped once.",
+    "when_not_to_use": "When you need arbitrary range max queries, use a deque or segment tree.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Lexicographic greedy with stack"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Lexicographic greedy with stack as a focused rule that replaces guesswork with structure. Variant of lexicographic greedy with stack for recognizing and solving structured cases. Remember this rule while scanning clues: Each item is pushed and popped once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When you need arbitrary range max queries, use a deque or segment tree."
+  },
+  {
+    "id": "ARR.MS.5",
+    "slug": "arr-ms-5",
+    "name": "Trapping water (stack version)",
+    "parent_id": "ARR.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Trapping water (stack version)",
+    "signals": [
+      "Trapping water (stack version)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "width computation"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "42",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Trapping water (stack version)",
+    "short_title": "Trapping water (stack version)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2098,
+    "summary": "Variant of trapping water (stack version) for recognizing and solving structured cases.",
+    "key_insight": "Each item is pushed and popped once.",
+    "when_not_to_use": "When you need arbitrary range max queries, use a deque or segment tree.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Trapping water (stack version)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Trapping water (stack version) as a focused rule that replaces guesswork with structure. Variant of trapping water (stack version) for recognizing and solving structured cases. Remember this rule while scanning clues: Each item is pushed and popped once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When you need arbitrary range max queries, use a deque or segment tree."
+  },
+  {
+    "id": "ARR.MS.6",
+    "slug": "arr-ms-6",
+    "name": "Sliding window extremum (deque)",
+    "parent_id": "ARR.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sliding window extremum (deque)",
+    "signals": [
+      "Sliding window extremum (deque)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "expiring out-of-window indices"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "239",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1438",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "cses",
+        "source_id": "3221",
+        "title": "Sliding Window Minimum",
+        "url": "https://cses.fi/problemset/task/3221/",
+        "verified": true
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Sliding window extremum (deque)",
+    "short_title": "Sliding window extremum (deque)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2000,
+    "summary": "Variant of sliding window extremum (deque) for recognizing and solving structured cases.",
+    "key_insight": "Each item is pushed and popped once.",
+    "when_not_to_use": "When you need arbitrary range max queries, use a deque or segment tree.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Sliding window extremum (deque)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Sliding window extremum (deque) as a focused rule that replaces guesswork with structure. Variant of sliding window extremum (deque) for recognizing and solving structured cases. Remember this rule while scanning clues: Each item is pushed and popped once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When you need arbitrary range max queries, use a deque or segment tree."
+  },
+  {
+    "id": "ARR.MS.7",
+    "slug": "arr-ms-7",
+    "name": "Collision / merging stack",
+    "parent_id": "ARR.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Collision / merging stack",
+    "signals": [
+      "Collision / merging stack"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "simultaneous destruction"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "735",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "853",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Collision / merging stack",
+    "short_title": "Collision / merging stack",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2001,
+    "summary": "Variant of collision / merging stack for recognizing and solving structured cases.",
+    "key_insight": "Each item is pushed and popped once.",
+    "when_not_to_use": "When you need arbitrary range max queries, use a deque or segment tree.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Collision / merging stack"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Collision / merging stack as a focused rule that replaces guesswork with structure. Variant of collision / merging stack for recognizing and solving structured cases. Remember this rule while scanning clues: Each item is pushed and popped once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When you need arbitrary range max queries, use a deque or segment tree."
+  },
+  {
+    "id": "ARR.MS.8",
+    "slug": "arr-ms-8",
+    "name": "132 pattern and similar",
+    "parent_id": "ARR.MS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "132 pattern and similar",
+    "signals": [
+      "132 pattern and similar"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "scanning direction"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "456",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "132 pattern and similar",
+    "short_title": "132 pattern and similar",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2002,
+    "summary": "Variant of 132 pattern and similar for recognizing and solving structured cases.",
+    "key_insight": "Each item is pushed and popped once.",
+    "when_not_to_use": "When you need arbitrary range max queries, use a deque or segment tree.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "132 pattern and similar"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of 132 pattern and similar as a focused rule that replaces guesswork with structure. Variant of 132 pattern and similar for recognizing and solving structured cases. Remember this rule while scanning clues: Each item is pushed and popped once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When you need arbitrary range max queries, use a deque or segment tree."
+  },
+  {
+    "id": "ARR.ST",
+    "slug": "arr-st",
+    "name": "Stack applications",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Stack applications",
+    "signals": [
+      "Stack applications"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Stack applications",
+    "short_title": "Stack applications",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1800,
+    "summary": "Use last-in-first-out memory for matching, undoing and nesting.",
+    "key_insight": "The newest open thing closes first.",
+    "when_not_to_use": "If items must be served in arrival order, use a queue instead.",
+    "viz": "stack_queue",
+    "explain_md": "Think of Stack applications as a focused rule that replaces guesswork with structure. Use last-in-first-out memory for matching, undoing and nesting. Remember this rule while scanning clues: The newest open thing closes first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If items must be served in arrival order, use a queue instead.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Stack applications"
+    }
+  },
+  {
+    "id": "ARR.ST.1",
+    "slug": "arr-st-1",
+    "name": "Bracket matching",
+    "parent_id": "ARR.ST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Bracket matching",
+    "signals": [
+      "Bracket matching"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "20",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "32",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "678",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1249",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Bracket matching",
+    "short_title": "Bracket matching",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1803,
+    "summary": "Variant of bracket matching for recognizing and solving structured cases.",
+    "key_insight": "The newest open thing closes first.",
+    "when_not_to_use": "If items must be served in arrival order, use a queue instead.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Bracket matching"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Bracket matching as a focused rule that replaces guesswork with structure. Variant of bracket matching for recognizing and solving structured cases. Remember this rule while scanning clues: The newest open thing closes first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If items must be served in arrival order, use a queue instead."
+  },
+  {
+    "id": "ARR.ST.2",
+    "slug": "arr-st-2",
+    "name": "Expression evaluation (RPN, infix)",
+    "parent_id": "ARR.ST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Expression evaluation (RPN, infix)",
+    "signals": [
+      "Expression evaluation (RPN, infix)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "150",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "224",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "227",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Expression evaluation (RPN, infix)",
+    "short_title": "Expression evaluation (RPN, infix)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1804,
+    "summary": "Variant of expression evaluation (rpn, infix) for recognizing and solving structured cases.",
+    "key_insight": "The newest open thing closes first.",
+    "when_not_to_use": "If items must be served in arrival order, use a queue instead.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Expression evaluation (RPN, infix)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Expression evaluation (RPN, infix) as a focused rule that replaces guesswork with structure. Variant of expression evaluation (rpn, infix) for recognizing and solving structured cases. Remember this rule while scanning clues: The newest open thing closes first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If items must be served in arrival order, use a queue instead."
+  },
+  {
+    "id": "ARR.ST.3",
+    "slug": "arr-st-3",
+    "name": "Nested decode / parse",
+    "parent_id": "ARR.ST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Nested decode / parse",
+    "signals": [
+      "Nested decode / parse"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "71",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "394",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "726",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Nested decode / parse",
+    "short_title": "Nested decode / parse",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1805,
+    "summary": "Variant of nested decode / parse for recognizing and solving structured cases.",
+    "key_insight": "The newest open thing closes first.",
+    "when_not_to_use": "If items must be served in arrival order, use a queue instead.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Nested decode / parse"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Nested decode / parse as a focused rule that replaces guesswork with structure. Variant of nested decode / parse for recognizing and solving structured cases. Remember this rule while scanning clues: The newest open thing closes first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If items must be served in arrival order, use a queue instead."
+  },
+  {
+    "id": "ARR.ST.4",
+    "slug": "arr-st-4",
+    "name": "Undo / simulation",
+    "parent_id": "ARR.ST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Undo / simulation",
+    "signals": [
+      "Undo / simulation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "682",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "844",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Undo / simulation",
+    "short_title": "Undo / simulation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1806,
+    "summary": "Variant of undo / simulation for recognizing and solving structured cases.",
+    "key_insight": "The newest open thing closes first.",
+    "when_not_to_use": "If items must be served in arrival order, use a queue instead.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Undo / simulation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Undo / simulation as a focused rule that replaces guesswork with structure. Variant of undo / simulation for recognizing and solving structured cases. Remember this rule while scanning clues: The newest open thing closes first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If items must be served in arrival order, use a queue instead."
+  },
+  {
+    "id": "ARR.ST.5",
+    "slug": "arr-st-5",
+    "name": "Iterative DFS with explicit stack",
+    "parent_id": "ARR.ST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Iterative DFS with explicit stack",
+    "signals": [
+      "Iterative DFS with explicit stack"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "94",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "144",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "145",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "341",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Iterative DFS with explicit stack",
+    "short_title": "Iterative DFS with explicit stack",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1807,
+    "summary": "Variant of iterative dfs with explicit stack for recognizing and solving structured cases.",
+    "key_insight": "The newest open thing closes first.",
+    "when_not_to_use": "If items must be served in arrival order, use a queue instead.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Iterative DFS with explicit stack"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Iterative DFS with explicit stack as a focused rule that replaces guesswork with structure. Variant of iterative dfs with explicit stack for recognizing and solving structured cases. Remember this rule while scanning clues: The newest open thing closes first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If items must be served in arrival order, use a queue instead."
+  },
+  {
+    "id": "ARR.ST.6",
+    "slug": "arr-st-6",
+    "name": "Min/max/frequency stack design",
+    "parent_id": "ARR.ST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Min/max/frequency stack design",
+    "signals": [
+      "Min/max/frequency stack design"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "155",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "716",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "895",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Min/max/frequency stack design",
+    "short_title": "Min/max/frequency stack design",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1808,
+    "summary": "Variant of min/max/frequency stack design for recognizing and solving structured cases.",
+    "key_insight": "The newest open thing closes first.",
+    "when_not_to_use": "If items must be served in arrival order, use a queue instead.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Min/max/frequency stack design"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Min/max/frequency stack design as a focused rule that replaces guesswork with structure. Variant of min/max/frequency stack design for recognizing and solving structured cases. Remember this rule while scanning clues: The newest open thing closes first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If items must be served in arrival order, use a queue instead."
+  },
+  {
+    "id": "ARR.ST.7",
+    "slug": "arr-st-7",
+    "name": "Queue via stacks and reverse",
+    "parent_id": "ARR.ST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Queue via stacks and reverse",
+    "signals": [
+      "Queue via stacks and reverse"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "225",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "232",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Queue via stacks and reverse",
+    "short_title": "Queue via stacks and reverse",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1809,
+    "summary": "Variant of queue via stacks and reverse for recognizing and solving structured cases.",
+    "key_insight": "The newest open thing closes first.",
+    "when_not_to_use": "If items must be served in arrival order, use a queue instead.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Queue via stacks and reverse"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Queue via stacks and reverse as a focused rule that replaces guesswork with structure. Variant of queue via stacks and reverse for recognizing and solving structured cases. Remember this rule while scanning clues: The newest open thing closes first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If items must be served in arrival order, use a queue instead."
+  },
+  {
+    "id": "ARR.ST.8",
+    "slug": "arr-st-8",
+    "name": "Prefix, infix, postfix conversion",
+    "parent_id": "ARR.ST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Prefix, infix, postfix conversion",
+    "signals": [
+      "Prefix, infix, postfix conversion"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Prefix, infix, postfix conversion",
+    "short_title": "Prefix, infix, postfix conversion",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1810,
+    "summary": "Variant of prefix, infix, postfix conversion for recognizing and solving structured cases.",
+    "key_insight": "The newest open thing closes first.",
+    "when_not_to_use": "If items must be served in arrival order, use a queue instead.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Prefix, infix, postfix conversion"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Prefix, infix, postfix conversion as a focused rule that replaces guesswork with structure. Variant of prefix, infix, postfix conversion for recognizing and solving structured cases. Remember this rule while scanning clues: The newest open thing closes first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If items must be served in arrival order, use a queue instead."
+  },
+  {
+    "id": "ARR.QD",
+    "slug": "arr-qd",
+    "name": "Queue and deque",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Queue and deque",
+    "signals": [
+      "Queue and deque"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Queue and deque",
+    "short_title": "Queue and deque",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1900,
+    "summary": "Use a first-in-first-out line, plus a two-ended line for windows.",
+    "key_insight": "Both ends are cheap.",
+    "when_not_to_use": "If you need priority order rather than arrival order, use a heap.",
+    "viz": "stack_queue",
+    "explain_md": "Think of Queue and deque as a focused rule that replaces guesswork with structure. Use a first-in-first-out line, plus a two-ended line for windows. Remember this rule while scanning clues: Both ends are cheap. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If you need priority order rather than arrival order, use a heap.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Queue and deque"
+    }
+  },
+  {
+    "id": "ARR.QD.1",
+    "slug": "arr-qd-1",
+    "name": "circular queue and deque design",
+    "parent_id": "ARR.QD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "circular queue and deque design",
+    "signals": [
+      "circular queue and deque design"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "622",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "641",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "circular queue and deque design",
+    "short_title": "circular queue and deque design",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1911,
+    "summary": "Variant of circular queue and deque design for recognizing and solving structured cases.",
+    "key_insight": "Both ends are cheap.",
+    "when_not_to_use": "If you need priority order rather than arrival order, use a heap.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "circular queue and deque design"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of circular queue and deque design as a focused rule that replaces guesswork with structure. Variant of circular queue and deque design for recognizing and solving structured cases. Remember this rule while scanning clues: Both ends are cheap. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If you need priority order rather than arrival order, use a heap."
+  },
+  {
+    "id": "ARR.QD.2",
+    "slug": "arr-qd-2",
+    "name": "rolling window of recent events",
+    "parent_id": "ARR.QD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "rolling window of recent events",
+    "signals": [
+      "rolling window of recent events"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "346",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "933",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "rolling window of recent events",
+    "short_title": "rolling window of recent events",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1912,
+    "summary": "Variant of rolling window of recent events for recognizing and solving structured cases.",
+    "key_insight": "Both ends are cheap.",
+    "when_not_to_use": "If you need priority order rather than arrival order, use a heap.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "rolling window of recent events"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of rolling window of recent events as a focused rule that replaces guesswork with structure. Variant of rolling window of recent events for recognizing and solving structured cases. Remember this rule while scanning clues: Both ends are cheap. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If you need priority order rather than arrival order, use a heap."
+  },
+  {
+    "id": "ARR.QD.3",
+    "slug": "arr-qd-3",
+    "name": "Josephus-style elimination",
+    "parent_id": "ARR.QD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Josephus-style elimination",
+    "signals": [
+      "Josephus-style elimination"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1823",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Josephus-style elimination",
+    "short_title": "Josephus-style elimination",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1913,
+    "summary": "Variant of josephus-style elimination for recognizing and solving structured cases.",
+    "key_insight": "Both ends are cheap.",
+    "when_not_to_use": "If you need priority order rather than arrival order, use a heap.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "Josephus-style elimination"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Josephus-style elimination as a focused rule that replaces guesswork with structure. Variant of josephus-style elimination for recognizing and solving structured cases. Remember this rule while scanning clues: Both ends are cheap. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If you need priority order rather than arrival order, use a heap."
+  },
+  {
+    "id": "ARR.QD.4",
+    "slug": "arr-qd-4",
+    "name": "queue simulation",
+    "parent_id": "ARR.QD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "queue simulation",
+    "signals": [
+      "queue simulation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "621",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "queue simulation",
+    "short_title": "queue simulation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1914,
+    "summary": "Variant of queue simulation for recognizing and solving structured cases.",
+    "key_insight": "Both ends are cheap.",
+    "when_not_to_use": "If you need priority order rather than arrival order, use a heap.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "queue simulation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of queue simulation as a focused rule that replaces guesswork with structure. Variant of queue simulation for recognizing and solving structured cases. Remember this rule while scanning clues: Both ends are cheap. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If you need priority order rather than arrival order, use a heap."
+  },
+  {
+    "id": "ARR.MX",
+    "slug": "arr-mx",
+    "name": "Matrix techniques",
+    "parent_id": "ARR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Matrix techniques",
+    "signals": [
+      "Matrix techniques"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Matrix techniques",
+    "short_title": "Matrix techniques",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 800,
+    "summary": "Walk or transform a grid by rows, columns, layers or diagonals.",
+    "key_insight": "Move with direction vectors and boundaries.",
+    "when_not_to_use": "When shortest path or connected components appear, switch to BFS or DFS.",
+    "viz": "grid",
+    "explain_md": "Think of Matrix techniques as a focused rule that replaces guesswork with structure. Walk or transform a grid by rows, columns, layers or diagonals. Remember this rule while scanning clues: Move with direction vectors and boundaries. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When shortest path or connected components appear, switch to BFS or DFS.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Matrix techniques"
+    }
+  },
+  {
+    "id": "ARR.MX.1",
+    "slug": "arr-mx-1",
+    "name": "Traversals (spiral, diagonal, zigzag)",
+    "parent_id": "ARR.MX",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Traversals (spiral, diagonal, zigzag)",
+    "signals": [
+      "Traversals (spiral, diagonal, zigzag)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "54",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "59",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "498",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Traversals (spiral, diagonal, zigzag)",
+    "short_title": "Traversals (spiral, diagonal, zigzag)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 815,
+    "summary": "Variant of traversals (spiral, diagonal, zigzag) for recognizing and solving structured cases.",
+    "key_insight": "Move with direction vectors and boundaries.",
+    "when_not_to_use": "When shortest path or connected components appear, switch to BFS or DFS.",
+    "viz": "grid",
+    "example_input": {
+      "note": "Traversals (spiral, diagonal, zigzag)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Traversals (spiral, diagonal, zigzag) as a focused rule that replaces guesswork with structure. Variant of traversals (spiral, diagonal, zigzag) for recognizing and solving structured cases. Remember this rule while scanning clues: Move with direction vectors and boundaries. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When shortest path or connected components appear, switch to BFS or DFS."
+  },
+  {
+    "id": "ARR.MX.2",
+    "slug": "arr-mx-2",
+    "name": "In-place transforms (rotate, zero rows, state encoding)",
+    "parent_id": "ARR.MX",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "In-place transforms (rotate, zero rows, state encoding)",
+    "signals": [
+      "In-place transforms (rotate, zero rows, state encoding)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "48",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "73",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "289",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "In-place transforms (rotate, zero rows, state encoding)",
+    "short_title": "In-place transforms (rotate, zero rows, state encoding)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 816,
+    "summary": "Variant of in-place transforms (rotate, zero rows, state encoding) for recognizing and solving structured cases.",
+    "key_insight": "Move with direction vectors and boundaries.",
+    "when_not_to_use": "When shortest path or connected components appear, switch to BFS or DFS.",
+    "viz": "grid",
+    "example_input": {
+      "note": "In-place transforms (rotate, zero rows, state encoding)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of In-place transforms (rotate, zero rows, state encoding) as a focused rule that replaces guesswork with structure. Variant of in-place transforms (rotate, zero rows, state encoding) for recognizing and solving structured cases. Remember this rule while scanning clues: Move with direction vectors and boundaries. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When shortest path or connected components appear, switch to BFS or DFS."
+  },
+  {
+    "id": "ARR.MX.3",
+    "slug": "arr-mx-3",
+    "name": "Search in sorted matrix",
+    "parent_id": "ARR.MX",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Search in sorted matrix",
+    "signals": [
+      "Search in sorted matrix"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "74",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "240",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "378",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Search in sorted matrix",
+    "short_title": "Search in sorted matrix",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 817,
+    "summary": "Variant of search in sorted matrix for recognizing and solving structured cases.",
+    "key_insight": "Move with direction vectors and boundaries.",
+    "when_not_to_use": "When shortest path or connected components appear, switch to BFS or DFS.",
+    "viz": "grid",
+    "example_input": {
+      "note": "Search in sorted matrix"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Search in sorted matrix as a focused rule that replaces guesswork with structure. Variant of search in sorted matrix for recognizing and solving structured cases. Remember this rule while scanning clues: Move with direction vectors and boundaries. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When shortest path or connected components appear, switch to BFS or DFS."
+  },
+  {
+    "id": "ARR.MX.4",
+    "slug": "arr-mx-4",
+    "name": "Layer / boundary peeling",
+    "parent_id": "ARR.MX",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Layer / boundary peeling",
+    "signals": [
+      "Layer / boundary peeling"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1861",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1914",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Layer / boundary peeling",
+    "short_title": "Layer / boundary peeling",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 818,
+    "summary": "Variant of layer / boundary peeling for recognizing and solving structured cases.",
+    "key_insight": "Move with direction vectors and boundaries.",
+    "when_not_to_use": "When shortest path or connected components appear, switch to BFS or DFS.",
+    "viz": "grid",
+    "example_input": {
+      "note": "Layer / boundary peeling"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Layer / boundary peeling as a focused rule that replaces guesswork with structure. Variant of layer / boundary peeling for recognizing and solving structured cases. Remember this rule while scanning clues: Move with direction vectors and boundaries. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When shortest path or connected components appear, switch to BFS or DFS."
+  },
+  {
+    "id": "ARR.MX.5",
+    "slug": "arr-mx-5",
+    "name": "Matrix as graph (islands, flood fill)",
+    "parent_id": "ARR.MX",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Matrix as graph (islands, flood fill)",
+    "signals": [
+      "Matrix as graph (islands, flood fill)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Matrix as graph (islands, flood fill)",
+    "short_title": "Matrix as graph (islands, flood fill)",
+    "see_also": [
+      "GRA.DF.1",
+      "GRA.BF.2"
+    ],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 819,
+    "summary": "Variant of matrix as graph (islands, flood fill) for recognizing and solving structured cases.",
+    "key_insight": "Move with direction vectors and boundaries.",
+    "when_not_to_use": "When shortest path or connected components appear, switch to BFS or DFS.",
+    "viz": "grid",
+    "example_input": {
+      "note": "Matrix as graph (islands, flood fill)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Matrix as graph (islands, flood fill) as a focused rule that replaces guesswork with structure. Variant of matrix as graph (islands, flood fill) for recognizing and solving structured cases. Remember this rule while scanning clues: Move with direction vectors and boundaries. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When shortest path or connected components appear, switch to BFS or DFS."
+  },
+  {
+    "id": "ARR.MX.6",
+    "slug": "arr-mx-6",
+    "name": "Matrix DP",
+    "parent_id": "ARR.MX",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Matrix DP",
+    "signals": [
+      "Matrix DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Matrix DP",
+    "short_title": "Matrix DP",
+    "see_also": [
+      "DP.GD"
+    ],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 820,
+    "summary": "Variant of matrix dp for recognizing and solving structured cases.",
+    "key_insight": "Move with direction vectors and boundaries.",
+    "when_not_to_use": "When shortest path or connected components appear, switch to BFS or DFS.",
+    "viz": "grid",
+    "example_input": {
+      "note": "Matrix DP"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Matrix DP as a focused rule that replaces guesswork with structure. Variant of matrix dp for recognizing and solving structured cases. Remember this rule while scanning clues: Move with direction vectors and boundaries. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: When shortest path or connected components appear, switch to BFS or DFS."
+  }
+]

@@ -1,0 +1,1979 @@
+{
+  "signals": [
+    {
+      "text": "\"contiguous subarray/substring\", \"longest\", \"shortest\", \"at most K\"",
+      "nodes": [
+        "ARR.SW",
+        "ARR.PS.2",
+        "ARR.KD"
+      ]
+    },
+    {
+      "text": "\"subarray sum equals K\" with negatives",
+      "nodes": [
+        "ARR.PS.2"
+      ]
+    },
+    {
+      "text": "\"sorted array\", \"pair/triplet with sum\"",
+      "nodes": [
+        "ARR.TP",
+        "SRC.BS"
+      ]
+    },
+    {
+      "text": "\"minimum possible maximum\", \"maximum possible minimum\", \"smallest x such that feasible\"",
+      "nodes": [
+        "SRC.BS.6",
+        "SRC.BS.8"
+      ]
+    },
+    {
+      "text": "\"k-th smallest/largest\", \"top K\", \"stream median\"",
+      "nodes": [
+        "DS.HP",
+        "ARR.SO.5",
+        "SRC.BS.8"
+      ]
+    },
+    {
+      "text": "\"intervals\", \"meetings\", \"overlap\", \"merge\"",
+      "nodes": [
+        "SRC.IV",
+        "SRC.GR.1",
+        "SRC.GR.2"
+      ]
+    },
+    {
+      "text": "\"minimum number of ... to cover/hit all\"",
+      "nodes": [
+        "SRC.GR.2",
+        "SRC.GR.3",
+        "SRC.IV.7"
+      ]
+    },
+    {
+      "text": "\"number of ways\"",
+      "nodes": [
+        "DP.CN",
+        "DP.KN",
+        "MAT.CB"
+      ]
+    },
+    {
+      "text": "\"minimum cost\", \"maximum profit\" with choices over a sequence",
+      "nodes": [
+        "DP"
+      ]
+    },
+    {
+      "text": "\"all possible\", \"generate all\", small n",
+      "nodes": [
+        "SRC.BT",
+        "SRC.BF.2"
+      ]
+    },
+    {
+      "text": "\"next greater/smaller\", \"span\", \"histogram\"",
+      "nodes": [
+        "ARR.MS"
+      ]
+    },
+    {
+      "text": "\"valid parentheses\", \"nested\", \"evaluate expression\"",
+      "nodes": [
+        "ARR.ST"
+      ]
+    },
+    {
+      "text": "\"cycle in linked list\", \"middle node\"",
+      "nodes": [
+        "ARR.FS"
+      ]
+    },
+    {
+      "text": "\"shortest path\" unweighted",
+      "nodes": [
+        "GRA.BF"
+      ]
+    },
+    {
+      "text": "\"shortest path\" weighted, non-negative",
+      "nodes": [
+        "GRA.SP.1"
+      ]
+    },
+    {
+      "text": "\"shortest path\" with negative edges",
+      "nodes": [
+        "GRA.SP.3"
+      ]
+    },
+    {
+      "text": "\"all pairs shortest\" with n <= 400",
+      "nodes": [
+        "GRA.SP.4"
+      ]
+    },
+    {
+      "text": "\"order\", \"prerequisites\", \"dependencies\"",
+      "nodes": [
+        "GRA.TS"
+      ]
+    },
+    {
+      "text": "\"connected\", \"groups\", \"merge accounts\"",
+      "nodes": [
+        "DS.UF",
+        "GRA.DF"
+      ]
+    },
+    {
+      "text": "\"minimum cost to connect all\"",
+      "nodes": [
+        "GRA.MS"
+      ]
+    },
+    {
+      "text": "\"bipartite\", \"two groups\"",
+      "nodes": [
+        "GRA.BP"
+      ]
+    },
+    {
+      "text": "\"bridge\", \"critical connection\"",
+      "nodes": [
+        "GRA.CN"
+      ]
+    },
+    {
+      "text": "\"words with common prefix\", \"autocomplete\"",
+      "nodes": [
+        "DS.TRIE"
+      ]
+    },
+    {
+      "text": "\"range sum query with updates\"",
+      "nodes": [
+        "QRY.SG",
+        "QRY.BT"
+      ]
+    },
+    {
+      "text": "\"count inversions / smaller after self\"",
+      "nodes": [
+        "QRY.BT",
+        "SRC.DC.1"
+      ]
+    },
+    {
+      "text": "\"palindrome\"",
+      "nodes": [
+        "STR.PL",
+        "DP.IN.3",
+        "ARR.TP.7"
+      ]
+    },
+    {
+      "text": "\"pattern in text\", \"borders\", \"period\"",
+      "nodes": [
+        "STR.MT"
+      ]
+    },
+    {
+      "text": "\"XOR\", \"single number\", \"bitwise\"",
+      "nodes": [
+        "MAT.BT"
+      ]
+    },
+    {
+      "text": "\"n <= 20\", \"visit all\", \"assign to people\"",
+      "nodes": [
+        "DP.BM"
+      ]
+    },
+    {
+      "text": "\"game\", \"optimal play\", \"winner\"",
+      "nodes": [
+        "DP.GM",
+        "MAT.GT"
+      ]
+    },
+    {
+      "text": "\"modulo 1e9+7\"",
+      "nodes": [
+        "DP.CN",
+        "MAT.CB"
+      ]
+    },
+    {
+      "text": "\"circular array\"",
+      "nodes": [
+        "ARR.SW.8",
+        "DP.CT"
+      ]
+    },
+    {
+      "text": "\"in place, O(1) space, values 1..n\"",
+      "nodes": [
+        "ARR.CS"
+      ]
+    },
+    {
+      "text": "\"design a data structure\"",
+      "nodes": [
+        "DS.SD",
+        "DS.HS"
+      ]
+    },
+    {
+      "text": "\"grid\", \"islands\", \"flood\", \"rotting\"",
+      "nodes": [
+        "GRA.DF",
+        "GRA.BF"
+      ]
+    },
+    {
+      "text": "\"tree path / ancestor / subtree\"",
+      "nodes": [
+        "DS.TR",
+        "DP.TR",
+        "GRA.TA"
+      ]
+    },
+    {
+      "text": "\"random\", \"sample\", \"shuffle\"",
+      "nodes": [
+        "MAT.PR"
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "source": "leetcode",
+      "label": "array",
+      "nodes": [
+        "ARR.AH",
+        "ARR.TP",
+        "ARR.PS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "string",
+      "nodes": [
+        "STR"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "hash-table",
+      "nodes": [
+        "ARR.AH",
+        "DS.HS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "dynamic-programming",
+      "nodes": [
+        "DP"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "math",
+      "nodes": [
+        "MAT.NT",
+        "MAT.IN",
+        "MAT.CN"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "sorting",
+      "nodes": [
+        "ARR.SO"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "greedy",
+      "nodes": [
+        "SRC.GR"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "depth-first-search",
+      "nodes": [
+        "GRA.DF",
+        "DS.TR.1"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "binary-search",
+      "nodes": [
+        "SRC.BS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "database",
+      "nodes": [
+        "TRK.SQ"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "matrix",
+      "nodes": [
+        "ARR.MX"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "tree",
+      "nodes": [
+        "DS.TR"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "breadth-first-search",
+      "nodes": [
+        "GRA.BF",
+        "DS.TR.2"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "bit-manipulation",
+      "nodes": [
+        "MAT.BT"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "two-pointers",
+      "nodes": [
+        "ARR.TP",
+        "ARR.FS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "binary-tree",
+      "nodes": [
+        "DS.TR"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "heap-priority-queue",
+      "nodes": [
+        "DS.HP"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "stack",
+      "nodes": [
+        "ARR.ST",
+        "ARR.MS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "prefix-sum",
+      "nodes": [
+        "ARR.PS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "simulation",
+      "nodes": [
+        "FND.SIM"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "counting",
+      "nodes": [
+        "ARR.AH.1",
+        "ARR.SO.3"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "sliding-window",
+      "nodes": [
+        "ARR.SW"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "design",
+      "nodes": [
+        "DS.SD",
+        "DS.HS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "backtracking",
+      "nodes": [
+        "SRC.BT"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "enumeration",
+      "nodes": [
+        "SRC.BF.3"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "linked-list",
+      "nodes": [
+        "DS.LL",
+        "ARR.FS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "union-find",
+      "nodes": [
+        "DS.UF"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "ordered-set",
+      "nodes": [
+        "DS.OR"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "monotonic-stack",
+      "nodes": [
+        "ARR.MS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "number-theory",
+      "nodes": [
+        "MAT.NT"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "trie",
+      "nodes": [
+        "DS.TRIE"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "segment-tree",
+      "nodes": [
+        "QRY.SG"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "recursion",
+      "nodes": [
+        "SRC.BT",
+        "SRC.DC",
+        "DP.TD"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "divide-and-conquer",
+      "nodes": [
+        "SRC.DC"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "queue",
+      "nodes": [
+        "ARR.QD"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "combinatorics",
+      "nodes": [
+        "MAT.CB"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "binary-search-tree",
+      "nodes": [
+        "DS.BST"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "bitmask",
+      "nodes": [
+        "DP.BM",
+        "SRC.BF.2"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "memoization",
+      "nodes": [
+        "DP.TD"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "geometry",
+      "nodes": [
+        "MAT.GE"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "binary-indexed-tree",
+      "nodes": [
+        "QRY.BT"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "hash-function",
+      "nodes": [
+        "DS.HS.8",
+        "STR.HS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "topological-sort",
+      "nodes": [
+        "GRA.TS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "string-matching",
+      "nodes": [
+        "STR.MT"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "shortest-path",
+      "nodes": [
+        "GRA.SP"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "rolling-hash",
+      "nodes": [
+        "STR.HS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "game-theory",
+      "nodes": [
+        "MAT.GT",
+        "DP.GM"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "data-stream",
+      "nodes": [
+        "DS.SD.6"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "interactive",
+      "nodes": [
+        "TRK.IN"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "monotonic-queue",
+      "nodes": [
+        "ARR.MS.6",
+        "ARR.SW.6"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "brainteaser",
+      "nodes": [
+        "SRC.BF.8"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "doubly-linked-list",
+      "nodes": [
+        "DS.LL.10"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "merge-sort",
+      "nodes": [
+        "SRC.DC.1",
+        "ARR.SO.4"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "randomized",
+      "nodes": [
+        "SRC.BF.4",
+        "MAT.PR"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "quickselect",
+      "nodes": [
+        "ARR.SO.5"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "counting-sort",
+      "nodes": [
+        "ARR.SO.3"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "iterator",
+      "nodes": [
+        "DS.SD.1"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "probability-and-statistics",
+      "nodes": [
+        "MAT.PR",
+        "DP.PB"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "concurrency",
+      "nodes": [
+        "TRK.CC"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "bucket-sort",
+      "nodes": [
+        "ARR.SO.3"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "suffix-array",
+      "nodes": [
+        "STR.SF"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "line-sweep",
+      "nodes": [
+        "QRY.LS",
+        "SRC.IV.5"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "minimum-spanning-tree",
+      "nodes": [
+        "GRA.MS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "shell",
+      "nodes": [
+        "TRK.SH"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "reservoir-sampling",
+      "nodes": [
+        "MAT.PR.2"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "strongly-connected-component",
+      "nodes": [
+        "GRA.CN.4"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "eulerian-circuit",
+      "nodes": [
+        "GRA.EU"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "radix-sort",
+      "nodes": [
+        "ARR.SO.3"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "rejection-sampling",
+      "nodes": [
+        "MAT.PR.3"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "biconnected-component",
+      "nodes": [
+        "GRA.CN.3"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "2-sat",
+      "nodes": [
+        "GRA.CN.6"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "binary search",
+      "nodes": [
+        "SRC.BS"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "bitmasks",
+      "nodes": [
+        "MAT.BT",
+        "DP.BM"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "brute force",
+      "nodes": [
+        "FND.BF",
+        "SRC.BF"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "chinese remainder theorem",
+      "nodes": [
+        "MAT.NT.4"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "combinatorics",
+      "nodes": [
+        "MAT.CB"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "communication",
+      "nodes": [
+        "TRK.IN"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "constructive algorithms",
+      "nodes": [
+        "SRC.BF.7",
+        "MAT.CN"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "data structures",
+      "nodes": [
+        "DS",
+        "QRY"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "dfs and similar",
+      "nodes": [
+        "GRA.DF"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "divide and conquer",
+      "nodes": [
+        "SRC.DC",
+        "QRY.CD"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "dp",
+      "nodes": [
+        "DP"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "dsu",
+      "nodes": [
+        "DS.UF"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "expression parsing",
+      "nodes": [
+        "MAT.EX"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "fft",
+      "nodes": [
+        "MAT.NM.4",
+        "SRC.DC.7"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "flows",
+      "nodes": [
+        "GRA.FL"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "games",
+      "nodes": [
+        "MAT.GT",
+        "DP.GM"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "geometry",
+      "nodes": [
+        "MAT.GE"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "graph matchings",
+      "nodes": [
+        "GRA.FL.3"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "graphs",
+      "nodes": [
+        "GRA"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "greedy",
+      "nodes": [
+        "SRC.GR"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "hashing",
+      "nodes": [
+        "STR.HS",
+        "DS.HS"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "implementation",
+      "nodes": [
+        "FND.SIM"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "interactive",
+      "nodes": [
+        "TRK.IN"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "math",
+      "nodes": [
+        "MAT"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "matrices",
+      "nodes": [
+        "MAT.NM"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "meet-in-the-middle",
+      "nodes": [
+        "SRC.BF.1"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "number theory",
+      "nodes": [
+        "MAT.NT"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "probabilities",
+      "nodes": [
+        "MAT.PR",
+        "DP.PB"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "schedules",
+      "nodes": [
+        "MAT.SC",
+        "SRC.GR.10"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "shortest paths",
+      "nodes": [
+        "GRA.SP"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "sortings",
+      "nodes": [
+        "ARR.SO"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "string suffix structures",
+      "nodes": [
+        "STR.SF"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "strings",
+      "nodes": [
+        "STR"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "ternary search",
+      "nodes": [
+        "SRC.TS"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "trees",
+      "nodes": [
+        "DS.TR",
+        "GRA.TA",
+        "DP.TR"
+      ]
+    },
+    {
+      "source": "codeforces",
+      "label": "two pointers",
+      "nodes": [
+        "ARR.TP",
+        "ARR.SW"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Introductory Problems",
+      "nodes": [
+        "FND.SIM",
+        "SRC.BF",
+        "MAT.CN",
+        "MAT.BT",
+        "SRC.BT"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Sorting and Searching",
+      "nodes": [
+        "ARR.SO",
+        "SRC.BS",
+        "SRC.GR",
+        "ARR.TP",
+        "DS.HP",
+        "ARR.PS"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Dynamic Programming",
+      "nodes": [
+        "DP"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Graph Algorithms",
+      "nodes": [
+        "GRA"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Range Queries",
+      "nodes": [
+        "QRY.RQ",
+        "QRY.SG",
+        "QRY.BT",
+        "ARR.PS"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Tree Algorithms",
+      "nodes": [
+        "DS.TR",
+        "GRA.TA",
+        "DP.TR",
+        "QRY.BL"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Mathematics",
+      "nodes": [
+        "MAT.NT",
+        "MAT.CB",
+        "MAT.NM",
+        "MAT.GT"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "String Algorithms",
+      "nodes": [
+        "STR"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Geometry",
+      "nodes": [
+        "MAT.GE"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Advanced Techniques",
+      "nodes": [
+        "QRY",
+        "SRC.BF.1",
+        "DP.OP",
+        "ARR.SW"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Sliding Window Problems",
+      "nodes": [
+        "ARR.SW",
+        "ARR.MS.6",
+        "DS.HP.3"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Algebra: Fundamentals (binary exponentiation, Euclid, extended Euclid, Diophantine, Fibonacci)",
+      "nodes": [
+        "MAT.NT.1",
+        "MAT.NT.4",
+        "MAT.NT.7"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Algebra: Prime numbers (sieves, primality tests, factorization)",
+      "nodes": [
+        "MAT.NT.2",
+        "MAT.NT.3"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Algebra: Number-theoretic functions, Modular arithmetic, Number systems",
+      "nodes": [
+        "MAT.NT.4",
+        "MAT.NT.5",
+        "MAT.NT.6",
+        "MAT.BT.6"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Algebra: Miscellaneous (bit manipulation, submasks, big integers, FFT, polynomials, continued fractions)",
+      "nodes": [
+        "MAT.BT",
+        "MAT.NM"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Data Structures: Fundamentals (min stack/queue, sparse table)",
+      "nodes": [
+        "ARR.ST.6",
+        "QRY.RQ.2"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Data Structures: Trees (DSU, Fenwick, sqrt decomposition, segment tree, treap, sqrt tree, randomized heap)",
+      "nodes": [
+        "DS.UF",
+        "QRY.BT",
+        "QRY.SQ",
+        "QRY.SG",
+        "DS.BST.8",
+        "QRY.RQ.4"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Data Structures: Advanced (deleting in O(T(n) log n))",
+      "nodes": [
+        "QRY.HD"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Dynamic Programming (intro, knapsack, LIS, D&C DP, Knuth, broken profile, largest zero submatrix)",
+      "nodes": [
+        "DP",
+        "DP.OP",
+        "DP.BM.5"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "String Processing (hashing, Rabin-Karp, prefix function, Z, suffix array, Aho-Corasick, suffix tree, suffix automaton, Lyndon, expression parsing, Manacher, repetitions)",
+      "nodes": [
+        "STR",
+        "MAT.EX"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Linear Algebra (Gauss, determinants, rank)",
+      "nodes": [
+        "MAT.NM.1"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Combinatorics (binomials, Catalan, inclusion-exclusion, Burnside, stars and bars, generating combinations, bishops, bracket sequences, labeled graphs)",
+      "nodes": [
+        "MAT.CB"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Numerical Methods (binary search, ternary search, Newton, simulated annealing, Simpson)",
+      "nodes": [
+        "SRC.BS.9",
+        "SRC.TS",
+        "MAT.NM",
+        "SRC.BF.5"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Geometry (elementary operations, polygons, convex hull, sweep line, planar graphs, miscellaneous)",
+      "nodes": [
+        "MAT.GE",
+        "QRY.LS"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Graphs (traversal, components/bridges/SCC, shortest paths, MST, cycles, LCA, flows, matchings, topological sort, connectivity, 2-SAT, HLD, centroid)",
+      "nodes": [
+        "GRA"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Miscellaneous: Sequences (RMQ, max-sum segment, k-th order statistic, MEX)",
+      "nodes": [
+        "QRY.RQ",
+        "ARR.KD",
+        "ARR.SO.5"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Miscellaneous: Game theory (games on graphs, Sprague-Grundy)",
+      "nodes": [
+        "MAT.GT",
+        "GRA.GM"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Miscellaneous: Schedules",
+      "nodes": [
+        "MAT.SC",
+        "SRC.GR.10"
+      ]
+    },
+    {
+      "source": "cp_algorithms",
+      "label": "Miscellaneous: Tortoise and hare, Josephus, 15 puzzle, Stern-Brocot",
+      "nodes": [
+        "ARR.FS",
+        "ARR.QD.3",
+        "SRC.BF.6",
+        "MAT.NT"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Arrays and Hashing",
+      "nodes": [
+        "ARR.AH",
+        "ARR.PS",
+        "ARR.SO"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Two Pointers",
+      "nodes": [
+        "ARR.TP"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Sliding Window",
+      "nodes": [
+        "ARR.SW"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Stack",
+      "nodes": [
+        "ARR.ST",
+        "ARR.MS"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Binary Search",
+      "nodes": [
+        "SRC.BS"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Linked List",
+      "nodes": [
+        "DS.LL",
+        "ARR.FS"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Trees",
+      "nodes": [
+        "DS.TR",
+        "DS.BST"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Tries",
+      "nodes": [
+        "DS.TRIE"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Heap / Priority Queue",
+      "nodes": [
+        "DS.HP"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Backtracking",
+      "nodes": [
+        "SRC.BT"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Graphs",
+      "nodes": [
+        "GRA.RP",
+        "GRA.BF",
+        "GRA.DF",
+        "GRA.TS",
+        "DS.UF"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Advanced Graphs",
+      "nodes": [
+        "GRA.SP",
+        "GRA.MS",
+        "GRA.EU"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "1-D DP",
+      "nodes": [
+        "DP.LN",
+        "DP.KN",
+        "DP.LS"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "2-D DP",
+      "nodes": [
+        "DP.GD",
+        "DP.SQ",
+        "DP.IN",
+        "DP.ST"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Greedy",
+      "nodes": [
+        "SRC.GR"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Intervals",
+      "nodes": [
+        "SRC.IV"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Math and Geometry",
+      "nodes": [
+        "MAT.NT",
+        "MAT.GE",
+        "MAT.IN",
+        "ARR.MX"
+      ]
+    },
+    {
+      "source": "neetcode",
+      "label": "Bit Manipulation",
+      "nodes": [
+        "MAT.BT"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "1",
+      "nodes": [
+        "FND",
+        "ARR.AH"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "2",
+      "nodes": [
+        "ARR.SO.7"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "3",
+      "nodes": [
+        "ARR"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "4",
+      "nodes": [
+        "SRC.BS"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "5",
+      "nodes": [
+        "STR.BS",
+        "STR.AN",
+        "STR.PL"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "6",
+      "nodes": [
+        "DS.LL"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "7",
+      "nodes": [
+        "SRC.BT"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "8",
+      "nodes": [
+        "MAT.BT",
+        "MAT.NT"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "9",
+      "nodes": [
+        "ARR.ST",
+        "ARR.MS",
+        "ARR.QD"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "10",
+      "nodes": [
+        "ARR.SW",
+        "ARR.TP"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "11",
+      "nodes": [
+        "DS.HP"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "12",
+      "nodes": [
+        "SRC.GR",
+        "SRC.IV"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "13",
+      "nodes": [
+        "DS.TR"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "14",
+      "nodes": [
+        "DS.BST"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "15",
+      "nodes": [
+        "GRA",
+        "DS.UF"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "16",
+      "nodes": [
+        "DP"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "17",
+      "nodes": [
+        "DS.TRIE"
+      ]
+    },
+    {
+      "source": "striver",
+      "label": "18",
+      "nodes": [
+        "STR.MT",
+        "STR.HS",
+        "STR.SF"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Two Pointers",
+      "nodes": [
+        "ARR.TP"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Sliding Window",
+      "nodes": [
+        "ARR.SW"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Fast and Slow Pointers",
+      "nodes": [
+        "ARR.FS"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Merge Intervals",
+      "nodes": [
+        "SRC.IV"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Cyclic Sort",
+      "nodes": [
+        "ARR.CS"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "In-place Reversal of a Linked List",
+      "nodes": [
+        "DS.LL.1"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Tree BFS",
+      "nodes": [
+        "DS.TR.2",
+        "GRA.BF"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Tree DFS",
+      "nodes": [
+        "DS.TR",
+        "GRA.DF"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Island (Matrix Traversal)",
+      "nodes": [
+        "GRA.DF.1",
+        "ARR.MX.5"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Two Heaps",
+      "nodes": [
+        "DS.HP.3"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Subsets",
+      "nodes": [
+        "SRC.BT.1"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Modified Binary Search",
+      "nodes": [
+        "SRC.BS.3",
+        "SRC.BS.4"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Bitwise XOR",
+      "nodes": [
+        "MAT.BT.2"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Top K Elements",
+      "nodes": [
+        "DS.HP.1"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "K-way Merge",
+      "nodes": [
+        "DS.HP.2"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "0/1 Knapsack",
+      "nodes": [
+        "DP.KN"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Topological Sort",
+      "nodes": [
+        "GRA.TS"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Backtracking",
+      "nodes": [
+        "SRC.BT"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Monotonic Stack",
+      "nodes": [
+        "ARR.MS"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Multi-threaded",
+      "nodes": [
+        "TRK.CC"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Greedy",
+      "nodes": [
+        "SRC.GR"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Union Find",
+      "nodes": [
+        "DS.UF"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Trie",
+      "nodes": [
+        "DS.TRIE"
+      ]
+    },
+    {
+      "source": "interview",
+      "label": "Dynamic Programming (various)",
+      "nodes": [
+        "DP"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "graph",
+      "nodes": [
+        "GRA"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "graph-theory",
+      "nodes": [
+        "GRA"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "javascript",
+      "nodes": [
+        "TRK.JS"
+      ]
+    },
+    {
+      "source": "leetcode",
+      "label": "pandas",
+      "nodes": [
+        "TRK.PD"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Interactive Problems",
+      "nodes": [
+        "TRK.IN"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Bitwise Operations",
+      "nodes": [
+        "MAT.BT"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Construction Problems",
+      "nodes": [
+        "SRC.BF.7",
+        "MAT.CN"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Advanced Graph Problems",
+      "nodes": [
+        "GRA"
+      ]
+    },
+    {
+      "source": "cses",
+      "label": "Counting Problems",
+      "nodes": [
+        "MAT.CB",
+        "DP.CN"
+      ]
+    }
+  ],
+  "confusable_pairs": [
+    {
+      "pair": "Sliding window vs prefix sum + hashmap",
+      "discriminator": "Window needs monotone validity (usually non-negative values). Negatives or \"exactly K sum\" with negatives means prefix + hash",
+      "nodes": [
+        "ARR.SW",
+        "ARR.PS.2"
+      ]
+    },
+    {
+      "pair": "Sliding window vs two pointers (opposite ends)",
+      "discriminator": "Window: contiguous segment moves. Opposite ends: pointers move inward over a sorted array",
+      "nodes": [
+        "ARR.SW",
+        "ARR.TP.1"
+      ]
+    },
+    {
+      "pair": "Greedy vs DP",
+      "discriminator": "Greedy has a provable never-worse choice; if a tiny counterexample exists (coin change), use DP",
+      "nodes": [
+        "SRC.GR",
+        "DP"
+      ]
+    },
+    {
+      "pair": "DP vs backtracking",
+      "discriminator": "If subproblems repeat and a small state captures them, DP. If you must output all solutions, backtracking",
+      "nodes": [
+        "DP",
+        "SRC.BT"
+      ]
+    },
+    {
+      "pair": "BFS vs Dijkstra",
+      "discriminator": "Unweighted or equal weights: BFS. Non-negative varying weights: Dijkstra. Weights 0/1: 0-1 BFS",
+      "nodes": [
+        "GRA.BF",
+        "GRA.SP.1"
+      ]
+    },
+    {
+      "pair": "Dijkstra vs Bellman-Ford",
+      "discriminator": "Negative edges or negative cycles: Bellman-Ford",
+      "nodes": [
+        "GRA.SP.1",
+        "GRA.SP.3"
+      ]
+    },
+    {
+      "pair": "DFS vs BFS",
+      "discriminator": "Shortest in edges needs BFS. Existence, components, cycles, topological order: DFS",
+      "nodes": [
+        "GRA.DF",
+        "GRA.BF"
+      ]
+    },
+    {
+      "pair": "Union-Find vs DFS",
+      "discriminator": "Offline/incremental connectivity: DSU. One-time traversal or path info: DFS",
+      "nodes": [
+        "DS.UF",
+        "GRA.DF"
+      ]
+    },
+    {
+      "pair": "Binary search on array vs on answer",
+      "discriminator": "Array: search the data. Answer: predicate feasible(x) is monotone",
+      "nodes": [
+        "SRC.BS.1",
+        "SRC.BS.6"
+      ]
+    },
+    {
+      "pair": "Heap vs sorting",
+      "discriminator": "One-time ordering: sort. Repeated insert/extract or streaming: heap",
+      "nodes": [
+        "DS.HP",
+        "ARR.SO"
+      ]
+    },
+    {
+      "pair": "Stack vs monotonic stack",
+      "discriminator": "Plain stack: matching/undo. Monotonic: next greater/smaller, spans",
+      "nodes": [
+        "ARR.ST",
+        "ARR.MS"
+      ]
+    },
+    {
+      "pair": "Segment tree vs BIT vs sparse table",
+      "discriminator": "Static + idempotent: sparse table. Prefix-decomposable updates: BIT. General ranges/lazy: segment tree",
+      "nodes": [
+        "QRY.SG",
+        "QRY.BT",
+        "QRY.RQ.2"
+      ]
+    },
+    {
+      "pair": "Trie vs hash set of prefixes",
+      "discriminator": "Many prefix queries and ordered traversal: trie. Exact membership: hash set",
+      "nodes": [
+        "DS.TRIE",
+        "ARR.AH.2"
+      ]
+    },
+    {
+      "pair": "Kadane vs prefix-min",
+      "discriminator": "Max subarray sum: Kadane. Subarray sum constraint with bounds: prefix + ordered set/deque",
+      "nodes": [
+        "ARR.KD",
+        "ARR.PS.9"
+      ]
+    },
+    {
+      "pair": "Interval greedy: sort by start vs end",
+      "discriminator": "Earliest end for scheduling and stabbing; earliest start for merging",
+      "nodes": [
+        "SRC.GR.1",
+        "SRC.IV.1"
+      ]
+    },
+    {
+      "pair": "Counting DP vs combinatorics formula",
+      "discriminator": "Constraints on order and adjacency: DP. Pure selection: binomial formulas",
+      "nodes": [
+        "DP.CN",
+        "MAT.CB"
+      ]
+    },
+    {
+      "pair": "Topological sort vs DFS cycle detection",
+      "discriminator": "Need an order: topo. Only need yes/no: either",
+      "nodes": [
+        "GRA.TS",
+        "GRA.DF.2"
+      ]
+    },
+    {
+      "pair": "Two heaps vs sorted structure",
+      "discriminator": "Median of stream: two heaps. Need arbitrary deletes: ordered set or lazy deletion",
+      "nodes": [
+        "DS.HP.3",
+        "DS.OR.3"
+      ]
+    }
+  ],
+  "unmapped": [
+    {
+      "source": "codeforces",
+      "label": "*special",
+      "owner": "Catalogue maintainer",
+      "status": "open",
+      "note": "Observed in the live problemset on 2026-12-18. Review individual problems before assigning an algorithmic mapping."
+    },
+    {
+      "source": "cses",
+      "label": "Additional Problems I",
+      "owner": "Catalogue maintainer",
+      "status": "open",
+      "note": "Mixed section. Assign patterns when individual tasks enter the curated catalogue."
+    },
+    {
+      "source": "cses",
+      "label": "Additional Problems II",
+      "owner": "Catalogue maintainer",
+      "status": "open",
+      "note": "Mixed section. Assign patterns when individual tasks enter the curated catalogue."
+    }
+  ]
+}

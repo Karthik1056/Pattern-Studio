@@ -1,0 +1,37 @@
+name: Practice app checks
+
+on: [push, pull_request]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: python scripts/seed_mobile.py --check
+      - run: python scripts/seed_sheets.py --check
+      - run: python docs/research/phase0_probe.py
+      - run: python scripts/classification_score.py
+      - run: npm test
+        working-directory: apps/api
+      - run: node apps/api/src/audit.ts > coverage-report.json
+      - run: npm install
+        working-directory: apps/api
+      - run: npm run typecheck
+        working-directory: apps/api
+      - run: flutter pub get
+        working-directory: apps/mobile
+      - run: flutter analyze --no-fatal-infos
+        working-directory: apps/mobile
+      - run: dart tool/verify_parser.dart
+        working-directory: apps/mobile
+      - run: flutter test
+        working-directory: apps/mobile

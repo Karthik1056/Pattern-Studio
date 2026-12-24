@@ -1,0 +1,4513 @@
+[
+  {
+    "id": "DS",
+    "slug": "ds",
+    "name": "Data-structure patterns",
+    "parent_id": null,
+    "kind": "domain",
+    "track": "core",
+    "active": true,
+    "definition": "Data-structure patterns",
+    "signals": [
+      "Data-structure patterns"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "legacy_name": "Data-structure patterns",
+    "short_title": "Data-structure patterns",
+    "see_also": [],
+    "summary": "Domain grouping for data-structure patterns.",
+    "explain_md": "Think of Data-structure patterns as a focused rule that replaces guesswork with structure. Domain grouping for data-structure patterns. Remember this rule while scanning clues: Use the numbered roadmap stages to move from easy to hard. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid studying an entire domain flat; follow stage order.",
+    "key_insight": "Follow roadmap stages from easy to hard.",
+    "when_not_to_use": "Do not tackle Pro patterns before Basic and Core prerequisites.",
+    "viz": "concept",
+    "animation_level": "C"
+  },
+  {
+    "id": "DS.LL",
+    "slug": "ds-ll",
+    "name": "Linked lists",
+    "parent_id": "DS",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Linked lists",
+    "signals": [
+      "Linked lists",
+      "in place",
+      "reverse",
+      "merge",
+      "reorder",
+      "cycle",
+      "remove nth",
+      "copy with random pointer"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Linked lists",
+    "short_title": "Linked lists",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2400,
+    "summary": "Rearrange a chain of nodes by changing pointers, not moving data.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "explain_md": "Think of Linked lists as a focused rule that replaces guesswork with structure. Rearrange a chain of nodes by changing pointers, not moving data. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Linked lists"
+    }
+  },
+  {
+    "id": "DS.LL.1",
+    "slug": "ds-ll-1",
+    "name": "reversal (whole, range, k-group: LC 206, 92, 25, 24)",
+    "parent_id": "DS.LL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "reversal (whole, range, k-group: LC 206, 92, 25, 24)",
+    "signals": [
+      "reversal (whole, range, k-group: LC 206, 92, 25, 24)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "24",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "25",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "92",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "206",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "reversal (whole, range, k-group: LC 206, 92, 25, 24)",
+    "short_title": "Reversal (whole, range, k-group)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2485,
+    "summary": "Variant of reversal (whole, range, k-group) for recognizing and solving structured cases.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Reversal (whole, range, k-group)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Reversal (whole, range, k-group) as a focused rule that replaces guesswork with structure. Variant of reversal (whole, range, k-group) for recognizing and solving structured cases. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them."
+  },
+  {
+    "id": "DS.LL.2",
+    "slug": "ds-ll-2",
+    "name": "merge sorted lists, merge k lists",
+    "parent_id": "DS.LL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "merge sorted lists, merge k lists",
+    "signals": [
+      "merge sorted lists, merge k lists"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "21",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "23",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "merge sorted lists, merge k lists",
+    "short_title": "merge sorted lists, merge k lists",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2486,
+    "summary": "Variant of merge sorted lists, merge k lists for recognizing and solving structured cases.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "example_input": {
+      "note": "merge sorted lists, merge k lists"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of merge sorted lists, merge k lists as a focused rule that replaces guesswork with structure. Variant of merge sorted lists, merge k lists for recognizing and solving structured cases. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them."
+  },
+  {
+    "id": "DS.LL.3",
+    "slug": "ds-ll-3",
+    "name": "runner techniques",
+    "parent_id": "DS.LL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "runner techniques",
+    "signals": [
+      "runner techniques"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "runner techniques",
+    "short_title": "runner techniques",
+    "see_also": [
+      "ARR.FS"
+    ],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2487,
+    "summary": "Variant of runner techniques for recognizing and solving structured cases.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "example_input": {
+      "note": "runner techniques"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of runner techniques as a focused rule that replaces guesswork with structure. Variant of runner techniques for recognizing and solving structured cases. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them."
+  },
+  {
+    "id": "DS.LL.4",
+    "slug": "ds-ll-4",
+    "name": "reorder and partition",
+    "parent_id": "DS.LL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "reorder and partition",
+    "signals": [
+      "reorder and partition"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "61",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "86",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "143",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "328",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "reorder and partition",
+    "short_title": "reorder and partition",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2488,
+    "summary": "Variant of reorder and partition for recognizing and solving structured cases.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "example_input": {
+      "note": "reorder and partition"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of reorder and partition as a focused rule that replaces guesswork with structure. Variant of reorder and partition for recognizing and solving structured cases. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them."
+  },
+  {
+    "id": "DS.LL.5",
+    "slug": "ds-ll-5",
+    "name": "dummy-node technique",
+    "parent_id": "DS.LL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "dummy-node technique",
+    "signals": [
+      "dummy-node technique"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "19",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "82",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "83",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "dummy-node technique",
+    "short_title": "dummy-node technique",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2489,
+    "summary": "Variant of dummy-node technique for recognizing and solving structured cases.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "example_input": {
+      "note": "dummy-node technique"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of dummy-node technique as a focused rule that replaces guesswork with structure. Variant of dummy-node technique for recognizing and solving structured cases. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them."
+  },
+  {
+    "id": "DS.LL.6",
+    "slug": "ds-ll-6",
+    "name": "copy with random pointer",
+    "parent_id": "DS.LL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "copy with random pointer",
+    "signals": [
+      "copy with random pointer"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "138",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "copy with random pointer",
+    "short_title": "copy with random pointer",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2490,
+    "summary": "Variant of copy with random pointer for recognizing and solving structured cases.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "example_input": {
+      "note": "copy with random pointer"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of copy with random pointer as a focused rule that replaces guesswork with structure. Variant of copy with random pointer for recognizing and solving structured cases. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them."
+  },
+  {
+    "id": "DS.LL.7",
+    "slug": "ds-ll-7",
+    "name": "add numbers",
+    "parent_id": "DS.LL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "add numbers",
+    "signals": [
+      "add numbers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "2",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "445",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "add numbers",
+    "short_title": "add numbers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2491,
+    "summary": "Variant of add numbers for recognizing and solving structured cases.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "example_input": {
+      "note": "add numbers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of add numbers as a focused rule that replaces guesswork with structure. Variant of add numbers for recognizing and solving structured cases. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them."
+  },
+  {
+    "id": "DS.LL.8",
+    "slug": "ds-ll-8",
+    "name": "intersection",
+    "parent_id": "DS.LL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "intersection",
+    "signals": [
+      "intersection"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "160",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "intersection",
+    "short_title": "intersection",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2492,
+    "summary": "Variant of intersection for recognizing and solving structured cases.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "example_input": {
+      "note": "intersection"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of intersection as a focused rule that replaces guesswork with structure. Variant of intersection for recognizing and solving structured cases. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them."
+  },
+  {
+    "id": "DS.LL.9",
+    "slug": "ds-ll-9",
+    "name": "sort list",
+    "parent_id": "DS.LL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "sort list",
+    "signals": [
+      "sort list"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "148",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "sort list",
+    "short_title": "sort list",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2493,
+    "summary": "Variant of sort list for recognizing and solving structured cases.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "example_input": {
+      "note": "sort list"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of sort list as a focused rule that replaces guesswork with structure. Variant of sort list for recognizing and solving structured cases. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them."
+  },
+  {
+    "id": "DS.LL.10",
+    "slug": "ds-ll-10",
+    "name": "doubly-linked list design",
+    "parent_id": "DS.LL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "doubly-linked list design",
+    "signals": [
+      "doubly-linked list design"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "146",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "doubly-linked list design",
+    "short_title": "doubly-linked list design",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2494,
+    "summary": "Variant of doubly-linked list design for recognizing and solving structured cases.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "example_input": {
+      "note": "doubly-linked list design"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of doubly-linked list design as a focused rule that replaces guesswork with structure. Variant of doubly-linked list design for recognizing and solving structured cases. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them."
+  },
+  {
+    "id": "DS.LL.11",
+    "slug": "ds-ll-11",
+    "name": "flatten multilevel",
+    "parent_id": "DS.LL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "flatten multilevel",
+    "signals": [
+      "flatten multilevel"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "430",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "flatten multilevel",
+    "short_title": "flatten multilevel",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2495,
+    "summary": "Variant of flatten multilevel for recognizing and solving structured cases.",
+    "key_insight": "Save next before you relink.",
+    "when_not_to_use": "Linked lists lack random access; avoid binary search on them.",
+    "viz": "graph",
+    "example_input": {
+      "note": "flatten multilevel"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of flatten multilevel as a focused rule that replaces guesswork with structure. Variant of flatten multilevel for recognizing and solving structured cases. Remember this rule while scanning clues: Save next before you relink. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Linked lists lack random access; avoid binary search on them."
+  },
+  {
+    "id": "DS.TR",
+    "slug": "ds-tr",
+    "name": "Binary trees",
+    "parent_id": "DS",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Binary trees",
+    "signals": [
+      "Binary trees",
+      "tree",
+      "root",
+      "path sum",
+      "ancestor",
+      "level",
+      "serialize",
+      "balanced"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Binary trees",
+    "short_title": "Binary trees",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3000,
+    "summary": "Visit tree nodes in a chosen order and combine child results.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "explain_md": "Think of Binary trees as a focused rule that replaces guesswork with structure. Visit tree nodes in a chosen order and combine child results. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Binary trees"
+    }
+  },
+  {
+    "id": "DS.TR.1",
+    "slug": "ds-tr-1",
+    "name": "DFS traversals (pre/in/post), recursive and iterative",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "DFS traversals (pre/in/post), recursive and iterative",
+    "signals": [
+      "DFS traversals (pre/in/post), recursive and iterative"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "94",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "144",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "145",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "DFS traversals (pre/in/post), recursive and iterative",
+    "short_title": "DFS traversals (pre/in/post), recursive and iterative",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3096,
+    "summary": "Variant of dfs traversals (pre/in/post), recursive and iterative for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "DFS traversals (pre/in/post), recursive and iterative"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of DFS traversals (pre/in/post), recursive and iterative as a focused rule that replaces guesswork with structure. Variant of dfs traversals (pre/in/post), recursive and iterative for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.2",
+    "slug": "ds-tr-2",
+    "name": "BFS level order variants",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "BFS level order variants",
+    "signals": [
+      "BFS level order variants"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "tracking level boundaries"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "102",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "103",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "199",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "BFS level order variants",
+    "short_title": "BFS level order variants",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3097,
+    "summary": "Variant of bfs level order variants for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "BFS level order variants"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of BFS level order variants as a focused rule that replaces guesswork with structure. Variant of bfs level order variants for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.3",
+    "slug": "ds-tr-3",
+    "name": "Return-value recursion (height, diameter, balanced)",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Return-value recursion (height, diameter, balanced)",
+    "signals": [
+      "Return-value recursion (height, diameter, balanced)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "returning two things"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "104",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "110",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "543",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Return-value recursion (height, diameter, balanced)",
+    "short_title": "Return-value recursion (height, diameter, balanced)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3098,
+    "summary": "Variant of return-value recursion (height, diameter, balanced) for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Return-value recursion (height, diameter, balanced)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Return-value recursion (height, diameter, balanced) as a focused rule that replaces guesswork with structure. Variant of return-value recursion (height, diameter, balanced) for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.4",
+    "slug": "ds-tr-4",
+    "name": "Path sums (root-to-leaf, any path, prefix sums on paths)",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Path sums (root-to-leaf, any path, prefix sums on paths)",
+    "signals": [
+      "Path sums (root-to-leaf, any path, prefix sums on paths)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "negative values; global max variable"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "112",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "113",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "124",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "437",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Path sums (root-to-leaf, any path, prefix sums on paths)",
+    "short_title": "Path sums (root-to-leaf, any path, prefix sums on paths)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3000,
+    "summary": "Variant of path sums (root-to-leaf, any path, prefix sums on paths) for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Path sums (root-to-leaf, any path, prefix sums on paths)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Path sums (root-to-leaf, any path, prefix sums on paths) as a focused rule that replaces guesswork with structure. Variant of path sums (root-to-leaf, any path, prefix sums on paths) for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.5",
+    "slug": "ds-tr-5",
+    "name": "LCA",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "LCA",
+    "signals": [
+      "LCA"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "node absent from tree"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "235",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "236",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "LCA",
+    "short_title": "LCA",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3001,
+    "summary": "Variant of lca for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "LCA"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of LCA as a focused rule that replaces guesswork with structure. Variant of lca for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.6",
+    "slug": "ds-tr-6",
+    "name": "Construct from traversals",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Construct from traversals",
+    "signals": [
+      "Construct from traversals"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "index map for O(n)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "105",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "106",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "889",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Construct from traversals",
+    "short_title": "Construct from traversals",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3002,
+    "summary": "Variant of construct from traversals for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Construct from traversals"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Construct from traversals as a focused rule that replaces guesswork with structure. Variant of construct from traversals for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.7",
+    "slug": "ds-tr-7",
+    "name": "Serialize / deserialize",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Serialize / deserialize",
+    "signals": [
+      "Serialize / deserialize"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "null markers"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "297",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Serialize / deserialize",
+    "short_title": "Serialize / deserialize",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3003,
+    "summary": "Variant of serialize / deserialize for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Serialize / deserialize"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Serialize / deserialize as a focused rule that replaces guesswork with structure. Variant of serialize / deserialize for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.8",
+    "slug": "ds-tr-8",
+    "name": "Views and boundary (left/right/top/vertical)",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Views and boundary (left/right/top/vertical)",
+    "signals": [
+      "Views and boundary (left/right/top/vertical)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "ties in coordinates"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "199",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "987",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Views and boundary (left/right/top/vertical)",
+    "short_title": "Views and boundary (left/right/top/vertical)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3004,
+    "summary": "Variant of views and boundary (left/right/top/vertical) for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Views and boundary (left/right/top/vertical)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Views and boundary (left/right/top/vertical) as a focused rule that replaces guesswork with structure. Variant of views and boundary (left/right/top/vertical) for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.9",
+    "slug": "ds-tr-9",
+    "name": "Symmetry, same-tree, subtree",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Symmetry, same-tree, subtree",
+    "signals": [
+      "Symmetry, same-tree, subtree"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "null handling"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "100",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "101",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "572",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "652",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Symmetry, same-tree, subtree",
+    "short_title": "Symmetry, same-tree, subtree",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3005,
+    "summary": "Variant of symmetry, same-tree, subtree for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Symmetry, same-tree, subtree"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Symmetry, same-tree, subtree as a focused rule that replaces guesswork with structure. Variant of symmetry, same-tree, subtree for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.10",
+    "slug": "ds-tr-10",
+    "name": "Modify structure (invert, flatten, connect next pointers)",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Modify structure (invert, flatten, connect next pointers)",
+    "signals": [
+      "Modify structure (invert, flatten, connect next pointers)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "114",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "116",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "226",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Modify structure (invert, flatten, connect next pointers)",
+    "short_title": "Modify structure (invert, flatten, connect next pointers)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3006,
+    "summary": "Variant of modify structure (invert, flatten, connect next pointers) for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Modify structure (invert, flatten, connect next pointers)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Modify structure (invert, flatten, connect next pointers) as a focused rule that replaces guesswork with structure. Variant of modify structure (invert, flatten, connect next pointers) for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.11",
+    "slug": "ds-tr-11",
+    "name": "Distance-k and parent pointers",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Distance-k and parent pointers",
+    "signals": [
+      "Distance-k and parent pointers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "863",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Distance-k and parent pointers",
+    "short_title": "Distance-k and parent pointers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3007,
+    "summary": "Variant of distance-k and parent pointers for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Distance-k and parent pointers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Distance-k and parent pointers as a focused rule that replaces guesswork with structure. Variant of distance-k and parent pointers for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.12",
+    "slug": "ds-tr-12",
+    "name": "Delete nodes / forest",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Delete nodes / forest",
+    "signals": [
+      "Delete nodes / forest"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1110",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Delete nodes / forest",
+    "short_title": "Delete nodes / forest",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3008,
+    "summary": "Variant of delete nodes / forest for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Delete nodes / forest"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Delete nodes / forest as a focused rule that replaces guesswork with structure. Variant of delete nodes / forest for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.13",
+    "slug": "ds-tr-13",
+    "name": "Morris traversal (O(1) space)",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Morris traversal (O(1) space)",
+    "signals": [
+      "Morris traversal (O(1) space)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "restoring threads"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Morris traversal (O(1) space)",
+    "short_title": "Morris traversal (O(1) space)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3009,
+    "summary": "Variant of morris traversal (o(1) space) for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Morris traversal (O(1) space)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Morris traversal (O(1) space) as a focused rule that replaces guesswork with structure. Variant of morris traversal (o(1) space) for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.TR.14",
+    "slug": "ds-tr-14",
+    "name": "Tree to graph conversion",
+    "parent_id": "DS.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Tree to graph conversion",
+    "signals": [
+      "Tree to graph conversion"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "863",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "2385",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Tree to graph conversion",
+    "short_title": "Tree to graph conversion",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3010,
+    "summary": "Variant of tree to graph conversion for recognizing and solving structured cases.",
+    "key_insight": "Recursion mirrors the shape.",
+    "when_not_to_use": "Watch recursion depth on skewed trees; use an explicit stack when needed.",
+    "viz": "tree",
+    "example_input": {
+      "note": "Tree to graph conversion"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Tree to graph conversion as a focused rule that replaces guesswork with structure. Variant of tree to graph conversion for recognizing and solving structured cases. Remember this rule while scanning clues: Recursion mirrors the shape. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Watch recursion depth on skewed trees; use an explicit stack when needed."
+  },
+  {
+    "id": "DS.BST",
+    "slug": "ds-bst",
+    "name": "Binary search trees",
+    "parent_id": "DS",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Binary search trees",
+    "signals": [
+      "Binary search trees"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Binary search trees",
+    "short_title": "Binary search trees",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3100,
+    "summary": "Keep a tree where left is smaller and right is larger.",
+    "key_insight": "In-order gives sorted order.",
+    "when_not_to_use": "Unbalanced insertions degrade height to linear without balancing.",
+    "viz": "tree",
+    "explain_md": "Think of Binary search trees as a focused rule that replaces guesswork with structure. Keep a tree where left is smaller and right is larger. Remember this rule while scanning clues: In-order gives sorted order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Unbalanced insertions degrade height to linear without balancing.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Binary search trees"
+    }
+  },
+  {
+    "id": "DS.BST.1",
+    "slug": "ds-bst-1",
+    "name": "validate",
+    "parent_id": "DS.BST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "validate",
+    "signals": [
+      "validate"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "98",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "validate",
+    "short_title": "validate",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3111,
+    "summary": "Variant of validate for recognizing and solving structured cases.",
+    "key_insight": "In-order gives sorted order.",
+    "when_not_to_use": "Unbalanced insertions degrade height to linear without balancing.",
+    "viz": "tree",
+    "example_input": {
+      "note": "validate"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of validate as a focused rule that replaces guesswork with structure. Variant of validate for recognizing and solving structured cases. Remember this rule while scanning clues: In-order gives sorted order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Unbalanced insertions degrade height to linear without balancing."
+  },
+  {
+    "id": "DS.BST.2",
+    "slug": "ds-bst-2",
+    "name": "kth smallest, inorder successor, iterator",
+    "parent_id": "DS.BST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "kth smallest, inorder successor, iterator",
+    "signals": [
+      "kth smallest, inorder successor, iterator"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "173",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "230",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "kth smallest, inorder successor, iterator",
+    "short_title": "kth smallest, inorder successor, iterator",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3112,
+    "summary": "Variant of kth smallest, inorder successor, iterator for recognizing and solving structured cases.",
+    "key_insight": "In-order gives sorted order.",
+    "when_not_to_use": "Unbalanced insertions degrade height to linear without balancing.",
+    "viz": "tree",
+    "example_input": {
+      "note": "kth smallest, inorder successor, iterator"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of kth smallest, inorder successor, iterator as a focused rule that replaces guesswork with structure. Variant of kth smallest, inorder successor, iterator for recognizing and solving structured cases. Remember this rule while scanning clues: In-order gives sorted order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Unbalanced insertions degrade height to linear without balancing."
+  },
+  {
+    "id": "DS.BST.3",
+    "slug": "ds-bst-3",
+    "name": "insert/delete",
+    "parent_id": "DS.BST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "insert/delete",
+    "signals": [
+      "insert/delete"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "450",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "701",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "insert/delete",
+    "short_title": "insert/delete",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3113,
+    "summary": "Variant of insert/delete for recognizing and solving structured cases.",
+    "key_insight": "In-order gives sorted order.",
+    "when_not_to_use": "Unbalanced insertions degrade height to linear without balancing.",
+    "viz": "tree",
+    "example_input": {
+      "note": "insert/delete"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of insert/delete as a focused rule that replaces guesswork with structure. Variant of insert/delete for recognizing and solving structured cases. Remember this rule while scanning clues: In-order gives sorted order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Unbalanced insertions degrade height to linear without balancing."
+  },
+  {
+    "id": "DS.BST.4",
+    "slug": "ds-bst-4",
+    "name": "build from sorted array/list, from preorder",
+    "parent_id": "DS.BST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "build from sorted array/list, from preorder",
+    "signals": [
+      "build from sorted array/list, from preorder"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "108",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "109",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1008",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "build from sorted array/list, from preorder",
+    "short_title": "build from sorted array/list, from preorder",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3114,
+    "summary": "Variant of build from sorted array/list, from preorder for recognizing and solving structured cases.",
+    "key_insight": "In-order gives sorted order.",
+    "when_not_to_use": "Unbalanced insertions degrade height to linear without balancing.",
+    "viz": "tree",
+    "example_input": {
+      "note": "build from sorted array/list, from preorder"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of build from sorted array/list, from preorder as a focused rule that replaces guesswork with structure. Variant of build from sorted array/list, from preorder for recognizing and solving structured cases. Remember this rule while scanning clues: In-order gives sorted order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Unbalanced insertions degrade height to linear without balancing."
+  },
+  {
+    "id": "DS.BST.5",
+    "slug": "ds-bst-5",
+    "name": "range queries and two-sum in BST",
+    "parent_id": "DS.BST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "range queries and two-sum in BST",
+    "signals": [
+      "range queries and two-sum in BST"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "653",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "938",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "range queries and two-sum in BST",
+    "short_title": "range queries and two-sum in BST",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3115,
+    "summary": "Variant of range queries and two-sum in bst for recognizing and solving structured cases.",
+    "key_insight": "In-order gives sorted order.",
+    "when_not_to_use": "Unbalanced insertions degrade height to linear without balancing.",
+    "viz": "tree",
+    "example_input": {
+      "note": "range queries and two-sum in BST"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of range queries and two-sum in BST as a focused rule that replaces guesswork with structure. Variant of range queries and two-sum in bst for recognizing and solving structured cases. Remember this rule while scanning clues: In-order gives sorted order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Unbalanced insertions degrade height to linear without balancing."
+  },
+  {
+    "id": "DS.BST.6",
+    "slug": "ds-bst-6",
+    "name": "recover swapped nodes",
+    "parent_id": "DS.BST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "recover swapped nodes",
+    "signals": [
+      "recover swapped nodes"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "99",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "recover swapped nodes",
+    "short_title": "recover swapped nodes",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3116,
+    "summary": "Variant of recover swapped nodes for recognizing and solving structured cases.",
+    "key_insight": "In-order gives sorted order.",
+    "when_not_to_use": "Unbalanced insertions degrade height to linear without balancing.",
+    "viz": "tree",
+    "example_input": {
+      "note": "recover swapped nodes"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of recover swapped nodes as a focused rule that replaces guesswork with structure. Variant of recover swapped nodes for recognizing and solving structured cases. Remember this rule while scanning clues: In-order gives sorted order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Unbalanced insertions degrade height to linear without balancing."
+  },
+  {
+    "id": "DS.BST.7",
+    "slug": "ds-bst-7",
+    "name": "count BSTs",
+    "parent_id": "DS.BST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "count BSTs",
+    "signals": [
+      "count BSTs"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "95",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "96",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "count BSTs",
+    "short_title": "count BSTs",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3117,
+    "summary": "Variant of count bsts for recognizing and solving structured cases.",
+    "key_insight": "In-order gives sorted order.",
+    "when_not_to_use": "Unbalanced insertions degrade height to linear without balancing.",
+    "viz": "tree",
+    "example_input": {
+      "note": "count BSTs"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of count BSTs as a focused rule that replaces guesswork with structure. Variant of count bsts for recognizing and solving structured cases. Remember this rule while scanning clues: In-order gives sorted order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Unbalanced insertions degrade height to linear without balancing."
+  },
+  {
+    "id": "DS.BST.8",
+    "slug": "ds-bst-8",
+    "name": "balancing trees (AVL, red-black, treap: cp-algorithms Treap)",
+    "parent_id": "DS.BST",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "balancing trees (AVL, red-black, treap: cp-algorithms Treap)",
+    "signals": [
+      "balancing trees (AVL, red-black, treap: cp-algorithms Treap)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "balancing trees (AVL, red-black, treap: cp-algorithms Treap)",
+    "short_title": "balancing trees (AVL, red-black, treap: cp-algorithms Treap)",
+    "see_also": [
+      "QRY.HD.4"
+    ],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3118,
+    "summary": "Variant of balancing trees (avl, red-black, treap: cp-algorithms treap) for recognizing and solving structured cases.",
+    "key_insight": "In-order gives sorted order.",
+    "when_not_to_use": "Unbalanced insertions degrade height to linear without balancing.",
+    "viz": "tree",
+    "example_input": {
+      "note": "balancing trees (AVL, red-black, treap: cp-algorithms Treap)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of balancing trees (AVL, red-black, treap: cp-algorithms Treap) as a focused rule that replaces guesswork with structure. Variant of balancing trees (avl, red-black, treap: cp-algorithms treap) for recognizing and solving structured cases. Remember this rule while scanning clues: In-order gives sorted order. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Unbalanced insertions degrade height to linear without balancing."
+  },
+  {
+    "id": "DS.TRIE",
+    "slug": "ds-trie",
+    "name": "Tries",
+    "parent_id": "DS",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Tries",
+    "signals": [
+      "Tries"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Tries",
+    "short_title": "Tries",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3200,
+    "summary": "Store words as letter paths so shared prefixes share nodes.",
+    "key_insight": "Shared prefixes share nodes.",
+    "when_not_to_use": "Tries consume significant memory for large alphabets with short word lists.",
+    "viz": "tree",
+    "explain_md": "Think of Tries as a focused rule that replaces guesswork with structure. Store words as letter paths so shared prefixes share nodes. Remember this rule while scanning clues: Shared prefixes share nodes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Tries consume significant memory for large alphabets with short word lists.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Tries"
+    }
+  },
+  {
+    "id": "DS.TRIE.1",
+    "slug": "ds-trie-1",
+    "name": "insert/search/prefix",
+    "parent_id": "DS.TRIE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "insert/search/prefix",
+    "signals": [
+      "insert/search/prefix"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "208",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "insert/search/prefix",
+    "short_title": "insert/search/prefix",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3219,
+    "summary": "Variant of insert/search/prefix for recognizing and solving structured cases.",
+    "key_insight": "Shared prefixes share nodes.",
+    "when_not_to_use": "Tries consume significant memory for large alphabets with short word lists.",
+    "viz": "tree",
+    "example_input": {
+      "note": "insert/search/prefix"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of insert/search/prefix as a focused rule that replaces guesswork with structure. Variant of insert/search/prefix for recognizing and solving structured cases. Remember this rule while scanning clues: Shared prefixes share nodes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Tries consume significant memory for large alphabets with short word lists."
+  },
+  {
+    "id": "DS.TRIE.2",
+    "slug": "ds-trie-2",
+    "name": "wildcard search",
+    "parent_id": "DS.TRIE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "wildcard search",
+    "signals": [
+      "wildcard search"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "211",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "wildcard search",
+    "short_title": "wildcard search",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3220,
+    "summary": "Variant of wildcard search for recognizing and solving structured cases.",
+    "key_insight": "Shared prefixes share nodes.",
+    "when_not_to_use": "Tries consume significant memory for large alphabets with short word lists.",
+    "viz": "tree",
+    "example_input": {
+      "note": "wildcard search"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of wildcard search as a focused rule that replaces guesswork with structure. Variant of wildcard search for recognizing and solving structured cases. Remember this rule while scanning clues: Shared prefixes share nodes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Tries consume significant memory for large alphabets with short word lists."
+  },
+  {
+    "id": "DS.TRIE.3",
+    "slug": "ds-trie-3",
+    "name": "trie + backtracking on grids",
+    "parent_id": "DS.TRIE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "trie + backtracking on grids",
+    "signals": [
+      "trie + backtracking on grids"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "212",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "trie + backtracking on grids",
+    "short_title": "trie + backtracking on grids",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3221,
+    "summary": "Variant of trie + backtracking on grids for recognizing and solving structured cases.",
+    "key_insight": "Shared prefixes share nodes.",
+    "when_not_to_use": "Tries consume significant memory for large alphabets with short word lists.",
+    "viz": "tree",
+    "example_input": {
+      "note": "trie + backtracking on grids"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of trie + backtracking on grids as a focused rule that replaces guesswork with structure. Variant of trie + backtracking on grids for recognizing and solving structured cases. Remember this rule while scanning clues: Shared prefixes share nodes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Tries consume significant memory for large alphabets with short word lists."
+  },
+  {
+    "id": "DS.TRIE.4",
+    "slug": "ds-trie-4",
+    "name": "autocomplete and top suggestions",
+    "parent_id": "DS.TRIE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "autocomplete and top suggestions",
+    "signals": [
+      "autocomplete and top suggestions"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "642",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1268",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "autocomplete and top suggestions",
+    "short_title": "autocomplete and top suggestions",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3222,
+    "summary": "Variant of autocomplete and top suggestions for recognizing and solving structured cases.",
+    "key_insight": "Shared prefixes share nodes.",
+    "when_not_to_use": "Tries consume significant memory for large alphabets with short word lists.",
+    "viz": "tree",
+    "example_input": {
+      "note": "autocomplete and top suggestions"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of autocomplete and top suggestions as a focused rule that replaces guesswork with structure. Variant of autocomplete and top suggestions for recognizing and solving structured cases. Remember this rule while scanning clues: Shared prefixes share nodes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Tries consume significant memory for large alphabets with short word lists."
+  },
+  {
+    "id": "DS.TRIE.5",
+    "slug": "ds-trie-5",
+    "name": "replace words / longest word",
+    "parent_id": "DS.TRIE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "replace words / longest word",
+    "signals": [
+      "replace words / longest word"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "648",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "720",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "replace words / longest word",
+    "short_title": "replace words / longest word",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3223,
+    "summary": "Variant of replace words / longest word for recognizing and solving structured cases.",
+    "key_insight": "Shared prefixes share nodes.",
+    "when_not_to_use": "Tries consume significant memory for large alphabets with short word lists.",
+    "viz": "tree",
+    "example_input": {
+      "note": "replace words / longest word"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of replace words / longest word as a focused rule that replaces guesswork with structure. Variant of replace words / longest word for recognizing and solving structured cases. Remember this rule while scanning clues: Shared prefixes share nodes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Tries consume significant memory for large alphabets with short word lists."
+  },
+  {
+    "id": "DS.TRIE.6",
+    "slug": "ds-trie-6",
+    "name": "XOR trie",
+    "parent_id": "DS.TRIE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "XOR trie",
+    "signals": [
+      "XOR trie"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "421",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "XOR trie",
+    "short_title": "XOR trie",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3224,
+    "summary": "Variant of xor trie for recognizing and solving structured cases.",
+    "key_insight": "Shared prefixes share nodes.",
+    "when_not_to_use": "Tries consume significant memory for large alphabets with short word lists.",
+    "viz": "tree",
+    "example_input": {
+      "note": "XOR trie"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of XOR trie as a focused rule that replaces guesswork with structure. Variant of xor trie for recognizing and solving structured cases. Remember this rule while scanning clues: Shared prefixes share nodes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Tries consume significant memory for large alphabets with short word lists."
+  },
+  {
+    "id": "DS.TRIE.7",
+    "slug": "ds-trie-7",
+    "name": "prefix and suffix search",
+    "parent_id": "DS.TRIE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "prefix and suffix search",
+    "signals": [
+      "prefix and suffix search"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "745",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "prefix and suffix search",
+    "short_title": "prefix and suffix search",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3225,
+    "summary": "Variant of prefix and suffix search for recognizing and solving structured cases.",
+    "key_insight": "Shared prefixes share nodes.",
+    "when_not_to_use": "Tries consume significant memory for large alphabets with short word lists.",
+    "viz": "tree",
+    "example_input": {
+      "note": "prefix and suffix search"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of prefix and suffix search as a focused rule that replaces guesswork with structure. Variant of prefix and suffix search for recognizing and solving structured cases. Remember this rule while scanning clues: Shared prefixes share nodes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Tries consume significant memory for large alphabets with short word lists."
+  },
+  {
+    "id": "DS.TRIE.8",
+    "slug": "ds-trie-8",
+    "name": "stream of characters, Aho-Corasick",
+    "parent_id": "DS.TRIE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "stream of characters, Aho-Corasick",
+    "signals": [
+      "stream of characters, Aho-Corasick"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1032",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "stream of characters, Aho-Corasick",
+    "short_title": "stream of characters, Aho-Corasick",
+    "see_also": [
+      "STR.MT.5"
+    ],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3226,
+    "summary": "Variant of stream of characters, aho-corasick for recognizing and solving structured cases.",
+    "key_insight": "Shared prefixes share nodes.",
+    "when_not_to_use": "Tries consume significant memory for large alphabets with short word lists.",
+    "viz": "tree",
+    "example_input": {
+      "note": "stream of characters, Aho-Corasick"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of stream of characters, Aho-Corasick as a focused rule that replaces guesswork with structure. Variant of stream of characters, aho-corasick for recognizing and solving structured cases. Remember this rule while scanning clues: Shared prefixes share nodes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Tries consume significant memory for large alphabets with short word lists."
+  },
+  {
+    "id": "DS.TRIE.9",
+    "slug": "ds-trie-9",
+    "name": "count words by prefix",
+    "parent_id": "DS.TRIE",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "count words by prefix",
+    "signals": [
+      "count words by prefix"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "677",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "count words by prefix",
+    "short_title": "count words by prefix",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3227,
+    "summary": "Variant of count words by prefix for recognizing and solving structured cases.",
+    "key_insight": "Shared prefixes share nodes.",
+    "when_not_to_use": "Tries consume significant memory for large alphabets with short word lists.",
+    "viz": "tree",
+    "example_input": {
+      "note": "count words by prefix"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of count words by prefix as a focused rule that replaces guesswork with structure. Variant of count words by prefix for recognizing and solving structured cases. Remember this rule while scanning clues: Shared prefixes share nodes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Tries consume significant memory for large alphabets with short word lists."
+  },
+  {
+    "id": "DS.HP",
+    "slug": "ds-hp",
+    "name": "Heap / priority queue",
+    "parent_id": "DS",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Heap / priority queue",
+    "signals": [
+      "Heap / priority queue",
+      "k largest/smallest",
+      "k-th",
+      "median of stream",
+      "merge k sorted",
+      "schedule",
+      "closest k",
+      "repeatedly take the best"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Heap / priority queue",
+    "short_title": "Heap / priority queue",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2800,
+    "summary": "Keep the smallest or largest item always at the top.",
+    "key_insight": "The top is always the extreme.",
+    "when_not_to_use": "Heaps do not support fast arbitrary search or deletion without lazy tracking.",
+    "viz": "heap",
+    "explain_md": "Think of Heap / priority queue as a focused rule that replaces guesswork with structure. Keep the smallest or largest item always at the top. Remember this rule while scanning clues: The top is always the extreme. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Heaps do not support fast arbitrary search or deletion without lazy tracking.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Heap / priority queue"
+    }
+  },
+  {
+    "id": "DS.HP.1",
+    "slug": "ds-hp-1",
+    "name": "Top K elements (size-k heap)",
+    "parent_id": "DS.HP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Top K elements (size-k heap)",
+    "signals": [
+      "Top K elements (size-k heap)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "heap type (min-heap for k largest)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "215",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "347",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "973",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Top K elements (size-k heap)",
+    "short_title": "Top K elements (size-k heap)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2828,
+    "summary": "Variant of top k elements (size-k heap) for recognizing and solving structured cases.",
+    "key_insight": "The top is always the extreme.",
+    "when_not_to_use": "Heaps do not support fast arbitrary search or deletion without lazy tracking.",
+    "viz": "heap",
+    "example_input": {
+      "note": "Top K elements (size-k heap)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Top K elements (size-k heap) as a focused rule that replaces guesswork with structure. Variant of top k elements (size-k heap) for recognizing and solving structured cases. Remember this rule while scanning clues: The top is always the extreme. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Heaps do not support fast arbitrary search or deletion without lazy tracking."
+  },
+  {
+    "id": "DS.HP.2",
+    "slug": "ds-hp-2",
+    "name": "K-way merge",
+    "parent_id": "DS.HP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "K-way merge",
+    "signals": [
+      "K-way merge"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "pushing next from the same list"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "23",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "373",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "378",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "632",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "K-way merge",
+    "short_title": "K-way merge",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2829,
+    "summary": "Variant of k-way merge for recognizing and solving structured cases.",
+    "key_insight": "The top is always the extreme.",
+    "when_not_to_use": "Heaps do not support fast arbitrary search or deletion without lazy tracking.",
+    "viz": "heap",
+    "example_input": {
+      "note": "K-way merge"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of K-way merge as a focused rule that replaces guesswork with structure. Variant of k-way merge for recognizing and solving structured cases. Remember this rule while scanning clues: The top is always the extreme. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Heaps do not support fast arbitrary search or deletion without lazy tracking."
+  },
+  {
+    "id": "DS.HP.3",
+    "slug": "ds-hp-3",
+    "name": "Two heaps (running median, sliding median)",
+    "parent_id": "DS.HP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Two heaps (running median, sliding median)",
+    "signals": [
+      "Two heaps (running median, sliding median)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "rebalancing after each insert"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "295",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "480",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "cses",
+        "source_id": "1077",
+        "title": "Sliding Window Cost",
+        "url": "https://cses.fi/problemset/task/1077/",
+        "verified": true
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Two heaps (running median, sliding median)",
+    "short_title": "Two heaps (running median, sliding median)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2830,
+    "summary": "Variant of two heaps (running median, sliding median) for recognizing and solving structured cases.",
+    "key_insight": "The top is always the extreme.",
+    "when_not_to_use": "Heaps do not support fast arbitrary search or deletion without lazy tracking.",
+    "viz": "heap",
+    "example_input": {
+      "note": "Two heaps (running median, sliding median)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Two heaps (running median, sliding median) as a focused rule that replaces guesswork with structure. Variant of two heaps (running median, sliding median) for recognizing and solving structured cases. Remember this rule while scanning clues: The top is always the extreme. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Heaps do not support fast arbitrary search or deletion without lazy tracking."
+  },
+  {
+    "id": "DS.HP.4",
+    "slug": "ds-hp-4",
+    "name": "Scheduling and greedy with heap",
+    "parent_id": "DS.HP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Scheduling and greedy with heap",
+    "signals": [
+      "Scheduling and greedy with heap"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "253",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "502",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "621",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "871",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1353",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Scheduling and greedy with heap",
+    "short_title": "Scheduling and greedy with heap",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2831,
+    "summary": "Variant of scheduling and greedy with heap for recognizing and solving structured cases.",
+    "key_insight": "The top is always the extreme.",
+    "when_not_to_use": "Heaps do not support fast arbitrary search or deletion without lazy tracking.",
+    "viz": "heap",
+    "example_input": {
+      "note": "Scheduling and greedy with heap"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Scheduling and greedy with heap as a focused rule that replaces guesswork with structure. Variant of scheduling and greedy with heap for recognizing and solving structured cases. Remember this rule while scanning clues: The top is always the extreme. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Heaps do not support fast arbitrary search or deletion without lazy tracking."
+  },
+  {
+    "id": "DS.HP.5",
+    "slug": "ds-hp-5",
+    "name": "Heap + hashmap, lazy deletion",
+    "parent_id": "DS.HP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Heap + hashmap, lazy deletion",
+    "signals": [
+      "Heap + hashmap, lazy deletion"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "stale entries"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "355",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "480",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Heap + hashmap, lazy deletion",
+    "short_title": "Heap + hashmap, lazy deletion",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2832,
+    "summary": "Variant of heap + hashmap, lazy deletion for recognizing and solving structured cases.",
+    "key_insight": "The top is always the extreme.",
+    "when_not_to_use": "Heaps do not support fast arbitrary search or deletion without lazy tracking.",
+    "viz": "heap",
+    "example_input": {
+      "note": "Heap + hashmap, lazy deletion"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Heap + hashmap, lazy deletion as a focused rule that replaces guesswork with structure. Variant of heap + hashmap, lazy deletion for recognizing and solving structured cases. Remember this rule while scanning clues: The top is always the extreme. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Heaps do not support fast arbitrary search or deletion without lazy tracking."
+  },
+  {
+    "id": "DS.HP.6",
+    "slug": "ds-hp-6",
+    "name": "Dijkstra-style relaxation",
+    "parent_id": "DS.HP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Dijkstra-style relaxation",
+    "signals": [
+      "Dijkstra-style relaxation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Dijkstra-style relaxation",
+    "short_title": "Dijkstra-style relaxation",
+    "see_also": [
+      "GRA.SP.1"
+    ],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2833,
+    "summary": "Variant of dijkstra-style relaxation for recognizing and solving structured cases.",
+    "key_insight": "The top is always the extreme.",
+    "when_not_to_use": "Heaps do not support fast arbitrary search or deletion without lazy tracking.",
+    "viz": "heap",
+    "example_input": {
+      "note": "Dijkstra-style relaxation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Dijkstra-style relaxation as a focused rule that replaces guesswork with structure. Variant of dijkstra-style relaxation for recognizing and solving structured cases. Remember this rule while scanning clues: The top is always the extreme. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Heaps do not support fast arbitrary search or deletion without lazy tracking."
+  },
+  {
+    "id": "DS.HP.7",
+    "slug": "ds-hp-7",
+    "name": "Event simulation",
+    "parent_id": "DS.HP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Event simulation",
+    "signals": [
+      "Event simulation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1229",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1834",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Event simulation",
+    "short_title": "Event simulation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2834,
+    "summary": "Variant of event simulation for recognizing and solving structured cases.",
+    "key_insight": "The top is always the extreme.",
+    "when_not_to_use": "Heaps do not support fast arbitrary search or deletion without lazy tracking.",
+    "viz": "heap",
+    "example_input": {
+      "note": "Event simulation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Event simulation as a focused rule that replaces guesswork with structure. Variant of event simulation for recognizing and solving structured cases. Remember this rule while scanning clues: The top is always the extreme. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Heaps do not support fast arbitrary search or deletion without lazy tracking."
+  },
+  {
+    "id": "DS.HP.8",
+    "slug": "ds-hp-8",
+    "name": "Heap sort / build-heap complexity",
+    "parent_id": "DS.HP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Heap sort / build-heap complexity",
+    "signals": [
+      "Heap sort / build-heap complexity"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "O(n) build"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Heap sort / build-heap complexity",
+    "short_title": "Heap sort / build-heap complexity",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2835,
+    "summary": "Variant of heap sort / build-heap complexity for recognizing and solving structured cases.",
+    "key_insight": "The top is always the extreme.",
+    "when_not_to_use": "Heaps do not support fast arbitrary search or deletion without lazy tracking.",
+    "viz": "heap",
+    "example_input": {
+      "note": "Heap sort / build-heap complexity"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Heap sort / build-heap complexity as a focused rule that replaces guesswork with structure. Variant of heap sort / build-heap complexity for recognizing and solving structured cases. Remember this rule while scanning clues: The top is always the extreme. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Heaps do not support fast arbitrary search or deletion without lazy tracking."
+  },
+  {
+    "id": "DS.HP.9",
+    "slug": "ds-hp-9",
+    "name": "Custom priority comparators / tuples",
+    "parent_id": "DS.HP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Custom priority comparators / tuples",
+    "signals": [
+      "Custom priority comparators / tuples"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "692",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "767",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Custom priority comparators / tuples",
+    "short_title": "Custom priority comparators / tuples",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2836,
+    "summary": "Variant of custom priority comparators / tuples for recognizing and solving structured cases.",
+    "key_insight": "The top is always the extreme.",
+    "when_not_to_use": "Heaps do not support fast arbitrary search or deletion without lazy tracking.",
+    "viz": "heap",
+    "example_input": {
+      "note": "Custom priority comparators / tuples"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Custom priority comparators / tuples as a focused rule that replaces guesswork with structure. Variant of custom priority comparators / tuples for recognizing and solving structured cases. Remember this rule while scanning clues: The top is always the extreme. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Heaps do not support fast arbitrary search or deletion without lazy tracking."
+  },
+  {
+    "id": "DS.UF",
+    "slug": "ds-uf",
+    "name": "Disjoint set union",
+    "parent_id": "DS",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Disjoint set union",
+    "signals": [
+      "Disjoint set union"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Disjoint set union",
+    "short_title": "Disjoint set union",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3800,
+    "summary": "Track which items share a group and merge groups quickly.",
+    "key_insight": "Each group has one root.",
+    "when_not_to_use": "Standard union-find cannot split groups back apart without rollback or offline tricks.",
+    "viz": "graph",
+    "explain_md": "Think of Disjoint set union as a focused rule that replaces guesswork with structure. Track which items share a group and merge groups quickly. Remember this rule while scanning clues: Each group has one root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Standard union-find cannot split groups back apart without rollback or offline tricks.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Disjoint set union"
+    }
+  },
+  {
+    "id": "DS.UF.1",
+    "slug": "ds-uf-1",
+    "name": "connectivity and components count",
+    "parent_id": "DS.UF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "connectivity and components count",
+    "signals": [
+      "connectivity and components count"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "323",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "547",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "connectivity and components count",
+    "short_title": "connectivity and components count",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3837,
+    "summary": "Variant of connectivity and components count for recognizing and solving structured cases.",
+    "key_insight": "Each group has one root.",
+    "when_not_to_use": "Standard union-find cannot split groups back apart without rollback or offline tricks.",
+    "viz": "graph",
+    "example_input": {
+      "note": "connectivity and components count"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of connectivity and components count as a focused rule that replaces guesswork with structure. Variant of connectivity and components count for recognizing and solving structured cases. Remember this rule while scanning clues: Each group has one root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Standard union-find cannot split groups back apart without rollback or offline tricks."
+  },
+  {
+    "id": "DS.UF.2",
+    "slug": "ds-uf-2",
+    "name": "redundant connection / cycle detection",
+    "parent_id": "DS.UF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "redundant connection / cycle detection",
+    "signals": [
+      "redundant connection / cycle detection"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "684",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "685",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "redundant connection / cycle detection",
+    "short_title": "redundant connection / cycle detection",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3838,
+    "summary": "Variant of redundant connection / cycle detection for recognizing and solving structured cases.",
+    "key_insight": "Each group has one root.",
+    "when_not_to_use": "Standard union-find cannot split groups back apart without rollback or offline tricks.",
+    "viz": "graph",
+    "example_input": {
+      "note": "redundant connection / cycle detection"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of redundant connection / cycle detection as a focused rule that replaces guesswork with structure. Variant of redundant connection / cycle detection for recognizing and solving structured cases. Remember this rule while scanning clues: Each group has one root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Standard union-find cannot split groups back apart without rollback or offline tricks."
+  },
+  {
+    "id": "DS.UF.3",
+    "slug": "ds-uf-3",
+    "name": "accounts merge / equivalence classes",
+    "parent_id": "DS.UF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "accounts merge / equivalence classes",
+    "signals": [
+      "accounts merge / equivalence classes"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "721",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "990",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1202",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "accounts merge / equivalence classes",
+    "short_title": "accounts merge / equivalence classes",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3839,
+    "summary": "Variant of accounts merge / equivalence classes for recognizing and solving structured cases.",
+    "key_insight": "Each group has one root.",
+    "when_not_to_use": "Standard union-find cannot split groups back apart without rollback or offline tricks.",
+    "viz": "graph",
+    "example_input": {
+      "note": "accounts merge / equivalence classes"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of accounts merge / equivalence classes as a focused rule that replaces guesswork with structure. Variant of accounts merge / equivalence classes for recognizing and solving structured cases. Remember this rule while scanning clues: Each group has one root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Standard union-find cannot split groups back apart without rollback or offline tricks."
+  },
+  {
+    "id": "DS.UF.4",
+    "slug": "ds-uf-4",
+    "name": "grid DSU",
+    "parent_id": "DS.UF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "grid DSU",
+    "signals": [
+      "grid DSU"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "200",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "grid DSU",
+    "short_title": "grid DSU",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3840,
+    "summary": "Variant of grid dsu for recognizing and solving structured cases.",
+    "key_insight": "Each group has one root.",
+    "when_not_to_use": "Standard union-find cannot split groups back apart without rollback or offline tricks.",
+    "viz": "graph",
+    "example_input": {
+      "note": "grid DSU"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of grid DSU as a focused rule that replaces guesswork with structure. Variant of grid dsu for recognizing and solving structured cases. Remember this rule while scanning clues: Each group has one root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Standard union-find cannot split groups back apart without rollback or offline tricks."
+  },
+  {
+    "id": "DS.UF.5",
+    "slug": "ds-uf-5",
+    "name": "Kruskal's MST",
+    "parent_id": "DS.UF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Kruskal's MST",
+    "signals": [
+      "Kruskal's MST"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1135",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1489",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1584",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Kruskal's MST",
+    "short_title": "Kruskal's MST",
+    "see_also": [
+      "GRA.MS.1"
+    ],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3841,
+    "summary": "Variant of kruskal's mst for recognizing and solving structured cases.",
+    "key_insight": "Each group has one root.",
+    "when_not_to_use": "Standard union-find cannot split groups back apart without rollback or offline tricks.",
+    "viz": "graph",
+    "example_input": {
+      "note": "Kruskal's MST"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Kruskal's MST as a focused rule that replaces guesswork with structure. Variant of kruskal's mst for recognizing and solving structured cases. Remember this rule while scanning clues: Each group has one root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Standard union-find cannot split groups back apart without rollback or offline tricks."
+  },
+  {
+    "id": "DS.UF.6",
+    "slug": "ds-uf-6",
+    "name": "weighted DSU",
+    "parent_id": "DS.UF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "weighted DSU",
+    "signals": [
+      "weighted DSU"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "399",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "weighted DSU",
+    "short_title": "weighted DSU",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3842,
+    "summary": "Variant of weighted dsu for recognizing and solving structured cases.",
+    "key_insight": "Each group has one root.",
+    "when_not_to_use": "Standard union-find cannot split groups back apart without rollback or offline tricks.",
+    "viz": "graph",
+    "example_input": {
+      "note": "weighted DSU"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of weighted DSU as a focused rule that replaces guesswork with structure. Variant of weighted dsu for recognizing and solving structured cases. Remember this rule while scanning clues: Each group has one root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Standard union-find cannot split groups back apart without rollback or offline tricks."
+  },
+  {
+    "id": "DS.UF.7",
+    "slug": "ds-uf-7",
+    "name": "DSU with rollback and offline queries",
+    "parent_id": "DS.UF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "DSU with rollback and offline queries",
+    "signals": [
+      "DSU with rollback and offline queries"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "DSU with rollback and offline queries",
+    "short_title": "DSU with rollback and offline queries",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3843,
+    "summary": "Variant of dsu with rollback and offline queries for recognizing and solving structured cases.",
+    "key_insight": "Each group has one root.",
+    "when_not_to_use": "Standard union-find cannot split groups back apart without rollback or offline tricks.",
+    "viz": "graph",
+    "example_input": {
+      "note": "DSU with rollback and offline queries"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of DSU with rollback and offline queries as a focused rule that replaces guesswork with structure. Variant of dsu with rollback and offline queries for recognizing and solving structured cases. Remember this rule while scanning clues: Each group has one root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Standard union-find cannot split groups back apart without rollback or offline tricks."
+  },
+  {
+    "id": "DS.UF.8",
+    "slug": "ds-uf-8",
+    "name": "DSU for bipartite check",
+    "parent_id": "DS.UF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "DSU for bipartite check",
+    "signals": [
+      "DSU for bipartite check"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "DSU for bipartite check",
+    "short_title": "DSU for bipartite check",
+    "see_also": [
+      "GRA.BP.1"
+    ],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3844,
+    "summary": "Variant of dsu for bipartite check for recognizing and solving structured cases.",
+    "key_insight": "Each group has one root.",
+    "when_not_to_use": "Standard union-find cannot split groups back apart without rollback or offline tricks.",
+    "viz": "graph",
+    "example_input": {
+      "note": "DSU for bipartite check"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of DSU for bipartite check as a focused rule that replaces guesswork with structure. Variant of dsu for bipartite check for recognizing and solving structured cases. Remember this rule while scanning clues: Each group has one root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Standard union-find cannot split groups back apart without rollback or offline tricks."
+  },
+  {
+    "id": "DS.UF.9",
+    "slug": "ds-uf-9",
+    "name": "stones/regions problems",
+    "parent_id": "DS.UF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "stones/regions problems",
+    "signals": [
+      "stones/regions problems"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "765",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "924",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "947",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "959",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "stones/regions problems",
+    "short_title": "stones/regions problems",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 7,
+    "path_order": 3845,
+    "summary": "Variant of stones/regions problems for recognizing and solving structured cases.",
+    "key_insight": "Each group has one root.",
+    "when_not_to_use": "Standard union-find cannot split groups back apart without rollback or offline tricks.",
+    "viz": "graph",
+    "example_input": {
+      "note": "stones/regions problems"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of stones/regions problems as a focused rule that replaces guesswork with structure. Variant of stones/regions problems for recognizing and solving structured cases. Remember this rule while scanning clues: Each group has one root. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Standard union-find cannot split groups back apart without rollback or offline tricks."
+  },
+  {
+    "id": "DS.HS",
+    "slug": "ds-hs",
+    "name": "Hash-based design and caches",
+    "parent_id": "DS",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Hash-based design and caches",
+    "signals": [
+      "Hash-based design and caches"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Hash-based design and caches",
+    "short_title": "Hash-based design and caches",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2900,
+    "summary": "Combine a hash map with a list for constant-time cache operations.",
+    "key_insight": "The map finds, the list orders.",
+    "when_not_to_use": "Check eviction tie-breaking rules carefully (LRU vs LFU).",
+    "viz": "hashmap",
+    "explain_md": "Think of Hash-based design and caches as a focused rule that replaces guesswork with structure. Combine a hash map with a list for constant-time cache operations. Remember this rule while scanning clues: The map finds, the list orders. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check eviction tie-breaking rules carefully (LRU vs LFU).",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Hash-based design and caches"
+    }
+  },
+  {
+    "id": "DS.HS.1",
+    "slug": "ds-hs-1",
+    "name": "LRU cache",
+    "parent_id": "DS.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "LRU cache",
+    "signals": [
+      "LRU cache"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "146",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "LRU cache",
+    "short_title": "LRU cache",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2946,
+    "summary": "Variant of lru cache for recognizing and solving structured cases.",
+    "key_insight": "The map finds, the list orders.",
+    "when_not_to_use": "Check eviction tie-breaking rules carefully (LRU vs LFU).",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "LRU cache"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of LRU cache as a focused rule that replaces guesswork with structure. Variant of lru cache for recognizing and solving structured cases. Remember this rule while scanning clues: The map finds, the list orders. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check eviction tie-breaking rules carefully (LRU vs LFU)."
+  },
+  {
+    "id": "DS.HS.2",
+    "slug": "ds-hs-2",
+    "name": "LFU cache",
+    "parent_id": "DS.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "LFU cache",
+    "signals": [
+      "LFU cache"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "460",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "LFU cache",
+    "short_title": "LFU cache",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2947,
+    "summary": "Variant of lfu cache for recognizing and solving structured cases.",
+    "key_insight": "The map finds, the list orders.",
+    "when_not_to_use": "Check eviction tie-breaking rules carefully (LRU vs LFU).",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "LFU cache"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of LFU cache as a focused rule that replaces guesswork with structure. Variant of lfu cache for recognizing and solving structured cases. Remember this rule while scanning clues: The map finds, the list orders. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check eviction tie-breaking rules carefully (LRU vs LFU)."
+  },
+  {
+    "id": "DS.HS.3",
+    "slug": "ds-hs-3",
+    "name": "randomized set with O(1) ops",
+    "parent_id": "DS.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "randomized set with O(1) ops",
+    "signals": [
+      "randomized set with O(1) ops"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "380",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "381",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "randomized set with O(1) ops",
+    "short_title": "randomized set with O(1) ops",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2948,
+    "summary": "Variant of randomized set with o(1) ops for recognizing and solving structured cases.",
+    "key_insight": "The map finds, the list orders.",
+    "when_not_to_use": "Check eviction tie-breaking rules carefully (LRU vs LFU).",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "randomized set with O(1) ops"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of randomized set with O(1) ops as a focused rule that replaces guesswork with structure. Variant of randomized set with o(1) ops for recognizing and solving structured cases. Remember this rule while scanning clues: The map finds, the list orders. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check eviction tie-breaking rules carefully (LRU vs LFU)."
+  },
+  {
+    "id": "DS.HS.4",
+    "slug": "ds-hs-4",
+    "name": "hash map/set implementation",
+    "parent_id": "DS.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "hash map/set implementation",
+    "signals": [
+      "hash map/set implementation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "705",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "706",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "hash map/set implementation",
+    "short_title": "hash map/set implementation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2949,
+    "summary": "Variant of hash map/set implementation for recognizing and solving structured cases.",
+    "key_insight": "The map finds, the list orders.",
+    "when_not_to_use": "Check eviction tie-breaking rules carefully (LRU vs LFU).",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "hash map/set implementation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of hash map/set implementation as a focused rule that replaces guesswork with structure. Variant of hash map/set implementation for recognizing and solving structured cases. Remember this rule while scanning clues: The map finds, the list orders. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check eviction tie-breaking rules carefully (LRU vs LFU)."
+  },
+  {
+    "id": "DS.HS.5",
+    "slug": "ds-hs-5",
+    "name": "time-based key-value and snapshot structures",
+    "parent_id": "DS.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "time-based key-value and snapshot structures",
+    "signals": [
+      "time-based key-value and snapshot structures"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "981",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1146",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "time-based key-value and snapshot structures",
+    "short_title": "time-based key-value and snapshot structures",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2950,
+    "summary": "Variant of time-based key-value and snapshot structures for recognizing and solving structured cases.",
+    "key_insight": "The map finds, the list orders.",
+    "when_not_to_use": "Check eviction tie-breaking rules carefully (LRU vs LFU).",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "time-based key-value and snapshot structures"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of time-based key-value and snapshot structures as a focused rule that replaces guesswork with structure. Variant of time-based key-value and snapshot structures for recognizing and solving structured cases. Remember this rule while scanning clues: The map finds, the list orders. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check eviction tie-breaking rules carefully (LRU vs LFU)."
+  },
+  {
+    "id": "DS.HS.6",
+    "slug": "ds-hs-6",
+    "name": "all-O(1) structures",
+    "parent_id": "DS.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "all-O(1) structures",
+    "signals": [
+      "all-O(1) structures"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "432",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "all-O(1) structures",
+    "short_title": "all-O(1) structures",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2951,
+    "summary": "Variant of all-o(1) structures for recognizing and solving structured cases.",
+    "key_insight": "The map finds, the list orders.",
+    "when_not_to_use": "Check eviction tie-breaking rules carefully (LRU vs LFU).",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "all-O(1) structures"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of all-O(1) structures as a focused rule that replaces guesswork with structure. Variant of all-o(1) structures for recognizing and solving structured cases. Remember this rule while scanning clues: The map finds, the list orders. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check eviction tie-breaking rules carefully (LRU vs LFU)."
+  },
+  {
+    "id": "DS.HS.7",
+    "slug": "ds-hs-7",
+    "name": "rolling hash",
+    "parent_id": "DS.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "rolling hash",
+    "signals": [
+      "rolling hash"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "rolling hash",
+    "short_title": "rolling hash",
+    "see_also": [
+      "STR.HS.1"
+    ],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2952,
+    "summary": "Variant of rolling hash for recognizing and solving structured cases.",
+    "key_insight": "The map finds, the list orders.",
+    "when_not_to_use": "Check eviction tie-breaking rules carefully (LRU vs LFU).",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "rolling hash"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of rolling hash as a focused rule that replaces guesswork with structure. Variant of rolling hash for recognizing and solving structured cases. Remember this rule while scanning clues: The map finds, the list orders. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check eviction tie-breaking rules carefully (LRU vs LFU)."
+  },
+  {
+    "id": "DS.HS.8",
+    "slug": "ds-hs-8",
+    "name": "consistent hashing and hash functions",
+    "parent_id": "DS.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "consistent hashing and hash functions",
+    "signals": [
+      "consistent hashing and hash functions"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "consistent hashing and hash functions",
+    "short_title": "consistent hashing and hash functions",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2953,
+    "summary": "Variant of consistent hashing and hash functions for recognizing and solving structured cases.",
+    "key_insight": "The map finds, the list orders.",
+    "when_not_to_use": "Check eviction tie-breaking rules carefully (LRU vs LFU).",
+    "viz": "hashmap",
+    "example_input": {
+      "note": "consistent hashing and hash functions"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of consistent hashing and hash functions as a focused rule that replaces guesswork with structure. Variant of consistent hashing and hash functions for recognizing and solving structured cases. Remember this rule while scanning clues: The map finds, the list orders. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check eviction tie-breaking rules carefully (LRU vs LFU)."
+  },
+  {
+    "id": "DS.OR",
+    "slug": "ds-or",
+    "name": "Ordered structures",
+    "parent_id": "DS",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Ordered structures",
+    "signals": [
+      "Ordered structures"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Ordered structures",
+    "short_title": "Ordered structures",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6300,
+    "summary": "Keep items sorted to query nearest smaller or larger values quickly.",
+    "key_insight": "Floor and ceiling in logarithmic time.",
+    "when_not_to_use": "Hash maps are simpler when ordering queries are not required.",
+    "viz": "number_line",
+    "explain_md": "Think of Ordered structures as a focused rule that replaces guesswork with structure. Keep items sorted to query nearest smaller or larger values quickly. Remember this rule while scanning clues: Floor and ceiling in logarithmic time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Hash maps are simpler when ordering queries are not required.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Ordered structures"
+    }
+  },
+  {
+    "id": "DS.OR.1",
+    "slug": "ds-or-1",
+    "name": "TreeMap/TreeSet floor/ceiling",
+    "parent_id": "DS.OR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "TreeMap/TreeSet floor/ceiling",
+    "signals": [
+      "TreeMap/TreeSet floor/ceiling"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "220",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "729",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "731",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "732",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "TreeMap/TreeSet floor/ceiling",
+    "short_title": "TreeMap/TreeSet floor/ceiling",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6354,
+    "summary": "Variant of treemap/treeset floor/ceiling for recognizing and solving structured cases.",
+    "key_insight": "Floor and ceiling in logarithmic time.",
+    "when_not_to_use": "Hash maps are simpler when ordering queries are not required.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "TreeMap/TreeSet floor/ceiling"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of TreeMap/TreeSet floor/ceiling as a focused rule that replaces guesswork with structure. Variant of treemap/treeset floor/ceiling for recognizing and solving structured cases. Remember this rule while scanning clues: Floor and ceiling in logarithmic time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Hash maps are simpler when ordering queries are not required."
+  },
+  {
+    "id": "DS.OR.2",
+    "slug": "ds-or-2",
+    "name": "order statistics",
+    "parent_id": "DS.OR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "order statistics",
+    "signals": [
+      "order statistics"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "315",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1649",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "order statistics",
+    "short_title": "order statistics",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6355,
+    "summary": "Variant of order statistics for recognizing and solving structured cases.",
+    "key_insight": "Floor and ceiling in logarithmic time.",
+    "when_not_to_use": "Hash maps are simpler when ordering queries are not required.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "order statistics"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of order statistics as a focused rule that replaces guesswork with structure. Variant of order statistics for recognizing and solving structured cases. Remember this rule while scanning clues: Floor and ceiling in logarithmic time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Hash maps are simpler when ordering queries are not required."
+  },
+  {
+    "id": "DS.OR.3",
+    "slug": "ds-or-3",
+    "name": "sliding window median",
+    "parent_id": "DS.OR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "sliding window median",
+    "signals": [
+      "sliding window median"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "480",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "sliding window median",
+    "short_title": "sliding window median",
+    "see_also": [
+      "ARR.SW.7"
+    ],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6356,
+    "summary": "Variant of sliding window median for recognizing and solving structured cases.",
+    "key_insight": "Floor and ceiling in logarithmic time.",
+    "when_not_to_use": "Hash maps are simpler when ordering queries are not required.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "sliding window median"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of sliding window median as a focused rule that replaces guesswork with structure. Variant of sliding window median for recognizing and solving structured cases. Remember this rule while scanning clues: Floor and ceiling in logarithmic time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Hash maps are simpler when ordering queries are not required."
+  },
+  {
+    "id": "DS.OR.4",
+    "slug": "ds-or-4",
+    "name": "skip lists and balanced trees",
+    "parent_id": "DS.OR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "skip lists and balanced trees",
+    "signals": [
+      "skip lists and balanced trees"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "skip lists and balanced trees",
+    "short_title": "skip lists and balanced trees",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6357,
+    "summary": "Variant of skip lists and balanced trees for recognizing and solving structured cases.",
+    "key_insight": "Floor and ceiling in logarithmic time.",
+    "when_not_to_use": "Hash maps are simpler when ordering queries are not required.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "skip lists and balanced trees"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of skip lists and balanced trees as a focused rule that replaces guesswork with structure. Variant of skip lists and balanced trees for recognizing and solving structured cases. Remember this rule while scanning clues: Floor and ceiling in logarithmic time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Hash maps are simpler when ordering queries are not required."
+  },
+  {
+    "id": "DS.OR.5",
+    "slug": "ds-or-5",
+    "name": "policy-based structures (C++ ordered_set). LC tag ordered-set",
+    "parent_id": "DS.OR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "policy-based structures (C++ ordered_set). LC tag ordered-set",
+    "signals": [
+      "policy-based structures (C++ ordered_set). LC tag ordered-set"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "policy-based structures (C++ ordered_set). LC tag ordered-set",
+    "short_title": "Policy-based ordered structures",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6358,
+    "summary": "Variant of policy-based ordered structures for recognizing and solving structured cases.",
+    "key_insight": "Floor and ceiling in logarithmic time.",
+    "when_not_to_use": "Hash maps are simpler when ordering queries are not required.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Policy-based ordered structures"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Policy-based ordered structures as a focused rule that replaces guesswork with structure. Variant of policy-based ordered structures for recognizing and solving structured cases. Remember this rule while scanning clues: Floor and ceiling in logarithmic time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Hash maps are simpler when ordering queries are not required."
+  },
+  {
+    "id": "DS.SD",
+    "slug": "ds-sd",
+    "name": "Design problems (class and API design)",
+    "parent_id": "DS",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Design problems (class and API design)",
+    "signals": [
+      "Design problems (class and API design)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Design problems (class and API design)",
+    "short_title": "Design problems (class and API design)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6400,
+    "summary": "Build a small class whose operations must each stay fast.",
+    "key_insight": "Pick one structure per operation.",
+    "when_not_to_use": "Verify edge cases on empty structures and duplicate keys.",
+    "viz": "concept",
+    "explain_md": "Think of Design problems (class and API design) as a focused rule that replaces guesswork with structure. Build a small class whose operations must each stay fast. Remember this rule while scanning clues: Pick one structure per operation. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify edge cases on empty structures and duplicate keys.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Design problems (class and API design)"
+    }
+  },
+  {
+    "id": "DS.SD.1",
+    "slug": "ds-sd-1",
+    "name": "iterators",
+    "parent_id": "DS.SD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "iterators",
+    "signals": [
+      "iterators"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "173",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "284",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "341",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "iterators",
+    "short_title": "iterators",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6459,
+    "summary": "Variant of iterators for recognizing and solving structured cases.",
+    "key_insight": "Pick one structure per operation.",
+    "when_not_to_use": "Verify edge cases on empty structures and duplicate keys.",
+    "viz": "concept",
+    "example_input": {
+      "note": "iterators"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of iterators as a focused rule that replaces guesswork with structure. Variant of iterators for recognizing and solving structured cases. Remember this rule while scanning clues: Pick one structure per operation. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify edge cases on empty structures and duplicate keys."
+  },
+  {
+    "id": "DS.SD.2",
+    "slug": "ds-sd-2",
+    "name": "stacks and queues with extra ops",
+    "parent_id": "DS.SD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "stacks and queues with extra ops",
+    "signals": [
+      "stacks and queues with extra ops"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "155",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "225",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "232",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "895",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "stacks and queues with extra ops",
+    "short_title": "stacks and queues with extra ops",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6460,
+    "summary": "Variant of stacks and queues with extra ops for recognizing and solving structured cases.",
+    "key_insight": "Pick one structure per operation.",
+    "when_not_to_use": "Verify edge cases on empty structures and duplicate keys.",
+    "viz": "concept",
+    "example_input": {
+      "note": "stacks and queues with extra ops"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of stacks and queues with extra ops as a focused rule that replaces guesswork with structure. Variant of stacks and queues with extra ops for recognizing and solving structured cases. Remember this rule while scanning clues: Pick one structure per operation. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify edge cases on empty structures and duplicate keys."
+  },
+  {
+    "id": "DS.SD.3",
+    "slug": "ds-sd-3",
+    "name": "feeds and counters",
+    "parent_id": "DS.SD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "feeds and counters",
+    "signals": [
+      "feeds and counters"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "355",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "359",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "362",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "933",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "feeds and counters",
+    "short_title": "feeds and counters",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6461,
+    "summary": "Variant of feeds and counters for recognizing and solving structured cases.",
+    "key_insight": "Pick one structure per operation.",
+    "when_not_to_use": "Verify edge cases on empty structures and duplicate keys.",
+    "viz": "concept",
+    "example_input": {
+      "note": "feeds and counters"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of feeds and counters as a focused rule that replaces guesswork with structure. Variant of feeds and counters for recognizing and solving structured cases. Remember this rule while scanning clues: Pick one structure per operation. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify edge cases on empty structures and duplicate keys."
+  },
+  {
+    "id": "DS.SD.4",
+    "slug": "ds-sd-4",
+    "name": "file systems and tries as design",
+    "parent_id": "DS.SD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "file systems and tries as design",
+    "signals": [
+      "file systems and tries as design"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "588",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "file systems and tries as design",
+    "short_title": "file systems and tries as design",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6462,
+    "summary": "Variant of file systems and tries as design for recognizing and solving structured cases.",
+    "key_insight": "Pick one structure per operation.",
+    "when_not_to_use": "Verify edge cases on empty structures and duplicate keys.",
+    "viz": "concept",
+    "example_input": {
+      "note": "file systems and tries as design"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of file systems and tries as design as a focused rule that replaces guesswork with structure. Variant of file systems and tries as design for recognizing and solving structured cases. Remember this rule while scanning clues: Pick one structure per operation. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify edge cases on empty structures and duplicate keys."
+  },
+  {
+    "id": "DS.SD.5",
+    "slug": "ds-sd-5",
+    "name": "circular buffers",
+    "parent_id": "DS.SD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "circular buffers",
+    "signals": [
+      "circular buffers"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "622",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "641",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "circular buffers",
+    "short_title": "circular buffers",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6463,
+    "summary": "Variant of circular buffers for recognizing and solving structured cases.",
+    "key_insight": "Pick one structure per operation.",
+    "when_not_to_use": "Verify edge cases on empty structures and duplicate keys.",
+    "viz": "concept",
+    "example_input": {
+      "note": "circular buffers"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of circular buffers as a focused rule that replaces guesswork with structure. Variant of circular buffers for recognizing and solving structured cases. Remember this rule while scanning clues: Pick one structure per operation. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify edge cases on empty structures and duplicate keys."
+  },
+  {
+    "id": "DS.SD.6",
+    "slug": "ds-sd-6",
+    "name": "data stream problems",
+    "parent_id": "DS.SD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "data stream problems",
+    "signals": [
+      "data stream problems"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "data stream problems",
+    "short_title": "data stream problems",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6464,
+    "summary": "Variant of data stream problems for recognizing and solving structured cases.",
+    "key_insight": "Pick one structure per operation.",
+    "when_not_to_use": "Verify edge cases on empty structures and duplicate keys.",
+    "viz": "concept",
+    "example_input": {
+      "note": "data stream problems"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of data stream problems as a focused rule that replaces guesswork with structure. Variant of data stream problems for recognizing and solving structured cases. Remember this rule while scanning clues: Pick one structure per operation. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify edge cases on empty structures and duplicate keys."
+  },
+  {
+    "id": "DS.SD.7",
+    "slug": "ds-sd-7",
+    "name": "game design (tic-tac-toe, snake) as simulation",
+    "parent_id": "DS.SD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "game design (tic-tac-toe, snake) as simulation",
+    "signals": [
+      "game design (tic-tac-toe, snake) as simulation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "game design (tic-tac-toe, snake) as simulation",
+    "short_title": "game design (tic-tac-toe, snake) as simulation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6465,
+    "summary": "Variant of game design (tic-tac-toe, snake) as simulation for recognizing and solving structured cases.",
+    "key_insight": "Pick one structure per operation.",
+    "when_not_to_use": "Verify edge cases on empty structures and duplicate keys.",
+    "viz": "concept",
+    "example_input": {
+      "note": "game design (tic-tac-toe, snake) as simulation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of game design (tic-tac-toe, snake) as simulation as a focused rule that replaces guesswork with structure. Variant of game design (tic-tac-toe, snake) as simulation for recognizing and solving structured cases. Remember this rule while scanning clues: Pick one structure per operation. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify edge cases on empty structures and duplicate keys."
+  },
+  {
+    "id": "DS.SD.8",
+    "slug": "ds-sd-8",
+    "name": "concurrency-flavored design",
+    "parent_id": "DS.SD",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "concurrency-flavored design",
+    "signals": [
+      "concurrency-flavored design"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "concurrency-flavored design",
+    "short_title": "concurrency-flavored design",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 6466,
+    "summary": "Variant of concurrency-flavored design for recognizing and solving structured cases.",
+    "key_insight": "Pick one structure per operation.",
+    "when_not_to_use": "Verify edge cases on empty structures and duplicate keys.",
+    "viz": "concept",
+    "example_input": {
+      "note": "concurrency-flavored design"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of concurrency-flavored design as a focused rule that replaces guesswork with structure. Variant of concurrency-flavored design for recognizing and solving structured cases. Remember this rule while scanning clues: Pick one structure per operation. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify edge cases on empty structures and duplicate keys."
+  },
+  {
+    "id": "DS.SG",
+    "slug": "ds-sg",
+    "name": "Segment tree, Fenwick tree, sparse table, sqrt decomposition",
+    "parent_id": "DS",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Segment tree, Fenwick tree, sparse table, sqrt decomposition",
+    "signals": [
+      "Segment tree, Fenwick tree, sparse table, sqrt decomposition"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Segment tree, Fenwick tree, sparse table, sqrt decomposition",
+    "short_title": "Segment tree, Fenwick tree, sparse table, sqrt decomposition",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 14,
+    "path_order": 99900,
+    "summary": "Apply segment tree, fenwick tree, sparse table, sqrt decomposition to cut repeated work.",
+    "key_insight": "Spot the key invariant or state before coding.",
+    "when_not_to_use": "Verify constraints before choosing a heavy template.",
+    "viz": "concept",
+    "explain_md": "Think of Segment tree, Fenwick tree, sparse table, sqrt decomposition as a focused rule that replaces guesswork with structure. Apply segment tree, fenwick tree, sparse table, sqrt decomposition to cut repeated work. Remember this rule while scanning clues: Spot the key invariant or state before coding. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify constraints before choosing a heavy template.",
+    "animation_level": "C",
+    "example_input": {
+      "note": "Segment tree, Fenwick tree, sparse table, sqrt decomposition"
+    }
+  },
+  {
+    "id": "DS.SG.1",
+    "slug": "ds-sg-1",
+    "name": "Segment tree, Fenwick tree, sparse table, sqrt decomposition",
+    "parent_id": "DS.SG",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Segment tree, Fenwick tree, sparse table, sqrt decomposition",
+    "signals": [
+      "Segment tree, Fenwick tree, sparse table, sqrt decomposition"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Segment tree, Fenwick tree, sparse table, sqrt decomposition",
+    "short_title": "Segment tree, Fenwick tree, sparse table, sqrt decomposition",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 14,
+    "path_order": 99967,
+    "summary": "Variant of segment tree, fenwick tree, sparse table, sqrt decomposition for recognizing and solving structured cases.",
+    "key_insight": "Identify the invariant first.",
+    "when_not_to_use": "Check constraints and edge cases first.",
+    "viz": "concept",
+    "example_input": {
+      "note": "Segment tree, Fenwick tree, sparse table, sqrt decomposition"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Segment tree, Fenwick tree, sparse table, sqrt decomposition as a focused rule that replaces guesswork with structure. Variant of segment tree, fenwick tree, sparse table, sqrt decomposition for recognizing and solving structured cases. Remember this rule while scanning clues: Identify the invariant first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check constraints and edge cases first."
+  }
+]

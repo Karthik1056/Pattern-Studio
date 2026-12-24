@@ -1,0 +1,8 @@
+TITLE: Spike Control retry
+SUBPATTERN: Imaginary Window
+DESCRIPTION:
+A single bad reading must be discarded.
+CODE:
+```cpp
+#include <vector>
+int example() { return 0; }

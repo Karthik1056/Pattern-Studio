@@ -1,0 +1,2475 @@
+[
+  {
+    "id": "STR",
+    "slug": "str",
+    "name": "Strings",
+    "parent_id": null,
+    "kind": "domain",
+    "track": "core",
+    "active": true,
+    "definition": "Strings",
+    "signals": [
+      "Strings"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "legacy_name": "Strings",
+    "short_title": "Strings",
+    "see_also": [],
+    "summary": "Domain grouping for strings.",
+    "explain_md": "Think of Strings as a focused rule that replaces guesswork with structure. Domain grouping for strings. Remember this rule while scanning clues: Use the numbered roadmap stages to move from easy to hard. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid studying an entire domain flat; follow stage order.",
+    "key_insight": "Follow roadmap stages from easy to hard.",
+    "when_not_to_use": "Do not tackle Pro patterns before Basic and Core prerequisites.",
+    "viz": "concept",
+    "animation_level": "C"
+  },
+  {
+    "id": "STR.BS",
+    "slug": "str-bs",
+    "name": "String basics and parsing",
+    "parent_id": "STR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "String basics and parsing",
+    "signals": [
+      "String basics and parsing"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "String basics and parsing",
+    "short_title": "String basics and parsing",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 900,
+    "summary": "Split, scan and rebuild text carefully.",
+    "key_insight": "Handle spaces and signs first.",
+    "when_not_to_use": "Guard empty strings, leading zeros and overflow bounds.",
+    "viz": "string",
+    "explain_md": "Think of String basics and parsing as a focused rule that replaces guesswork with structure. Split, scan and rebuild text carefully. Remember this rule while scanning clues: Handle spaces and signs first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard empty strings, leading zeros and overflow bounds.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "String basics and parsing"
+    }
+  },
+  {
+    "id": "STR.BS.1",
+    "slug": "str-bs-1",
+    "name": "reverse/split/join and tokenization",
+    "parent_id": "STR.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "reverse/split/join and tokenization",
+    "signals": [
+      "reverse/split/join and tokenization"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "whitespace, sign, overflow"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "151",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "557",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "reverse/split/join and tokenization",
+    "short_title": "reverse/split/join and tokenization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 934,
+    "summary": "Variant of reverse/split/join and tokenization for recognizing and solving structured cases.",
+    "key_insight": "Handle spaces and signs first.",
+    "when_not_to_use": "Guard empty strings, leading zeros and overflow bounds.",
+    "viz": "string",
+    "example_input": {
+      "note": "reverse/split/join and tokenization"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of reverse/split/join and tokenization as a focused rule that replaces guesswork with structure. Variant of reverse/split/join and tokenization for recognizing and solving structured cases. Remember this rule while scanning clues: Handle spaces and signs first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard empty strings, leading zeros and overflow bounds."
+  },
+  {
+    "id": "STR.BS.2",
+    "slug": "str-bs-2",
+    "name": "atoi / number parsing",
+    "parent_id": "STR.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "atoi / number parsing",
+    "signals": [
+      "atoi / number parsing"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "whitespace, sign, overflow"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "8",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "atoi / number parsing",
+    "short_title": "atoi / number parsing",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 935,
+    "summary": "Variant of atoi / number parsing for recognizing and solving structured cases.",
+    "key_insight": "Handle spaces and signs first.",
+    "when_not_to_use": "Guard empty strings, leading zeros and overflow bounds.",
+    "viz": "string",
+    "example_input": {
+      "note": "atoi / number parsing"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of atoi / number parsing as a focused rule that replaces guesswork with structure. Variant of atoi / number parsing for recognizing and solving structured cases. Remember this rule while scanning clues: Handle spaces and signs first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard empty strings, leading zeros and overflow bounds."
+  },
+  {
+    "id": "STR.BS.3",
+    "slug": "str-bs-3",
+    "name": "compression and run-length",
+    "parent_id": "STR.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "compression and run-length",
+    "signals": [
+      "compression and run-length"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "whitespace, sign, overflow"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "38",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "443",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "compression and run-length",
+    "short_title": "compression and run-length",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 936,
+    "summary": "Variant of compression and run-length for recognizing and solving structured cases.",
+    "key_insight": "Handle spaces and signs first.",
+    "when_not_to_use": "Guard empty strings, leading zeros and overflow bounds.",
+    "viz": "string",
+    "example_input": {
+      "note": "compression and run-length"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of compression and run-length as a focused rule that replaces guesswork with structure. Variant of compression and run-length for recognizing and solving structured cases. Remember this rule while scanning clues: Handle spaces and signs first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard empty strings, leading zeros and overflow bounds."
+  },
+  {
+    "id": "STR.BS.4",
+    "slug": "str-bs-4",
+    "name": "zigzag and formatting",
+    "parent_id": "STR.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "zigzag and formatting",
+    "signals": [
+      "zigzag and formatting"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "whitespace, sign, overflow"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "6",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "68",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "zigzag and formatting",
+    "short_title": "zigzag and formatting",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 937,
+    "summary": "Variant of zigzag and formatting for recognizing and solving structured cases.",
+    "key_insight": "Handle spaces and signs first.",
+    "when_not_to_use": "Guard empty strings, leading zeros and overflow bounds.",
+    "viz": "string",
+    "example_input": {
+      "note": "zigzag and formatting"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of zigzag and formatting as a focused rule that replaces guesswork with structure. Variant of zigzag and formatting for recognizing and solving structured cases. Remember this rule while scanning clues: Handle spaces and signs first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard empty strings, leading zeros and overflow bounds."
+  },
+  {
+    "id": "STR.BS.5",
+    "slug": "str-bs-5",
+    "name": "case and character classes",
+    "parent_id": "STR.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "case and character classes",
+    "signals": [
+      "case and character classes"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "whitespace, sign, overflow"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "case and character classes",
+    "short_title": "case and character classes",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 938,
+    "summary": "Variant of case and character classes for recognizing and solving structured cases.",
+    "key_insight": "Handle spaces and signs first.",
+    "when_not_to_use": "Guard empty strings, leading zeros and overflow bounds.",
+    "viz": "string",
+    "example_input": {
+      "note": "case and character classes"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of case and character classes as a focused rule that replaces guesswork with structure. Variant of case and character classes for recognizing and solving structured cases. Remember this rule while scanning clues: Handle spaces and signs first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard empty strings, leading zeros and overflow bounds."
+  },
+  {
+    "id": "STR.BS.6",
+    "slug": "str-bs-6",
+    "name": "big-number string arithmetic",
+    "parent_id": "STR.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "big-number string arithmetic",
+    "signals": [
+      "big-number string arithmetic"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "whitespace, sign, overflow"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "43",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "67",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "415",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "big-number string arithmetic",
+    "short_title": "big-number string arithmetic",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 2,
+    "path_order": 939,
+    "summary": "Variant of big-number string arithmetic for recognizing and solving structured cases.",
+    "key_insight": "Handle spaces and signs first.",
+    "when_not_to_use": "Guard empty strings, leading zeros and overflow bounds.",
+    "viz": "string",
+    "example_input": {
+      "note": "big-number string arithmetic"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of big-number string arithmetic as a focused rule that replaces guesswork with structure. Variant of big-number string arithmetic for recognizing and solving structured cases. Remember this rule while scanning clues: Handle spaces and signs first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Guard empty strings, leading zeros and overflow bounds."
+  },
+  {
+    "id": "STR.PL",
+    "slug": "str-pl",
+    "name": "Palindromes",
+    "parent_id": "STR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Palindromes",
+    "signals": [
+      "Palindromes"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Palindromes",
+    "short_title": "Palindromes",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5400,
+    "summary": "Expand from centres or use tables to find mirror strings.",
+    "key_insight": "Mirror around a centre.",
+    "when_not_to_use": "Remember both odd-length and even-length centres.",
+    "viz": "string",
+    "explain_md": "Think of Palindromes as a focused rule that replaces guesswork with structure. Expand from centres or use tables to find mirror strings. Remember this rule while scanning clues: Mirror around a centre. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Remember both odd-length and even-length centres.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Palindromes"
+    }
+  },
+  {
+    "id": "STR.PL.1",
+    "slug": "str-pl-1",
+    "name": "expand around center",
+    "parent_id": "STR.PL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "expand around center",
+    "signals": [
+      "expand around center"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "odd vs even centers"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "5",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "647",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "expand around center",
+    "short_title": "expand around center",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5440,
+    "summary": "Variant of expand around center for recognizing and solving structured cases.",
+    "key_insight": "Mirror around a centre.",
+    "when_not_to_use": "Remember both odd-length and even-length centres.",
+    "viz": "string",
+    "example_input": {
+      "note": "expand around center"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of expand around center as a focused rule that replaces guesswork with structure. Variant of expand around center for recognizing and solving structured cases. Remember this rule while scanning clues: Mirror around a centre. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Remember both odd-length and even-length centres."
+  },
+  {
+    "id": "STR.PL.2",
+    "slug": "str-pl-2",
+    "name": "DP table",
+    "parent_id": "STR.PL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "DP table",
+    "signals": [
+      "DP table"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "odd vs even centers"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "132",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "516",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "DP table",
+    "short_title": "DP table",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5441,
+    "summary": "Variant of dp table for recognizing and solving structured cases.",
+    "key_insight": "Mirror around a centre.",
+    "when_not_to_use": "Remember both odd-length and even-length centres.",
+    "viz": "string",
+    "example_input": {
+      "note": "DP table"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of DP table as a focused rule that replaces guesswork with structure. Variant of dp table for recognizing and solving structured cases. Remember this rule while scanning clues: Mirror around a centre. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Remember both odd-length and even-length centres."
+  },
+  {
+    "id": "STR.PL.3",
+    "slug": "str-pl-3",
+    "name": "Manacher's algorithm (cp-algorithms)",
+    "parent_id": "STR.PL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Manacher's algorithm (cp-algorithms)",
+    "signals": [
+      "Manacher's algorithm (cp-algorithms)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "odd vs even centers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Manacher's algorithm (cp-algorithms)",
+    "short_title": "Manacher's algorithm (cp-algorithms)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5442,
+    "summary": "Variant of manacher's algorithm (cp-algorithms) for recognizing and solving structured cases.",
+    "key_insight": "Mirror around a centre.",
+    "when_not_to_use": "Remember both odd-length and even-length centres.",
+    "viz": "string",
+    "example_input": {
+      "note": "Manacher's algorithm (cp-algorithms)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Manacher's algorithm (cp-algorithms) as a focused rule that replaces guesswork with structure. Variant of manacher's algorithm (cp-algorithms) for recognizing and solving structured cases. Remember this rule while scanning clues: Mirror around a centre. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Remember both odd-length and even-length centres."
+  },
+  {
+    "id": "STR.PL.4",
+    "slug": "str-pl-4",
+    "name": "palindromic tree",
+    "parent_id": "STR.PL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "palindromic tree",
+    "signals": [
+      "palindromic tree"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "odd vs even centers"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "palindromic tree",
+    "short_title": "palindromic tree",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5443,
+    "summary": "Variant of palindromic tree for recognizing and solving structured cases.",
+    "key_insight": "Mirror around a centre.",
+    "when_not_to_use": "Remember both odd-length and even-length centres.",
+    "viz": "string",
+    "example_input": {
+      "note": "palindromic tree"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of palindromic tree as a focused rule that replaces guesswork with structure. Variant of palindromic tree for recognizing and solving structured cases. Remember this rule while scanning clues: Mirror around a centre. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Remember both odd-length and even-length centres."
+  },
+  {
+    "id": "STR.PL.5",
+    "slug": "str-pl-5",
+    "name": "palindrome pairs with trie/hash",
+    "parent_id": "STR.PL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "palindrome pairs with trie/hash",
+    "signals": [
+      "palindrome pairs with trie/hash"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "odd vs even centers"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "336",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "palindrome pairs with trie/hash",
+    "short_title": "palindrome pairs with trie/hash",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5444,
+    "summary": "Variant of palindrome pairs with trie/hash for recognizing and solving structured cases.",
+    "key_insight": "Mirror around a centre.",
+    "when_not_to_use": "Remember both odd-length and even-length centres.",
+    "viz": "string",
+    "example_input": {
+      "note": "palindrome pairs with trie/hash"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of palindrome pairs with trie/hash as a focused rule that replaces guesswork with structure. Variant of palindrome pairs with trie/hash for recognizing and solving structured cases. Remember this rule while scanning clues: Mirror around a centre. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Remember both odd-length and even-length centres."
+  },
+  {
+    "id": "STR.PL.6",
+    "slug": "str-pl-6",
+    "name": "shortest palindrome via KMP",
+    "parent_id": "STR.PL",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "shortest palindrome via KMP",
+    "signals": [
+      "shortest palindrome via KMP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "odd vs even centers"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "214",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "shortest palindrome via KMP",
+    "short_title": "shortest palindrome via KMP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5445,
+    "summary": "Variant of shortest palindrome via kmp for recognizing and solving structured cases.",
+    "key_insight": "Mirror around a centre.",
+    "when_not_to_use": "Remember both odd-length and even-length centres.",
+    "viz": "string",
+    "example_input": {
+      "note": "shortest palindrome via KMP"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of shortest palindrome via KMP as a focused rule that replaces guesswork with structure. Variant of shortest palindrome via kmp for recognizing and solving structured cases. Remember this rule while scanning clues: Mirror around a centre. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Remember both odd-length and even-length centres."
+  },
+  {
+    "id": "STR.AN",
+    "slug": "str-an",
+    "name": "Anagram and permutation matching",
+    "parent_id": "STR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Anagram and permutation matching",
+    "signals": [
+      "Anagram and permutation matching"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Anagram and permutation matching",
+    "short_title": "Anagram and permutation matching",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1600,
+    "summary": "Compare character counts instead of exact order.",
+    "key_insight": "Same counts means anagram.",
+    "when_not_to_use": "Account for alphabet size when picking fixed arrays vs hash maps.",
+    "viz": "string",
+    "explain_md": "Think of Anagram and permutation matching as a focused rule that replaces guesswork with structure. Compare character counts instead of exact order. Remember this rule while scanning clues: Same counts means anagram. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Account for alphabet size when picking fixed arrays vs hash maps.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Anagram and permutation matching"
+    }
+  },
+  {
+    "id": "STR.AN.1",
+    "slug": "str-an-1",
+    "name": "frequency compare window",
+    "parent_id": "STR.AN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "frequency compare window",
+    "signals": [
+      "frequency compare window"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "242",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "438",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "567",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "frequency compare window",
+    "short_title": "frequency compare window",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1646,
+    "summary": "Variant of frequency compare window for recognizing and solving structured cases.",
+    "key_insight": "Same counts means anagram.",
+    "when_not_to_use": "Account for alphabet size when picking fixed arrays vs hash maps.",
+    "viz": "string",
+    "example_input": {
+      "note": "frequency compare window"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of frequency compare window as a focused rule that replaces guesswork with structure. Variant of frequency compare window for recognizing and solving structured cases. Remember this rule while scanning clues: Same counts means anagram. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Account for alphabet size when picking fixed arrays vs hash maps."
+  },
+  {
+    "id": "STR.AN.2",
+    "slug": "str-an-2",
+    "name": "group by signature",
+    "parent_id": "STR.AN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "group by signature",
+    "signals": [
+      "group by signature"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "49",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "group by signature",
+    "short_title": "group by signature",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1647,
+    "summary": "Variant of group by signature for recognizing and solving structured cases.",
+    "key_insight": "Same counts means anagram.",
+    "when_not_to_use": "Account for alphabet size when picking fixed arrays vs hash maps.",
+    "viz": "string",
+    "example_input": {
+      "note": "group by signature"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of group by signature as a focused rule that replaces guesswork with structure. Variant of group by signature for recognizing and solving structured cases. Remember this rule while scanning clues: Same counts means anagram. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Account for alphabet size when picking fixed arrays vs hash maps."
+  },
+  {
+    "id": "STR.AN.3",
+    "slug": "str-an-3",
+    "name": "substring with concatenation",
+    "parent_id": "STR.AN",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "substring with concatenation",
+    "signals": [
+      "substring with concatenation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "30",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "substring with concatenation",
+    "short_title": "substring with concatenation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 3,
+    "path_order": 1648,
+    "summary": "Variant of substring with concatenation for recognizing and solving structured cases.",
+    "key_insight": "Same counts means anagram.",
+    "when_not_to_use": "Account for alphabet size when picking fixed arrays vs hash maps.",
+    "viz": "string",
+    "example_input": {
+      "note": "substring with concatenation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of substring with concatenation as a focused rule that replaces guesswork with structure. Variant of substring with concatenation for recognizing and solving structured cases. Remember this rule while scanning clues: Same counts means anagram. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Account for alphabet size when picking fixed arrays vs hash maps."
+  },
+  {
+    "id": "STR.MT",
+    "slug": "str-mt",
+    "name": "Pattern matching",
+    "parent_id": "STR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Pattern matching",
+    "signals": [
+      "Pattern matching"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Pattern matching",
+    "short_title": "Pattern matching",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5700,
+    "summary": "Find a pattern inside text without re-checking matched letters.",
+    "key_insight": "Reuse partial matches through the prefix table.",
+    "when_not_to_use": "Built-in search suffices unless worst-case linear time is required.",
+    "viz": "string",
+    "explain_md": "Think of Pattern matching as a focused rule that replaces guesswork with structure. Find a pattern inside text without re-checking matched letters. Remember this rule while scanning clues: Reuse partial matches through the prefix table. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Built-in search suffices unless worst-case linear time is required.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Pattern matching"
+    }
+  },
+  {
+    "id": "STR.MT.1",
+    "slug": "str-mt-1",
+    "name": "KMP / prefix function",
+    "parent_id": "STR.MT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "KMP / prefix function",
+    "signals": [
+      "KMP / prefix function"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "border vs period"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "28",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "459",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1392",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "KMP / prefix function",
+    "short_title": "KMP / prefix function",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5749,
+    "summary": "Variant of kmp / prefix function for recognizing and solving structured cases.",
+    "key_insight": "Reuse partial matches through the prefix table.",
+    "when_not_to_use": "Built-in search suffices unless worst-case linear time is required.",
+    "viz": "string",
+    "example_input": {
+      "note": "KMP / prefix function"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of KMP / prefix function as a focused rule that replaces guesswork with structure. Variant of kmp / prefix function for recognizing and solving structured cases. Remember this rule while scanning clues: Reuse partial matches through the prefix table. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Built-in search suffices unless worst-case linear time is required."
+  },
+  {
+    "id": "STR.MT.2",
+    "slug": "str-mt-2",
+    "name": "Z-function",
+    "parent_id": "STR.MT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Z-function",
+    "signals": [
+      "Z-function"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "border vs period"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "2223",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Z-function",
+    "short_title": "Z-function",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5750,
+    "summary": "Variant of z-function for recognizing and solving structured cases.",
+    "key_insight": "Reuse partial matches through the prefix table.",
+    "when_not_to_use": "Built-in search suffices unless worst-case linear time is required.",
+    "viz": "string",
+    "example_input": {
+      "note": "Z-function"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Z-function as a focused rule that replaces guesswork with structure. Variant of z-function for recognizing and solving structured cases. Remember this rule while scanning clues: Reuse partial matches through the prefix table. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Built-in search suffices unless worst-case linear time is required."
+  },
+  {
+    "id": "STR.MT.3",
+    "slug": "str-mt-3",
+    "name": "Rabin-Karp",
+    "parent_id": "STR.MT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Rabin-Karp",
+    "signals": [
+      "Rabin-Karp"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "border vs period"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Rabin-Karp",
+    "short_title": "Rabin-Karp",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5751,
+    "summary": "Variant of rabin-karp for recognizing and solving structured cases.",
+    "key_insight": "Reuse partial matches through the prefix table.",
+    "when_not_to_use": "Built-in search suffices unless worst-case linear time is required.",
+    "viz": "string",
+    "example_input": {
+      "note": "Rabin-Karp"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Rabin-Karp as a focused rule that replaces guesswork with structure. Variant of rabin-karp for recognizing and solving structured cases. Remember this rule while scanning clues: Reuse partial matches through the prefix table. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Built-in search suffices unless worst-case linear time is required."
+  },
+  {
+    "id": "STR.MT.4",
+    "slug": "str-mt-4",
+    "name": "Boyer-Moore",
+    "parent_id": "STR.MT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Boyer-Moore",
+    "signals": [
+      "Boyer-Moore"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "border vs period"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Boyer-Moore",
+    "short_title": "Boyer-Moore",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5752,
+    "summary": "Variant of boyer-moore for recognizing and solving structured cases.",
+    "key_insight": "Reuse partial matches through the prefix table.",
+    "when_not_to_use": "Built-in search suffices unless worst-case linear time is required.",
+    "viz": "string",
+    "example_input": {
+      "note": "Boyer-Moore"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Boyer-Moore as a focused rule that replaces guesswork with structure. Variant of boyer-moore for recognizing and solving structured cases. Remember this rule while scanning clues: Reuse partial matches through the prefix table. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Built-in search suffices unless worst-case linear time is required."
+  },
+  {
+    "id": "STR.MT.5",
+    "slug": "str-mt-5",
+    "name": "Aho-Corasick for many patterns",
+    "parent_id": "STR.MT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Aho-Corasick for many patterns",
+    "signals": [
+      "Aho-Corasick for many patterns"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "border vs period"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Aho-Corasick for many patterns",
+    "short_title": "Aho-Corasick for many patterns",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5753,
+    "summary": "Variant of aho-corasick for many patterns for recognizing and solving structured cases.",
+    "key_insight": "Reuse partial matches through the prefix table.",
+    "when_not_to_use": "Built-in search suffices unless worst-case linear time is required.",
+    "viz": "string",
+    "example_input": {
+      "note": "Aho-Corasick for many patterns"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Aho-Corasick for many patterns as a focused rule that replaces guesswork with structure. Variant of aho-corasick for many patterns for recognizing and solving structured cases. Remember this rule while scanning clues: Reuse partial matches through the prefix table. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Built-in search suffices unless worst-case linear time is required."
+  },
+  {
+    "id": "STR.MT.6",
+    "slug": "str-mt-6",
+    "name": "regex/wildcard via DP (see DP.SQ)",
+    "parent_id": "STR.MT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "regex/wildcard via DP (see DP.SQ)",
+    "signals": [
+      "regex/wildcard via DP (see DP.SQ)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "border vs period"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "regex/wildcard via DP (see DP.SQ)",
+    "short_title": "regex/wildcard via DP",
+    "see_also": [
+      "DP.SQ.5"
+    ],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5754,
+    "summary": "Variant of regex/wildcard via dp for recognizing and solving structured cases.",
+    "key_insight": "Reuse partial matches through the prefix table.",
+    "when_not_to_use": "Built-in search suffices unless worst-case linear time is required.",
+    "viz": "string",
+    "example_input": {
+      "note": "regex/wildcard via DP"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of regex/wildcard via DP as a focused rule that replaces guesswork with structure. Variant of regex/wildcard via dp for recognizing and solving structured cases. Remember this rule while scanning clues: Reuse partial matches through the prefix table. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Built-in search suffices unless worst-case linear time is required."
+  },
+  {
+    "id": "STR.HS",
+    "slug": "str-hs",
+    "name": "String hashing",
+    "parent_id": "STR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "String hashing",
+    "signals": [
+      "String hashing"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "String hashing",
+    "short_title": "String hashing",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9100,
+    "summary": "Turn a string into a number so substrings compare quickly.",
+    "key_insight": "Slide the hash in constant time.",
+    "when_not_to_use": "Use double hashing or exact verification to guard against collisions.",
+    "viz": "string",
+    "explain_md": "Think of String hashing as a focused rule that replaces guesswork with structure. Turn a string into a number so substrings compare quickly. Remember this rule while scanning clues: Slide the hash in constant time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Use double hashing or exact verification to guard against collisions.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "String hashing"
+    }
+  },
+  {
+    "id": "STR.HS.1",
+    "slug": "str-hs-1",
+    "name": "polynomial rolling hash",
+    "parent_id": "STR.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "polynomial rolling hash",
+    "signals": [
+      "polynomial rolling hash"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "anti-hash tests; use random base"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "polynomial rolling hash",
+    "short_title": "polynomial rolling hash",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9155,
+    "summary": "Variant of polynomial rolling hash for recognizing and solving structured cases.",
+    "key_insight": "Slide the hash in constant time.",
+    "when_not_to_use": "Use double hashing or exact verification to guard against collisions.",
+    "viz": "string",
+    "example_input": {
+      "note": "polynomial rolling hash"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of polynomial rolling hash as a focused rule that replaces guesswork with structure. Variant of polynomial rolling hash for recognizing and solving structured cases. Remember this rule while scanning clues: Slide the hash in constant time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Use double hashing or exact verification to guard against collisions."
+  },
+  {
+    "id": "STR.HS.2",
+    "slug": "str-hs-2",
+    "name": "double hashing / anti-collision",
+    "parent_id": "STR.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "double hashing / anti-collision",
+    "signals": [
+      "double hashing / anti-collision"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "anti-hash tests; use random base"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "double hashing / anti-collision",
+    "short_title": "double hashing / anti-collision",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9156,
+    "summary": "Variant of double hashing / anti-collision for recognizing and solving structured cases.",
+    "key_insight": "Slide the hash in constant time.",
+    "when_not_to_use": "Use double hashing or exact verification to guard against collisions.",
+    "viz": "string",
+    "example_input": {
+      "note": "double hashing / anti-collision"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of double hashing / anti-collision as a focused rule that replaces guesswork with structure. Variant of double hashing / anti-collision for recognizing and solving structured cases. Remember this rule while scanning clues: Slide the hash in constant time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Use double hashing or exact verification to guard against collisions."
+  },
+  {
+    "id": "STR.HS.3",
+    "slug": "str-hs-3",
+    "name": "LCP via hash + binary search",
+    "parent_id": "STR.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "LCP via hash + binary search",
+    "signals": [
+      "LCP via hash + binary search"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "anti-hash tests; use random base"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1044",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "LCP via hash + binary search",
+    "short_title": "LCP via hash + binary search",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9157,
+    "summary": "Variant of lcp via hash + binary search for recognizing and solving structured cases.",
+    "key_insight": "Slide the hash in constant time.",
+    "when_not_to_use": "Use double hashing or exact verification to guard against collisions.",
+    "viz": "string",
+    "example_input": {
+      "note": "LCP via hash + binary search"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of LCP via hash + binary search as a focused rule that replaces guesswork with structure. Variant of lcp via hash + binary search for recognizing and solving structured cases. Remember this rule while scanning clues: Slide the hash in constant time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Use double hashing or exact verification to guard against collisions."
+  },
+  {
+    "id": "STR.HS.4",
+    "slug": "str-hs-4",
+    "name": "duplicate substrings",
+    "parent_id": "STR.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "duplicate substrings",
+    "signals": [
+      "duplicate substrings"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "anti-hash tests; use random base"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "187",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "duplicate substrings",
+    "short_title": "duplicate substrings",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9158,
+    "summary": "Variant of duplicate substrings for recognizing and solving structured cases.",
+    "key_insight": "Slide the hash in constant time.",
+    "when_not_to_use": "Use double hashing or exact verification to guard against collisions.",
+    "viz": "string",
+    "example_input": {
+      "note": "duplicate substrings"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of duplicate substrings as a focused rule that replaces guesswork with structure. Variant of duplicate substrings for recognizing and solving structured cases. Remember this rule while scanning clues: Slide the hash in constant time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Use double hashing or exact verification to guard against collisions."
+  },
+  {
+    "id": "STR.HS.5",
+    "slug": "str-hs-5",
+    "name": "hashing structures (tree hashing)",
+    "parent_id": "STR.HS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "hashing structures (tree hashing)",
+    "signals": [
+      "hashing structures (tree hashing)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "anti-hash tests; use random base"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "hashing structures (tree hashing)",
+    "short_title": "hashing structures (tree hashing)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9159,
+    "summary": "Variant of hashing structures (tree hashing) for recognizing and solving structured cases.",
+    "key_insight": "Slide the hash in constant time.",
+    "when_not_to_use": "Use double hashing or exact verification to guard against collisions.",
+    "viz": "string",
+    "example_input": {
+      "note": "hashing structures (tree hashing)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of hashing structures (tree hashing) as a focused rule that replaces guesswork with structure. Variant of hashing structures (tree hashing) for recognizing and solving structured cases. Remember this rule while scanning clues: Slide the hash in constant time. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Use double hashing or exact verification to guard against collisions."
+  },
+  {
+    "id": "STR.SF",
+    "slug": "str-sf",
+    "name": "Suffix structures",
+    "parent_id": "STR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Suffix structures",
+    "signals": [
+      "Suffix structures"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Suffix structures",
+    "short_title": "Suffix structures",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9400,
+    "summary": "Sort or link all suffixes to answer substring queries.",
+    "key_insight": "Suffixes share prefixes.",
+    "when_not_to_use": "Prefer simpler hashing or KMP when full suffix machinery is overkill.",
+    "viz": "string",
+    "explain_md": "Think of Suffix structures as a focused rule that replaces guesswork with structure. Sort or link all suffixes to answer substring queries. Remember this rule while scanning clues: Suffixes share prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer simpler hashing or KMP when full suffix machinery is overkill.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Suffix structures"
+    }
+  },
+  {
+    "id": "STR.SF.1",
+    "slug": "str-sf-1",
+    "name": "suffix array and LCP array",
+    "parent_id": "STR.SF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "suffix array and LCP array",
+    "signals": [
+      "suffix array and LCP array"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory and complexity"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "suffix array and LCP array",
+    "short_title": "suffix array and LCP array",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9460,
+    "summary": "Variant of suffix array and lcp array for recognizing and solving structured cases.",
+    "key_insight": "Suffixes share prefixes.",
+    "when_not_to_use": "Prefer simpler hashing or KMP when full suffix machinery is overkill.",
+    "viz": "string",
+    "example_input": {
+      "note": "suffix array and LCP array"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of suffix array and LCP array as a focused rule that replaces guesswork with structure. Variant of suffix array and lcp array for recognizing and solving structured cases. Remember this rule while scanning clues: Suffixes share prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer simpler hashing or KMP when full suffix machinery is overkill."
+  },
+  {
+    "id": "STR.SF.2",
+    "slug": "str-sf-2",
+    "name": "suffix automaton",
+    "parent_id": "STR.SF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "suffix automaton",
+    "signals": [
+      "suffix automaton"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory and complexity"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "suffix automaton",
+    "short_title": "suffix automaton",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9461,
+    "summary": "Variant of suffix automaton for recognizing and solving structured cases.",
+    "key_insight": "Suffixes share prefixes.",
+    "when_not_to_use": "Prefer simpler hashing or KMP when full suffix machinery is overkill.",
+    "viz": "string",
+    "example_input": {
+      "note": "suffix automaton"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of suffix automaton as a focused rule that replaces guesswork with structure. Variant of suffix automaton for recognizing and solving structured cases. Remember this rule while scanning clues: Suffixes share prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer simpler hashing or KMP when full suffix machinery is overkill."
+  },
+  {
+    "id": "STR.SF.3",
+    "slug": "str-sf-3",
+    "name": "suffix tree (Ukkonen)",
+    "parent_id": "STR.SF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "suffix tree (Ukkonen)",
+    "signals": [
+      "suffix tree (Ukkonen)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory and complexity"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "suffix tree (Ukkonen)",
+    "short_title": "suffix tree (Ukkonen)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9462,
+    "summary": "Variant of suffix tree (ukkonen) for recognizing and solving structured cases.",
+    "key_insight": "Suffixes share prefixes.",
+    "when_not_to_use": "Prefer simpler hashing or KMP when full suffix machinery is overkill.",
+    "viz": "string",
+    "example_input": {
+      "note": "suffix tree (Ukkonen)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of suffix tree (Ukkonen) as a focused rule that replaces guesswork with structure. Variant of suffix tree (ukkonen) for recognizing and solving structured cases. Remember this rule while scanning clues: Suffixes share prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer simpler hashing or KMP when full suffix machinery is overkill."
+  },
+  {
+    "id": "STR.SF.4",
+    "slug": "str-sf-4",
+    "name": "distinct substring counting",
+    "parent_id": "STR.SF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "distinct substring counting",
+    "signals": [
+      "distinct substring counting"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory and complexity"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "distinct substring counting",
+    "short_title": "distinct substring counting",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9463,
+    "summary": "Variant of distinct substring counting for recognizing and solving structured cases.",
+    "key_insight": "Suffixes share prefixes.",
+    "when_not_to_use": "Prefer simpler hashing or KMP when full suffix machinery is overkill.",
+    "viz": "string",
+    "example_input": {
+      "note": "distinct substring counting"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of distinct substring counting as a focused rule that replaces guesswork with structure. Variant of distinct substring counting for recognizing and solving structured cases. Remember this rule while scanning clues: Suffixes share prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer simpler hashing or KMP when full suffix machinery is overkill."
+  },
+  {
+    "id": "STR.SF.5",
+    "slug": "str-sf-5",
+    "name": "longest repeated substring",
+    "parent_id": "STR.SF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "longest repeated substring",
+    "signals": [
+      "longest repeated substring"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory and complexity"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "longest repeated substring",
+    "short_title": "longest repeated substring",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9464,
+    "summary": "Variant of longest repeated substring for recognizing and solving structured cases.",
+    "key_insight": "Suffixes share prefixes.",
+    "when_not_to_use": "Prefer simpler hashing or KMP when full suffix machinery is overkill.",
+    "viz": "string",
+    "example_input": {
+      "note": "longest repeated substring"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of longest repeated substring as a focused rule that replaces guesswork with structure. Variant of longest repeated substring for recognizing and solving structured cases. Remember this rule while scanning clues: Suffixes share prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer simpler hashing or KMP when full suffix machinery is overkill."
+  },
+  {
+    "id": "STR.SF.6",
+    "slug": "str-sf-6",
+    "name": "Lyndon factorization and minimal rotation",
+    "parent_id": "STR.SF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Lyndon factorization and minimal rotation",
+    "signals": [
+      "Lyndon factorization and minimal rotation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "memory and complexity"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Lyndon factorization and minimal rotation",
+    "short_title": "Lyndon factorization and minimal rotation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9465,
+    "summary": "Variant of lyndon factorization and minimal rotation for recognizing and solving structured cases.",
+    "key_insight": "Suffixes share prefixes.",
+    "when_not_to_use": "Prefer simpler hashing or KMP when full suffix machinery is overkill.",
+    "viz": "string",
+    "example_input": {
+      "note": "Lyndon factorization and minimal rotation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Lyndon factorization and minimal rotation as a focused rule that replaces guesswork with structure. Variant of lyndon factorization and minimal rotation for recognizing and solving structured cases. Remember this rule while scanning clues: Suffixes share prefixes. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Prefer simpler hashing or KMP when full suffix machinery is overkill."
+  },
+  {
+    "id": "STR.SQ",
+    "slug": "str-sq",
+    "name": "Subsequence problems",
+    "parent_id": "STR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Subsequence problems",
+    "signals": [
+      "Subsequence problems"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Subsequence problems",
+    "short_title": "Subsequence problems",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5600,
+    "summary": "Match characters in order while allowing gaps.",
+    "key_insight": "One pointer per string.",
+    "when_not_to_use": "For many queries on one long text, precompute next-occurrence tables.",
+    "viz": "string",
+    "explain_md": "Think of Subsequence problems as a focused rule that replaces guesswork with structure. Match characters in order while allowing gaps. Remember this rule while scanning clues: One pointer per string. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For many queries on one long text, precompute next-occurrence tables.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Subsequence problems"
+    }
+  },
+  {
+    "id": "STR.SQ.1",
+    "slug": "str-sq-1",
+    "name": "is-subsequence",
+    "parent_id": "STR.SQ",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "is-subsequence",
+    "signals": [
+      "is-subsequence"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "392",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "is-subsequence",
+    "short_title": "is-subsequence",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5666,
+    "summary": "Variant of is-subsequence for recognizing and solving structured cases.",
+    "key_insight": "One pointer per string.",
+    "when_not_to_use": "For many queries on one long text, precompute next-occurrence tables.",
+    "viz": "string",
+    "example_input": {
+      "note": "is-subsequence"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of is-subsequence as a focused rule that replaces guesswork with structure. Variant of is-subsequence for recognizing and solving structured cases. Remember this rule while scanning clues: One pointer per string. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For many queries on one long text, precompute next-occurrence tables."
+  },
+  {
+    "id": "STR.SQ.2",
+    "slug": "str-sq-2",
+    "name": "count distinct subsequences",
+    "parent_id": "STR.SQ",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "count distinct subsequences",
+    "signals": [
+      "count distinct subsequences"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "115",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "940",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "count distinct subsequences",
+    "short_title": "count distinct subsequences",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5667,
+    "summary": "Variant of count distinct subsequences for recognizing and solving structured cases.",
+    "key_insight": "One pointer per string.",
+    "when_not_to_use": "For many queries on one long text, precompute next-occurrence tables.",
+    "viz": "string",
+    "example_input": {
+      "note": "count distinct subsequences"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of count distinct subsequences as a focused rule that replaces guesswork with structure. Variant of count distinct subsequences for recognizing and solving structured cases. Remember this rule while scanning clues: One pointer per string. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For many queries on one long text, precompute next-occurrence tables."
+  },
+  {
+    "id": "STR.SQ.3",
+    "slug": "str-sq-3",
+    "name": "LCS and edit distance (see DP.SQ)",
+    "parent_id": "STR.SQ",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "LCS and edit distance (see DP.SQ)",
+    "signals": [
+      "LCS and edit distance (see DP.SQ)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "LCS and edit distance (see DP.SQ)",
+    "short_title": "LCS and edit distance",
+    "see_also": [
+      "DP.SQ"
+    ],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5668,
+    "summary": "Variant of lcs and edit distance for recognizing and solving structured cases.",
+    "key_insight": "One pointer per string.",
+    "when_not_to_use": "For many queries on one long text, precompute next-occurrence tables.",
+    "viz": "string",
+    "example_input": {
+      "note": "LCS and edit distance"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of LCS and edit distance as a focused rule that replaces guesswork with structure. Variant of lcs and edit distance for recognizing and solving structured cases. Remember this rule while scanning clues: One pointer per string. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For many queries on one long text, precompute next-occurrence tables."
+  },
+  {
+    "id": "STR.SQ.4",
+    "slug": "str-sq-4",
+    "name": "smallest subsequence of distinct characters",
+    "parent_id": "STR.SQ",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "smallest subsequence of distinct characters",
+    "signals": [
+      "smallest subsequence of distinct characters"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1081",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "smallest subsequence of distinct characters",
+    "short_title": "smallest subsequence of distinct characters",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5669,
+    "summary": "Variant of smallest subsequence of distinct characters for recognizing and solving structured cases.",
+    "key_insight": "One pointer per string.",
+    "when_not_to_use": "For many queries on one long text, precompute next-occurrence tables.",
+    "viz": "string",
+    "example_input": {
+      "note": "smallest subsequence of distinct characters"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of smallest subsequence of distinct characters as a focused rule that replaces guesswork with structure. Variant of smallest subsequence of distinct characters for recognizing and solving structured cases. Remember this rule while scanning clues: One pointer per string. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: For many queries on one long text, precompute next-occurrence tables."
+  },
+  {
+    "id": "STR.GR",
+    "slug": "str-gr",
+    "name": "String greedy and lexicographic",
+    "parent_id": "STR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "String greedy and lexicographic",
+    "signals": [
+      "String greedy and lexicographic"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "String greedy and lexicographic",
+    "short_title": "String greedy and lexicographic",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5500,
+    "summary": "Pick the smallest feasible character each step for the best string.",
+    "key_insight": "Drop larger earlier characters when safe.",
+    "when_not_to_use": "Check whether remaining character counts allow dropping safely.",
+    "viz": "stack_queue",
+    "explain_md": "Think of String greedy and lexicographic as a focused rule that replaces guesswork with structure. Pick the smallest feasible character each step for the best string. Remember this rule while scanning clues: Drop larger earlier characters when safe. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check whether remaining character counts allow dropping safely.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "String greedy and lexicographic"
+    }
+  },
+  {
+    "id": "STR.GR.1",
+    "slug": "str-gr-1",
+    "name": "remove k digits / duplicates",
+    "parent_id": "STR.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "remove k digits / duplicates",
+    "signals": [
+      "remove k digits / duplicates"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "316",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "402",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "remove k digits / duplicates",
+    "short_title": "remove k digits / duplicates",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5570,
+    "summary": "Variant of remove k digits / duplicates for recognizing and solving structured cases.",
+    "key_insight": "Drop larger earlier characters when safe.",
+    "when_not_to_use": "Check whether remaining character counts allow dropping safely.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "remove k digits / duplicates"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of remove k digits / duplicates as a focused rule that replaces guesswork with structure. Variant of remove k digits / duplicates for recognizing and solving structured cases. Remember this rule while scanning clues: Drop larger earlier characters when safe. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check whether remaining character counts allow dropping safely."
+  },
+  {
+    "id": "STR.GR.2",
+    "slug": "str-gr-2",
+    "name": "partition labels",
+    "parent_id": "STR.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "partition labels",
+    "signals": [
+      "partition labels"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "763",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "partition labels",
+    "short_title": "partition labels",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5571,
+    "summary": "Variant of partition labels for recognizing and solving structured cases.",
+    "key_insight": "Drop larger earlier characters when safe.",
+    "when_not_to_use": "Check whether remaining character counts allow dropping safely.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "partition labels"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of partition labels as a focused rule that replaces guesswork with structure. Variant of partition labels for recognizing and solving structured cases. Remember this rule while scanning clues: Drop larger earlier characters when safe. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check whether remaining character counts allow dropping safely."
+  },
+  {
+    "id": "STR.GR.3",
+    "slug": "str-gr-3",
+    "name": "reorganize string",
+    "parent_id": "STR.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "reorganize string",
+    "signals": [
+      "reorganize string"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "767",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "reorganize string",
+    "short_title": "reorganize string",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5572,
+    "summary": "Variant of reorganize string for recognizing and solving structured cases.",
+    "key_insight": "Drop larger earlier characters when safe.",
+    "when_not_to_use": "Check whether remaining character counts allow dropping safely.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "reorganize string"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of reorganize string as a focused rule that replaces guesswork with structure. Variant of reorganize string for recognizing and solving structured cases. Remember this rule while scanning clues: Drop larger earlier characters when safe. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check whether remaining character counts allow dropping safely."
+  },
+  {
+    "id": "STR.GR.4",
+    "slug": "str-gr-4",
+    "name": "custom order sorting",
+    "parent_id": "STR.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "custom order sorting",
+    "signals": [
+      "custom order sorting"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "179",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "791",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "custom order sorting",
+    "short_title": "custom order sorting",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5573,
+    "summary": "Variant of custom order sorting for recognizing and solving structured cases.",
+    "key_insight": "Drop larger earlier characters when safe.",
+    "when_not_to_use": "Check whether remaining character counts allow dropping safely.",
+    "viz": "stack_queue",
+    "example_input": {
+      "note": "custom order sorting"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of custom order sorting as a focused rule that replaces guesswork with structure. Variant of custom order sorting for recognizing and solving structured cases. Remember this rule while scanning clues: Drop larger earlier characters when safe. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check whether remaining character counts allow dropping safely."
+  },
+  {
+    "id": "STR.SW",
+    "slug": "str-sw",
+    "name": "String windows",
+    "parent_id": "STR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "String windows",
+    "signals": [
+      "String windows"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "String windows",
+    "short_title": "String windows",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 14,
+    "path_order": 99900,
+    "summary": "Apply string windows to cut repeated work.",
+    "key_insight": "Spot the key invariant or state before coding.",
+    "when_not_to_use": "Verify constraints before choosing a heavy template.",
+    "viz": "concept",
+    "explain_md": "Think of String windows as a focused rule that replaces guesswork with structure. Apply string windows to cut repeated work. Remember this rule while scanning clues: Spot the key invariant or state before coding. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify constraints before choosing a heavy template.",
+    "animation_level": "C",
+    "example_input": {
+      "note": "String windows"
+    }
+  },
+  {
+    "id": "STR.SW.1",
+    "slug": "str-sw-1",
+    "name": "String windows",
+    "parent_id": "STR.SW",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "see ARR.SW (LC 3, 76, 424, 438, 567, 1456)",
+    "signals": [
+      "String windows"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "3",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "76",
+        "title": "Minimum Window Substring",
+        "url": "https://leetcode.com/problems/minimum-window-substring/",
+        "verified": true
+      },
+      {
+        "source": "leetcode",
+        "source_id": "424",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "438",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "567",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1456",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "String windows",
+    "short_title": "String windows",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 14,
+    "path_order": 99974,
+    "summary": "Variant of string windows for recognizing and solving structured cases.",
+    "key_insight": "Identify the invariant first.",
+    "when_not_to_use": "Check constraints and edge cases first.",
+    "viz": "concept",
+    "example_input": {
+      "note": "String windows"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of String windows as a focused rule that replaces guesswork with structure. Variant of string windows for recognizing and solving structured cases. Remember this rule while scanning clues: Identify the invariant first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check constraints and edge cases first."
+  },
+  {
+    "id": "STR.TR",
+    "slug": "str-tr",
+    "name": "String + trie",
+    "parent_id": "STR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "String + trie",
+    "signals": [
+      "String + trie"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "String + trie",
+    "short_title": "String + trie",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 14,
+    "path_order": 99900,
+    "summary": "Apply string + trie to cut repeated work.",
+    "key_insight": "Spot the key invariant or state before coding.",
+    "when_not_to_use": "Verify constraints before choosing a heavy template.",
+    "viz": "concept",
+    "explain_md": "Think of String + trie as a focused rule that replaces guesswork with structure. Apply string + trie to cut repeated work. Remember this rule while scanning clues: Spot the key invariant or state before coding. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify constraints before choosing a heavy template.",
+    "animation_level": "C",
+    "example_input": {
+      "note": "String + trie"
+    }
+  },
+  {
+    "id": "STR.TR.1",
+    "slug": "str-tr-1",
+    "name": "String + trie",
+    "parent_id": "STR.TR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "see DS.TRIE",
+    "signals": [
+      "String + trie"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "String + trie",
+    "short_title": "String + trie",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 14,
+    "path_order": 99975,
+    "summary": "Variant of string + trie for recognizing and solving structured cases.",
+    "key_insight": "Identify the invariant first.",
+    "when_not_to_use": "Check constraints and edge cases first.",
+    "viz": "concept",
+    "example_input": {
+      "note": "String + trie"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of String + trie as a focused rule that replaces guesswork with structure. Variant of string + trie for recognizing and solving structured cases. Remember this rule while scanning clues: Identify the invariant first. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check constraints and edge cases first."
+  },
+  {
+    "id": "STR.RP",
+    "slug": "str-rp",
+    "name": "Repetitions and periodicity",
+    "parent_id": "STR",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Repetitions and periodicity",
+    "signals": [
+      "Repetitions and periodicity"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Repetitions and periodicity",
+    "short_title": "Repetitions and periodicity",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5800,
+    "summary": "Detect repeated blocks via prefix table or doubled string.",
+    "key_insight": "A repeated string appears inside s+s without ends.",
+    "when_not_to_use": "Check length divisibility before assuming a periodic unit.",
+    "viz": "string",
+    "explain_md": "Think of Repetitions and periodicity as a focused rule that replaces guesswork with structure. Detect repeated blocks via prefix table or doubled string. Remember this rule while scanning clues: A repeated string appears inside s+s without ends. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check length divisibility before assuming a periodic unit.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Repetitions and periodicity"
+    }
+  },
+  {
+    "id": "STR.RP.1",
+    "slug": "str-rp-1",
+    "name": "repeated substring",
+    "parent_id": "STR.RP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "repeated substring",
+    "signals": [
+      "repeated substring"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "459",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "repeated substring",
+    "short_title": "repeated substring",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5876,
+    "summary": "Variant of repeated substring for recognizing and solving structured cases.",
+    "key_insight": "A repeated string appears inside s+s without ends.",
+    "when_not_to_use": "Check length divisibility before assuming a periodic unit.",
+    "viz": "string",
+    "example_input": {
+      "note": "repeated substring"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of repeated substring as a focused rule that replaces guesswork with structure. Variant of repeated substring for recognizing and solving structured cases. Remember this rule while scanning clues: A repeated string appears inside s+s without ends. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check length divisibility before assuming a periodic unit."
+  },
+  {
+    "id": "STR.RP.2",
+    "slug": "str-rp-2",
+    "name": "periods and borders",
+    "parent_id": "STR.RP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "periods and borders",
+    "signals": [
+      "periods and borders"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "periods and borders",
+    "short_title": "periods and borders",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5877,
+    "summary": "Variant of periods and borders for recognizing and solving structured cases.",
+    "key_insight": "A repeated string appears inside s+s without ends.",
+    "when_not_to_use": "Check length divisibility before assuming a periodic unit.",
+    "viz": "string",
+    "example_input": {
+      "note": "periods and borders"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of periods and borders as a focused rule that replaces guesswork with structure. Variant of periods and borders for recognizing and solving structured cases. Remember this rule while scanning clues: A repeated string appears inside s+s without ends. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check length divisibility before assuming a periodic unit."
+  },
+  {
+    "id": "STR.RP.3",
+    "slug": "str-rp-3",
+    "name": "finding repetitions (Main-Lorentz, cp-algorithms)",
+    "parent_id": "STR.RP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "finding repetitions (Main-Lorentz, cp-algorithms)",
+    "signals": [
+      "finding repetitions (Main-Lorentz, cp-algorithms)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "finding repetitions (Main-Lorentz, cp-algorithms)",
+    "short_title": "finding repetitions (Main-Lorentz, cp-algorithms)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5878,
+    "summary": "Variant of finding repetitions (main-lorentz, cp-algorithms) for recognizing and solving structured cases.",
+    "key_insight": "A repeated string appears inside s+s without ends.",
+    "when_not_to_use": "Check length divisibility before assuming a periodic unit.",
+    "viz": "string",
+    "example_input": {
+      "note": "finding repetitions (Main-Lorentz, cp-algorithms)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of finding repetitions (Main-Lorentz, cp-algorithms) as a focused rule that replaces guesswork with structure. Variant of finding repetitions (main-lorentz, cp-algorithms) for recognizing and solving structured cases. Remember this rule while scanning clues: A repeated string appears inside s+s without ends. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check length divisibility before assuming a periodic unit."
+  },
+  {
+    "id": "STR.RP.4",
+    "slug": "str-rp-4",
+    "name": "string rotation checks",
+    "parent_id": "STR.RP",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "string rotation checks",
+    "signals": [
+      "string rotation checks"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "string rotation checks",
+    "short_title": "string rotation checks",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 9,
+    "path_order": 5879,
+    "summary": "Variant of string rotation checks for recognizing and solving structured cases.",
+    "key_insight": "A repeated string appears inside s+s without ends.",
+    "when_not_to_use": "Check length divisibility before assuming a periodic unit.",
+    "viz": "string",
+    "example_input": {
+      "note": "string rotation checks"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of string rotation checks as a focused rule that replaces guesswork with structure. Variant of string rotation checks for recognizing and solving structured cases. Remember this rule while scanning clues: A repeated string appears inside s+s without ends. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check length divisibility before assuming a periodic unit."
+  }
+]

@@ -1,0 +1,12 @@
+### Problem 1
+TITLE: Ring Road Lamps
+DESCRIPTION:
+Minimize off lamps in a circular stretch of exactly K lamps.
+=====
+TITLE: Duplicate Pairs
+DESCRIPTION:
+Maximize the number of types appearing twice in a window of K days.
+### Problem 3
+TITLE: Spike Control
+DESCRIPTION:
+Find the longest valid period under the spike and sum limits.

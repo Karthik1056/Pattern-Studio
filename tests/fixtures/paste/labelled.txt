@@ -1,0 +1,32 @@
+TITLE: Spike Control
+SOURCE: original
+PATTERN: Sliding Window
+SUBPATTERN: Multi-constraint window
+DIFFICULTY: Medium
+LANGUAGE: C++
+RECOGNITION: 4m
+TIME: 35m
+HINTS: 0
+CONFIDENCE: 3
+TRACE: sum, spikes
+DESCRIPTION:
+Find the longest contiguous period of non-negative load with at most one reading >= 5 and total load <= 14.
+CODE:
+```cpp
+#include <vector>
+int longestSafe(const std::vector<int>& readings) {
+    int left = 0, spikes = 0, sum = 0, best = 0;
+    for (int right = 0; right < readings.size(); ++right) {
+        sum += readings[right];
+        spikes += readings[right] >= 5;
+        while (spikes > 1 || sum > 14) {
+            sum -= readings[left];
+            spikes -= readings[left++] >= 5;
+        }
+        if (right - left + 1 > best) best = right - left + 1;
+    }
+    return best;
+}
+```
+NOTES:
+Exactly 14 is allowed.

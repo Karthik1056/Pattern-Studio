@@ -1,0 +1,22 @@
+{
+  "DP.DG2": {
+    "new_id": "DP.DAG",
+    "reason": "Avoid confusion with DP.DG (Digit DP); kept as DP.DG2 in seed for backwards compatibility until DB migration."
+  },
+  "TRK.SQ.4": {
+    "new_id": "TRK.SQ.3",
+    "reason": "Merged comma-split fragment back into window functions."
+  },
+  "TRK.SQ.5": {
+    "new_id": "TRK.SQ.3",
+    "reason": "Merged comma-split fragment back into window functions."
+  },
+  "TRK.IN.2": {
+    "new_id": "TRK.IN.1",
+    "reason": "Merged comma-split fragment back into interactive search."
+  },
+  "GRA.SP.11": {
+    "new_id": "GRA.BF.3",
+    "reason": "Duplicate 0-1 BFS; canonical home is GRA.BF.3."
+  }
+}

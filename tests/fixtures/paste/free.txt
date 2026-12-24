@@ -1,0 +1,19 @@
+Hill Emergency Posts
+Cover every climber's reachable interval with the fewest posts placed at valley positions, or return -1.
+```cpp
+#include <algorithm>
+#include <vector>
+int posts(std::vector<std::pair<int, int>> ranges, const std::vector<int>& valleys) {
+    std::sort(ranges.begin(), ranges.end(), [](auto a, auto b) { return a.second < b.second; });
+    int count = 0, last = -1;
+    for (auto [left, right] : ranges) {
+        if (last >= left) continue;
+        auto next = std::upper_bound(valleys.begin(), valleys.end(), right);
+        if (next == valleys.begin() || *--next < left) return -1;
+        last = *next;
+        ++count;
+    }
+    return count;
+}
+```
+Clip the right endpoint before bucketing.

@@ -1,0 +1,813 @@
+# Pattern Library — Full Graph & Pattern List
+
+## Domain Graph
+
+```mermaid
+flowchart LR
+  FND["FND: Foundations and meta-skills\n(6 patterns, 34 sub-patterns)"]
+  ARR["ARR: Arrays, hashing and linear techniques\n(12 patterns, 85 sub-patterns)"]
+  SRC["SRC: Search, ordering and optimization paradigms\n(7 patterns, 66 sub-patterns)"]
+  DP["DP: Dynamic programming\n(19 patterns, 97 sub-patterns)"]
+  DS["DS: Data-structure patterns\n(10 patterns, 82 sub-patterns)"]
+  GRA["GRA: Graphs\n(14 patterns, 88 sub-patterns)"]
+  MAT["MAT: Math, number theory, combinatorics, geometry, bits and games\n(11 patterns, 76 sub-patterns)"]
+  STR["STR: Strings\n(11 patterns, 46 sub-patterns)"]
+  QRY["QRY: Query, offline and advanced structure techniques\n(14 patterns, 48 sub-patterns)"]
+  TRK["TRK: Optional tracks (off by default)\n(6 patterns, 27 sub-patterns)"]
+  FND --> ARR --> SRC
+  ARR --> DS --> GRA
+  SRC --> DP --> QRY
+  ARR --> STR
+  FND --> MAT
+  DP -. optional .-> TRK
+```
+
+## FND — Foundations and meta-skills (6 patterns, 34 sub-patterns)
+
+- **FND.CX · Complexity and constraint reading** (T1)
+  - `FND.CX.1` constraint to complexity table — _constraint to complexity table_
+  - `FND.CX.2` amortized analysis — _amortized analysis_
+  - `FND.CX.3` recurrences and the master theorem — _recurrences and the master theorem_
+  - `FND.CX.4` space and recursion depth — _space and recursion depth_
+  - `FND.CX.5` fast I/O — _fast I/O_
+- **FND.BF · Brute force skeletons** (T1)
+  - `FND.BF.1` nested loops — _nested loops_
+  - `FND.BF.2` subset enumeration — _subset enumeration_
+  - `FND.BF.3` permutation enumeration — _permutation enumeration_
+  - `FND.BF.4` enumerate-the-answer — _enumerate-the-answer_
+  - `FND.BF.5` brute force as a checker — _brute force as a checker_
+- **FND.PRF · Proof and invariants** (T1)
+  - `FND.PRF.1` exchange argument — _exchange argument_
+  - `FND.PRF.2` loop invariant — _loop invariant_
+  - `FND.PRF.3` induction — _induction_
+  - `FND.PRF.4` monotonicity — _monotonicity_
+  - `FND.PRF.5` pigeonhole — _pigeonhole_
+  - `FND.PRF.6` symmetry — _symmetry_
+  - `FND.PRF.7` potential function — _potential function_
+- **FND.SIM · Simulation and implementation** (T1)
+  - `FND.SIM.1` direct simulation — _direct simulation_
+  - `FND.SIM.2` state machines — _state machines_
+  - `FND.SIM.3` clocks, calendars and unit conversion — _clocks, calendars and unit conversion_
+  - `FND.SIM.4` string/number formatting — _string/number formatting_
+  - `FND.SIM.5` game rules — _game rules_
+- **FND.TST · Testing and edge cases** (T1)
+  - `FND.TST.1` stress testing against brute force — _stress testing against brute force_
+  - `FND.TST.2` edge-case checklist (empty, single, all equal, duplicates, negatives, max size, overflow) — _edge-case checklist (empty, single, all equal, duplicates, negatives, max size, overflow)_
+  - `FND.TST.3` boundary words (< vs <=) — _boundary words (< vs <=)_
+- **FND.LNG · Language and runtime pitfalls** (T1)
+  - `FND.LNG.1` integer overflow — _integer overflow_
+  - `FND.LNG.2` 32 vs 64 bit — _32 vs 64 bit_
+  - `FND.LNG.3` modulo of negatives — _modulo of negatives_
+  - `FND.LNG.4` floating point — _floating point_
+  - `FND.LNG.5` recursion limits — _recursion limits_
+  - `FND.LNG.6` mutable defaults — _mutable defaults_
+  - `FND.LNG.7` string immutability cost — _string immutability cost_
+  - `FND.LNG.8` hash ordering — _hash ordering_
+  - `FND.LNG.9` stable sorting — _stable sorting_
+
+## ARR — Arrays, hashing and linear techniques (12 patterns, 85 sub-patterns)
+
+- **ARR.AH · Arrays and hashing** (T1)
+  - `ARR.AH.1` Frequency map / counting — _Frequency map / counting_
+  - `ARR.AH.2` Hash set membership — _Hash set membership_
+  - `ARR.AH.3` Complement lookup — _Complement lookup_
+  - `ARR.AH.4` Group by canonical key — _Group by canonical key_
+  - `ARR.AH.5` Index as hash — _Index as hash_
+  - `ARR.AH.6` Structural hashing — _Structural hashing_
+  - `ARR.AH.7` Bucket by frequency — _Bucket by frequency_
+  - `ARR.AH.8` Hash map of lists / multimap — _Hash map of lists / multimap_
+- **ARR.TP · Two pointers** (T2)
+  - `ARR.TP.1` Opposite ends on sorted data — _Opposite ends on sorted data_
+  - `ARR.TP.2` Same-direction read/write — _Same-direction read/write_
+  - `ARR.TP.3` Partition / Dutch flag — _Partition / Dutch flag_
+  - `ARR.TP.4` Merge two sorted sequences — _Merge two sorted sequences_
+  - `ARR.TP.5` Subsequence matching — _Subsequence matching_
+  - `ARR.TP.6` Bounded by both sides — _Bounded by both sides_
+  - `ARR.TP.7` Palindrome with one skip — _Palindrome with one skip_
+  - `ARR.TP.8` Pointers on two arrays — _Pointers on two arrays_
+  - `ARR.TP.9` K-sum reduction — _K-sum reduction_
+- **ARR.FS · Fast and slow pointers** (T2)
+  - `ARR.FS.1` Cycle detection — _Cycle detection_
+  - `ARR.FS.2` Cycle entry point (Floyd phase 2) — _Cycle entry point (Floyd phase 2)_
+  - `ARR.FS.3` Middle of list — _Middle of list_
+  - `ARR.FS.4` Kth from end with gap — _Kth from end with gap_
+  - `ARR.FS.5` Functional-graph cycles on arrays/numbers — _Functional-graph cycles on arrays/numbers_
+- **ARR.SW · Sliding window** (T2)
+  - `ARR.SW.1` Fixed size window — _Fixed size window_
+  - `ARR.SW.2` Variable, longest valid — _Variable, longest valid_
+  - `ARR.SW.3` Variable, shortest valid — _Variable, shortest valid_ [prereqs: ARR.TP.2, ARR.AH.1]
+  - `ARR.SW.4` Counting subarrays — _Counting subarrays_
+  - `ARR.SW.5` Window with need/have counters — _Window with need/have counters_
+  - `ARR.SW.6` Window with monotonic deque — _Window with monotonic deque_
+  - `ARR.SW.7` Window with ordered structure — _Window with ordered structure_
+  - `ARR.SW.8` Circular window — _Circular window_
+  - `ARR.SW.9` Multi-constraint window — _Multi-constraint window_ [prereqs: ARR.SW.2]
+  - `ARR.SW.10` Frequency-tracking fixed window — _Frequency-tracking fixed window_ [prereqs: ARR.SW.1]
+  - `ARR.SW.T` Trap: looks like a window, is not — _Trap: looks like a window, is not_
+- **ARR.PS · Prefix sums, difference arrays, sweeps** (T2)
+  - `ARR.PS.1` 1D prefix sums — _1D prefix sums_
+  - `ARR.PS.2` Prefix + hash map — _Prefix + hash map_
+  - `ARR.PS.3` 2D prefix sums — _2D prefix sums_
+  - `ARR.PS.4` Difference array — _Difference array_
+  - `ARR.PS.5` Prefix XOR — _Prefix XOR_
+  - `ARR.PS.6` Prefix/suffix aggregates — _Prefix/suffix aggregates_
+  - `ARR.PS.7` Prefix parity / bitmask state — _Prefix parity / bitmask state_
+  - `ARR.PS.8` Prefix + binary search — _Prefix + binary search_
+  - `ARR.PS.9` Prefix min/max for pair optimization — _Prefix min/max for pair optimization_
+- **ARR.KD · Kadane and subarray optimization** (T2)
+  - `ARR.KD.1` Max subarray — _Max subarray_
+  - `ARR.KD.2` Circular max subarray — _Circular max subarray_
+  - `ARR.KD.3` Max product (track min and max) — _Max product (track min and max)_
+  - `ARR.KD.4` With one deletion/skip — _With one deletion/skip_
+  - `ARR.KD.5` 2D Kadane over row pairs — _2D Kadane over row pairs_
+  - `ARR.KD.6` Best buy/sell (single transaction) — _Best buy/sell (single transaction)_
+- **ARR.CS · Cyclic sort and in-place index tricks** (T2)
+  - `ARR.CS.1` Swap each value into its index — _Swap each value into its index_
+  - `ARR.CS.2` Sign marking — _Sign marking_
+  - `ARR.CS.3` Duplicate + missing pair — _Duplicate + missing pair_
+  - `ARR.CS.4` XOR / sum identities — _XOR / sum identities_
+- **ARR.SO · Sorting-based patterns** (T1)
+  - `ARR.SO.1` Sort then scan adjacent — _Sort then scan adjacent_
+  - `ARR.SO.2` Custom comparator — _Custom comparator_
+  - `ARR.SO.3` Counting / bucket / radix — _Counting / bucket / radix_
+  - `ARR.SO.4` Merge sort for counting inversions — _Merge sort for counting inversions_
+  - `ARR.SO.5` Quickselect — _Quickselect_
+  - `ARR.SO.6` Sort by one key then heap/ordered set — _Sort by one key then heap/ordered set_
+  - `ARR.SO.7` Sorting algorithms themselves — _Sorting algorithms themselves_
+- **ARR.MS · Monotonic stack and queue** (T3)
+  - `ARR.MS.1` Next greater / smaller element — _Next greater / smaller element_
+  - `ARR.MS.2` Largest rectangle in histogram — _Largest rectangle in histogram_
+  - `ARR.MS.3` Contribution of each element — _Contribution of each element_
+  - `ARR.MS.4` Lexicographic greedy with stack — _Lexicographic greedy with stack_
+  - `ARR.MS.5` Trapping water (stack version) — _Trapping water (stack version)_
+  - `ARR.MS.6` Sliding window extremum (deque) — _Sliding window extremum (deque)_
+  - `ARR.MS.7` Collision / merging stack — _Collision / merging stack_
+  - `ARR.MS.8` 132 pattern and similar — _132 pattern and similar_
+- **ARR.ST · Stack applications** (T2)
+  - `ARR.ST.1` Bracket matching — _Bracket matching_
+  - `ARR.ST.2` Expression evaluation (RPN, infix) — _Expression evaluation (RPN, infix)_
+  - `ARR.ST.3` Nested decode / parse — _Nested decode / parse_
+  - `ARR.ST.4` Undo / simulation — _Undo / simulation_
+  - `ARR.ST.5` Iterative DFS with explicit stack — _Iterative DFS with explicit stack_
+  - `ARR.ST.6` Min/max/frequency stack design — _Min/max/frequency stack design_
+  - `ARR.ST.7` Queue via stacks and reverse — _Queue via stacks and reverse_
+  - `ARR.ST.8` Prefix, infix, postfix conversion — _Prefix, infix, postfix conversion_
+- **ARR.QD · Queue and deque** (T2)
+  - `ARR.QD.1` circular queue and deque design — _circular queue and deque design_
+  - `ARR.QD.2` rolling window of recent events — _rolling window of recent events_
+  - `ARR.QD.3` Josephus-style elimination — _Josephus-style elimination_
+  - `ARR.QD.4` queue simulation — _queue simulation_
+- **ARR.MX · Matrix techniques** (T2)
+  - `ARR.MX.1` Traversals (spiral, diagonal, zigzag) — _Traversals (spiral, diagonal, zigzag)_
+  - `ARR.MX.2` In-place transforms (rotate, zero rows, state encoding) — _In-place transforms (rotate, zero rows, state encoding)_
+  - `ARR.MX.3` Search in sorted matrix — _Search in sorted matrix_
+  - `ARR.MX.4` Layer / boundary peeling — _Layer / boundary peeling_
+  - `ARR.MX.5` Matrix as graph (islands, flood fill) — _Matrix as graph (islands, flood fill)_
+  - `ARR.MX.6` Matrix DP — _Matrix DP_
+
+## SRC — Search, ordering and optimization paradigms (7 patterns, 66 sub-patterns)
+
+- **SRC.BS · Binary search** (T2)
+  - `SRC.BS.1` Classic search / insert position — _Classic search / insert position_
+  - `SRC.BS.2` First/last occurrence, lower/upper bound — _First/last occurrence, lower/upper bound_
+  - `SRC.BS.3` Rotated or modified arrays — _Rotated or modified arrays_
+  - `SRC.BS.4` Peak / mountain — _Peak / mountain_
+  - `SRC.BS.5` Sorted 2D matrix — _Sorted 2D matrix_
+  - `SRC.BS.6` Answer space: minimize the maximum — _Answer space: minimize the maximum_
+  - `SRC.BS.7` Answer space: maximize the minimum — _Answer space: maximize the minimum_
+  - `SRC.BS.8` Answer space: k-th smallest — _Answer space: k-th smallest_
+  - `SRC.BS.9` Real-valued search and precision — _Real-valued search and precision_
+  - `SRC.BS.10` Binary search over a data structure — _Binary search over a data structure_
+  - `SRC.BS.11` Partition-based (median of two arrays) — _Partition-based (median of two arrays)_
+  - `SRC.BS.12` Binary search + greedy check — _Binary search + greedy check_
+  - `SRC.BS.13` Parallel / offline binary search — _Parallel / offline binary search_
+- **SRC.TS · Ternary search and unimodal optimization** (T2)
+  - `SRC.TS.1` integer ternary on a unimodal function — _integer ternary on a unimodal function_
+  - `SRC.TS.2` real-valued ternary — _real-valued ternary_
+  - `SRC.TS.3` binary search on the discrete derivative (compare f(m) and f(m+1)) — _binary search on the discrete derivative (compare f(m) and f(m+1))_
+  - `SRC.TS.4` convex cost minimization — _convex cost minimization_
+- **SRC.GR · Greedy** (T2)
+  - `SRC.GR.1` Interval scheduling (earliest finish) — _Interval scheduling (earliest finish)_
+  - `SRC.GR.2` Interval stabbing / minimum points to hit all ranges — _Interval stabbing / minimum points to hit all ranges_
+  - `SRC.GR.3` Jump / reach / coverage — _Jump / reach / coverage_
+  - `SRC.GR.4` Sort by key with exchange argument — _Sort by key with exchange argument_
+  - `SRC.GR.5` Greedy with a heap — _Greedy with a heap_
+  - `SRC.GR.6` Two-pass greedy — _Two-pass greedy_
+  - `SRC.GR.7` Lexicographic greedy on strings — _Lexicographic greedy on strings_
+  - `SRC.GR.8` Constructive matching — _Constructive matching_
+  - `SRC.GR.9` Huffman / merge costs — _Huffman / merge costs_
+  - `SRC.GR.10` Scheduling with deadlines/penalties — _Scheduling with deadlines/penalties_
+  - `SRC.GR.11` Fractional knapsack — _Fractional knapsack_
+  - `SRC.GR.12` Greedy on frequencies — _Greedy on frequencies_
+  - `SRC.GR.T` Trap: greedy fails, need DP — _Trap: greedy fails, need DP_
+- **SRC.IV · Intervals** (T2)
+  - `SRC.IV.1` Merge overlapping — _Merge overlapping_
+  - `SRC.IV.2` Insert into sorted intervals — _Insert into sorted intervals_
+  - `SRC.IV.3` Intersection of two interval lists — _Intersection of two interval lists_
+  - `SRC.IV.4` Maximum overlap / minimum rooms (heap or sweep) — _Maximum overlap / minimum rooms (heap or sweep)_
+  - `SRC.IV.5` Sweep line with events — _Sweep line with events_
+  - `SRC.IV.6` Remove minimum intervals / minimum arrows — _Remove minimum intervals / minimum arrows_
+  - `SRC.IV.7` Cover a range with the fewest intervals — _Cover a range with the fewest intervals_
+  - `SRC.IV.8` Offline "smallest interval containing q" — _Offline "smallest interval containing q"_
+  - `SRC.IV.9` Interval + DP (weighted scheduling) — _Interval + DP (weighted scheduling)_
+  - `SRC.IV.10` Union length / area — _Union length / area_
+- **SRC.DC · Divide and conquer** (T2)
+  - `SRC.DC.1` merge sort counting — _merge sort counting_
+  - `SRC.DC.2` partition / quickselect — _partition / quickselect_
+  - `SRC.DC.3` recursion on structure — _recursion on structure_
+  - `SRC.DC.4` split-and-combine arrays — _split-and-combine arrays_
+  - `SRC.DC.5` D&C on the answer with a check — _D&C on the answer with a check_
+  - `SRC.DC.6` closest pair, skyline merge — _closest pair, skyline merge_
+  - `SRC.DC.7` FFT / Karatsuba / Strassen — _FFT / Karatsuba / Strassen_
+  - `SRC.DC.8` D&C optimization for DP and CDQ offline — _D&C optimization for DP and CDQ offline_
+- **SRC.BT · Backtracking** (T3)
+  - `SRC.BT.1` Subsets / power set — _Subsets / power set_
+  - `SRC.BT.2` Permutations — _Permutations_
+  - `SRC.BT.3` Combinations and combination sum — _Combinations and combination sum_
+  - `SRC.BT.4` Constraint satisfaction — _Constraint satisfaction_
+  - `SRC.BT.5` String partition / segmentation — _String partition / segmentation_
+  - `SRC.BT.6` Grid path search — _Grid path search_
+  - `SRC.BT.7` Generate valid structures — _Generate valid structures_
+  - `SRC.BT.8` Partition into k groups — _Partition into k groups_
+  - `SRC.BT.9` Pruning toolbox — _Pruning toolbox_
+  - `SRC.BT.10` Backtracking with memo (bridge to DP) — _Backtracking with memo (bridge to DP)_
+- **SRC.BF · Enumeration, search and construction beyond the basics** (T2)
+  - `SRC.BF.1` Meet in the middle — _Meet in the middle_
+  - `SRC.BF.2` Bitmask enumeration for n <= 20 — _Bitmask enumeration for n <= 20_
+  - `SRC.BF.3` Enumerate one variable, solve the rest — _Enumerate one variable, solve the rest_
+  - `SRC.BF.4` Randomization (random pivot, random base hash, random sampling) — _Randomization (random pivot, random base hash, random sampling)_
+  - `SRC.BF.5` Heuristic search (hill climbing, simulated annealing) — _Heuristic search (hill climbing, simulated annealing)_
+  - `SRC.BF.6` Informed search (A, IDA) — _Informed search (A, IDA)_
+  - `SRC.BF.7` Constructive algorithms — _Constructive algorithms_
+  - `SRC.BF.8` Brainteasers and ad-hoc — _Brainteasers and ad-hoc_
+
+## DP — Dynamic programming (19 patterns, 97 sub-patterns)
+
+- **DP.LN · Linear / 1D** (T3)
+  - `DP.LN.1` Fibonacci-style — _Fibonacci-style_
+  - `DP.LN.2` house robber family — _house robber family_
+  - `DP.LN.3` decode ways / counting strings — _decode ways / counting strings_
+  - `DP.LN.4` word break and partition feasibility — _word break and partition feasibility_
+  - `DP.LN.5` max product / sign-tracking — _max product / sign-tracking_
+  - `DP.LN.6` integer break, ugly numbers — _integer break, ugly numbers_
+  - `DP.LN.7` min-cost with k-step jumps — _min-cost with k-step jumps_
+- **DP.GD · Grid / 2D path** (T3)
+  - `DP.GD.1` unique paths and obstacles — _unique paths and obstacles_
+  - `DP.GD.2` min path sum, triangle — _min path sum, triangle_
+  - `DP.GD.3` maximal square/rectangle — _maximal square/rectangle_
+  - `DP.GD.4` dungeon game (reverse DP, LC 174) — _dungeon game (reverse DP, LC 174)_
+  - `DP.GD.5` two-walker DP — _two-walker DP_
+  - `DP.GD.6` falling path — _falling path_
+- **DP.KN · Knapsack family** (T3)
+  - `DP.KN.1` 0/1 knapsack — _0/1 knapsack_
+  - `DP.KN.2` subset sum and partition equal — _subset sum and partition equal_
+  - `DP.KN.3` target sum — _target sum_
+  - `DP.KN.4` unbounded / coin change min — _unbounded / coin change min_
+  - `DP.KN.5` coin change ways — _coin change ways_
+  - `DP.KN.6` combination sum IV order matters — _combination sum IV order matters_
+  - `DP.KN.7` multi-dimension — _multi-dimension_
+  - `DP.KN.8` bounded knapsack with binary splitting — _bounded knapsack with binary splitting_
+  - `DP.KN.9` group knapsack — _group knapsack_
+  - `DP.KN.10` perfect squares — _perfect squares_
+- **DP.SQ · Two-sequence DP** (T3)
+  - `DP.SQ.1` LCS — _LCS_
+  - `DP.SQ.2` edit distance — _edit distance_
+  - `DP.SQ.3` distinct subsequences — _distinct subsequences_
+  - `DP.SQ.4` interleaving strings — _interleaving strings_
+  - `DP.SQ.5` regex / wildcard matching — _regex / wildcard matching_
+  - `DP.SQ.6` shortest common supersequence — _shortest common supersequence_
+  - `DP.SQ.7` delete operations — _delete operations_
+- **DP.LS · Longest increasing subsequence** (T3)
+  - `DP.LS.1` O(n^2) LIS — _O(n^2) LIS_
+  - `DP.LS.2` O(n log n) with patience tails — _O(n log n) with patience tails_
+  - `DP.LS.3` count LIS — _count LIS_
+  - `DP.LS.4` Russian doll — _Russian doll_
+  - `DP.LS.5` largest divisible subset — _largest divisible subset_
+  - `DP.LS.6` bitonic and LIS with data structure — _bitonic and LIS with data structure_
+- **DP.IN · Interval DP** (T3)
+  - `DP.IN.1` burst balloons — _burst balloons_
+  - `DP.IN.2` matrix-chain multiplication — _matrix-chain multiplication_
+  - `DP.IN.3` palindromic substrings/partition — _palindromic substrings/partition_
+  - `DP.IN.4` min cost to cut a stick — _min cost to cut a stick_
+  - `DP.IN.5` triangulation — _triangulation_
+  - `DP.IN.6` stone merging — _stone merging_
+  - `DP.IN.7` strange printer / remove boxes — _strange printer / remove boxes_
+- **DP.TR · Tree DP** (T3)
+  - `DP.TR.1` rob on tree — _rob on tree_
+  - `DP.TR.2` diameter and max path sum — _diameter and max path sum_
+  - `DP.TR.3` subtree knapsack — _subtree knapsack_
+  - `DP.TR.4` rerooting (sum of distances) — _rerooting (sum of distances)_
+  - `DP.TR.5` tree matching / independent set — _tree matching / independent set_
+  - `DP.TR.6` camera placement — _camera placement_
+- **DP.BM · Bitmask DP** (T3)
+  - `DP.BM.1` travelling salesman — _travelling salesman_
+  - `DP.BM.2` assignment / team selection — _assignment / team selection_
+  - `DP.BM.3` game on subsets — _game on subsets_
+  - `DP.BM.4` SOS DP (subset sums) — _SOS DP (subset sums)_
+  - `DP.BM.5` broken-profile / tiling DP (cp-algorithms Parquet) — _broken-profile / tiling DP (cp-algorithms Parquet)_
+  - `DP.BM.6` partition into k groups — _partition into k groups_
+- **DP.DG · Digit DP** (T3)
+  - `DP.DG.1` count numbers <= N with property — _count numbers <= N with property_
+  - `DP.DG.2` tight / leading-zero / mask states — _tight / leading-zero / mask states_
+- **DP.ST · State-machine DP** (T3)
+  - `DP.ST.1` stock buy/sell with cooldown/fee/k transactions — _stock buy/sell with cooldown/fee/k transactions_
+  - `DP.ST.2` automaton DP (KMP automaton) — _automaton DP (KMP automaton)_
+  - `DP.ST.3` paint house / ticket cost — _paint house / ticket cost_
+- **DP.PB · Probability / expectation DP** (T3)
+  - `DP.PB.1` dice and random walks — _dice and random walks_
+  - `DP.PB.2` linearity of expectation — _linearity of expectation_
+  - `DP.PB.3` game win probability — _game win probability_
+- **DP.CN · Counting DP (mod 1e9+7)** (T3)
+  - `DP.CN.1` paths and tilings — _paths and tilings_
+  - `DP.CN.2` Catalan structures — _Catalan structures_
+  - `DP.CN.3` partitions and compositions — _partitions and compositions_
+  - `DP.CN.4` inclusion-exclusion in DP — _inclusion-exclusion in DP_
+- **DP.PT · Partition / split DP** (T3)
+  - `DP.PT.1` split array largest sum — _split array largest sum_
+  - `DP.PT.2` palindrome partition min cuts — _palindrome partition min cuts_
+  - `DP.PT.3` partition array for max sum — _partition array for max sum_
+- **DP.GM · Game DP / minimax** (T3)
+  - `DP.GM.1` predict the winner — _predict the winner_
+  - `DP.GM.2` stone game family — _stone game family_
+  - `DP.GM.3` can-I-win — _can-I-win_
+  - `DP.GM.4` Sprague-Grundy (see MAT.GT) — _Sprague-Grundy (see MAT.GT)_
+- **DP.DG2 · DP on DAG / topological order** (T3)
+  - `DP.DG2.1` longest path in DAG — _longest path in DAG_
+  - `DP.DG2.2` count paths — _count paths_
+  - `DP.DG2.3` CSES Longest Flight Route, Game Routes — _CSES Longest Flight Route, Game Routes_
+- **DP.OP · DP optimizations** (T3)
+  - `DP.OP.1` prefix-sum optimization — _prefix-sum optimization_
+  - `DP.OP.2` monotonic deque optimization — _monotonic deque optimization_
+  - `DP.OP.3` convex hull trick and Li Chao tree — _convex hull trick and Li Chao tree_
+  - `DP.OP.4` divide-and-conquer optimization — _divide-and-conquer optimization_
+  - `DP.OP.5` Knuth optimization — _Knuth optimization_
+  - `DP.OP.6` bitset optimization — _bitset optimization_
+  - `DP.OP.7` Aliens trick (lambda optimization) — _Aliens trick (lambda optimization)_
+  - `DP.OP.8` slope trick — _slope trick_
+  - `DP.OP.9` matrix exponentiation for linear recurrences — _matrix exponentiation for linear recurrences_
+  - `DP.OP.10` SOS DP — _SOS DP_
+- **DP.CT · Circular and cyclic DP** (T3)
+  - `DP.CT.1` rob circular — _rob circular_
+  - `DP.CT.2` circular subarray — _circular subarray_
+  - `DP.CT.3` break the cycle by fixing a point — _break the cycle by fixing a point_
+- **DP.SO · Space and speed optimization** (T3)
+  - `DP.SO.1` rolling arrays — _rolling arrays_
+  - `DP.SO.2` in-place update order — _in-place update order_
+  - `DP.SO.3` memo vs tabulation — _memo vs tabulation_
+  - `DP.SO.4` state compression — _state compression_
+- **DP.TD · Memoized recursion technique** (T3)
+  - `DP.TD.1` top-down with cache — _top-down with cache_
+  - `DP.TD.2` recursion limits — _recursion limits_
+  - `DP.TD.3` converting to iterative — _converting to iterative_
+
+## DS — Data-structure patterns (10 patterns, 82 sub-patterns)
+
+- **DS.LL · Linked lists** (T2)
+  - `DS.LL.1` reversal (whole, range, k-group: LC 206, 92, 25, 24) — _reversal (whole, range, k-group: LC 206, 92, 25, 24)_
+  - `DS.LL.2` merge sorted lists, merge k lists — _merge sorted lists, merge k lists_
+  - `DS.LL.3` runner techniques — _runner techniques_
+  - `DS.LL.4` reorder and partition — _reorder and partition_
+  - `DS.LL.5` dummy-node technique — _dummy-node technique_
+  - `DS.LL.6` copy with random pointer — _copy with random pointer_
+  - `DS.LL.7` add numbers — _add numbers_
+  - `DS.LL.8` intersection — _intersection_
+  - `DS.LL.9` sort list — _sort list_
+  - `DS.LL.10` doubly-linked list design — _doubly-linked list design_
+  - `DS.LL.11` flatten multilevel — _flatten multilevel_
+- **DS.TR · Binary trees** (T2)
+  - `DS.TR.1` DFS traversals (pre/in/post), recursive and iterative — _DFS traversals (pre/in/post), recursive and iterative_
+  - `DS.TR.2` BFS level order variants — _BFS level order variants_
+  - `DS.TR.3` Return-value recursion (height, diameter, balanced) — _Return-value recursion (height, diameter, balanced)_
+  - `DS.TR.4` Path sums (root-to-leaf, any path, prefix sums on paths) — _Path sums (root-to-leaf, any path, prefix sums on paths)_
+  - `DS.TR.5` LCA — _LCA_
+  - `DS.TR.6` Construct from traversals — _Construct from traversals_
+  - `DS.TR.7` Serialize / deserialize — _Serialize / deserialize_
+  - `DS.TR.8` Views and boundary (left/right/top/vertical) — _Views and boundary (left/right/top/vertical)_
+  - `DS.TR.9` Symmetry, same-tree, subtree — _Symmetry, same-tree, subtree_
+  - `DS.TR.10` Modify structure (invert, flatten, connect next pointers) — _Modify structure (invert, flatten, connect next pointers)_
+  - `DS.TR.11` Distance-k and parent pointers — _Distance-k and parent pointers_
+  - `DS.TR.12` Delete nodes / forest — _Delete nodes / forest_
+  - `DS.TR.13` Morris traversal (O(1) space) — _Morris traversal (O(1) space)_
+  - `DS.TR.14` Tree to graph conversion — _Tree to graph conversion_
+- **DS.BST · Binary search trees** (T2)
+  - `DS.BST.1` validate — _validate_
+  - `DS.BST.2` kth smallest, inorder successor, iterator — _kth smallest, inorder successor, iterator_
+  - `DS.BST.3` insert/delete — _insert/delete_
+  - `DS.BST.4` build from sorted array/list, from preorder — _build from sorted array/list, from preorder_
+  - `DS.BST.5` range queries and two-sum in BST — _range queries and two-sum in BST_
+  - `DS.BST.6` recover swapped nodes — _recover swapped nodes_
+  - `DS.BST.7` count BSTs — _count BSTs_
+  - `DS.BST.8` balancing trees (AVL, red-black, treap: cp-algorithms Treap) — _balancing trees (AVL, red-black, treap: cp-algorithms Treap)_
+- **DS.TRIE · Tries** (T2)
+  - `DS.TRIE.1` insert/search/prefix — _insert/search/prefix_
+  - `DS.TRIE.2` wildcard search — _wildcard search_
+  - `DS.TRIE.3` trie + backtracking on grids — _trie + backtracking on grids_
+  - `DS.TRIE.4` autocomplete and top suggestions — _autocomplete and top suggestions_
+  - `DS.TRIE.5` replace words / longest word — _replace words / longest word_
+  - `DS.TRIE.6` XOR trie — _XOR trie_
+  - `DS.TRIE.7` prefix and suffix search — _prefix and suffix search_
+  - `DS.TRIE.8` stream of characters, Aho-Corasick — _stream of characters, Aho-Corasick_
+  - `DS.TRIE.9` count words by prefix — _count words by prefix_
+- **DS.HP · Heap / priority queue** (T3)
+  - `DS.HP.1` Top K elements (size-k heap) — _Top K elements (size-k heap)_
+  - `DS.HP.2` K-way merge — _K-way merge_
+  - `DS.HP.3` Two heaps (running median, sliding median) — _Two heaps (running median, sliding median)_
+  - `DS.HP.4` Scheduling and greedy with heap — _Scheduling and greedy with heap_
+  - `DS.HP.5` Heap + hashmap, lazy deletion — _Heap + hashmap, lazy deletion_
+  - `DS.HP.6` Dijkstra-style relaxation — _Dijkstra-style relaxation_
+  - `DS.HP.7` Event simulation — _Event simulation_
+  - `DS.HP.8` Heap sort / build-heap complexity — _Heap sort / build-heap complexity_
+  - `DS.HP.9` Custom priority comparators / tuples — _Custom priority comparators / tuples_
+- **DS.UF · Disjoint set union** (T2)
+  - `DS.UF.1` connectivity and components count — _connectivity and components count_
+  - `DS.UF.2` redundant connection / cycle detection — _redundant connection / cycle detection_
+  - `DS.UF.3` accounts merge / equivalence classes — _accounts merge / equivalence classes_
+  - `DS.UF.4` grid DSU — _grid DSU_
+  - `DS.UF.5` Kruskal's MST — _Kruskal's MST_
+  - `DS.UF.6` weighted DSU — _weighted DSU_
+  - `DS.UF.7` DSU with rollback and offline queries — _DSU with rollback and offline queries_
+  - `DS.UF.8` DSU for bipartite check — _DSU for bipartite check_
+  - `DS.UF.9` stones/regions problems — _stones/regions problems_
+- **DS.HS · Hash-based design and caches** (T2)
+  - `DS.HS.1` LRU cache — _LRU cache_
+  - `DS.HS.2` LFU cache — _LFU cache_
+  - `DS.HS.3` randomized set with O(1) ops — _randomized set with O(1) ops_
+  - `DS.HS.4` hash map/set implementation — _hash map/set implementation_
+  - `DS.HS.5` time-based key-value and snapshot structures — _time-based key-value and snapshot structures_
+  - `DS.HS.6` all-O(1) structures — _all-O(1) structures_
+  - `DS.HS.7` rolling hash — _rolling hash_
+  - `DS.HS.8` consistent hashing and hash functions — _consistent hashing and hash functions_
+- **DS.OR · Ordered structures** (T2)
+  - `DS.OR.1` TreeMap/TreeSet floor/ceiling — _TreeMap/TreeSet floor/ceiling_
+  - `DS.OR.2` order statistics — _order statistics_
+  - `DS.OR.3` sliding window median — _sliding window median_
+  - `DS.OR.4` skip lists and balanced trees — _skip lists and balanced trees_
+  - `DS.OR.5` policy-based structures (C++ ordered_set). LC tag ordered-set — _policy-based structures (C++ ordered_set). LC tag ordered-set_
+- **DS.SD · Design problems (class and API design)** (T2)
+  - `DS.SD.1` iterators — _iterators_
+  - `DS.SD.2` stacks and queues with extra ops — _stacks and queues with extra ops_
+  - `DS.SD.3` feeds and counters — _feeds and counters_
+  - `DS.SD.4` file systems and tries as design — _file systems and tries as design_
+  - `DS.SD.5` circular buffers — _circular buffers_
+  - `DS.SD.6` data stream problems — _data stream problems_
+  - `DS.SD.7` game design (tic-tac-toe, snake) as simulation — _game design (tic-tac-toe, snake) as simulation_
+  - `DS.SD.8` concurrency-flavored design — _concurrency-flavored design_
+- **DS.SG · Segment tree, Fenwick tree, sparse table, sqrt decomposition** (T2)
+  - `DS.SG.1` Segment tree, Fenwick tree, sparse table, sqrt decomposition — _Segment tree, Fenwick tree, sparse table, sqrt decomposition_
+
+## GRA — Graphs (14 patterns, 88 sub-patterns)
+
+- **GRA.RP · Representation and traversal basics** (T2)
+  - `GRA.RP.1` adjacency list vs matrix vs edge list — _adjacency list vs matrix vs edge list_
+  - `GRA.RP.2` BFS and DFS (recursive, iterative) — _BFS and DFS (recursive, iterative)_
+  - `GRA.RP.3` grid as a graph (4/8 directions) — _grid as a graph (4/8 directions)_
+  - `GRA.RP.4` implicit state-space graphs — _implicit state-space graphs_
+  - `GRA.RP.5` visited-set discipline — _visited-set discipline_
+- **GRA.BF · BFS family** (T2)
+  - `GRA.BF.1` shortest path in unweighted graph — _shortest path in unweighted graph_
+  - `GRA.BF.2` multi-source BFS (rotting oranges, walls and gates, 01 matrix) — _multi-source BFS (rotting oranges, walls and gates, 01 matrix)_
+  - `GRA.BF.3` 0-1 BFS with a deque — _0-1 BFS with a deque_
+  - `GRA.BF.4` BFS over states (word ladder, lock, sliding puzzle, bitmask states) — _BFS over states (word ladder, lock, sliding puzzle, bitmask states)_
+  - `GRA.BF.5` bidirectional BFS — _bidirectional BFS_
+  - `GRA.BF.6` level-by-level BFS — _level-by-level BFS_
+- **GRA.DF · DFS family** (T2)
+  - `GRA.DF.1` connected components and flood fill — _connected components and flood fill_
+  - `GRA.DF.2` cycle detection (directed with colors, undirected with parent) — _cycle detection (directed with colors, undirected with parent)_
+  - `GRA.DF.3` DFS with timestamps (tin/tout, parent, depth) — _DFS with timestamps (tin/tout, parent, depth)_
+  - `GRA.DF.4` Euler tour flattening — _Euler tour flattening_
+  - `GRA.DF.5` pacific/atlantic style reverse search — _pacific/atlantic style reverse search_
+  - `GRA.DF.6` clone/copy graph — _clone/copy graph_
+  - `GRA.DF.7` backtracking on graphs (all paths) — _backtracking on graphs (all paths)_
+  - `GRA.DF.8` recursion depth limits — _recursion depth limits_
+- **GRA.TS · Topological sort** (T2)
+  - `GRA.TS.1` Kahn's algorithm (indegrees) — _Kahn's algorithm (indegrees)_
+  - `GRA.TS.2` DFS post-order — _DFS post-order_
+  - `GRA.TS.3` course schedule — _course schedule_
+  - `GRA.TS.4` alien dictionary — _alien dictionary_
+  - `GRA.TS.5` DP over a DAG — _DP over a DAG_
+  - `GRA.TS.6` parallel courses and longest chain — _parallel courses and longest chain_
+  - `GRA.TS.7` unique ordering detection — _unique ordering detection_
+- **GRA.SP · Shortest paths** (T2)
+  - `GRA.SP.1` Dijkstra (heap) — _Dijkstra (heap)_
+  - `GRA.SP.2` Dijkstra with extra state (k stops, fuel) — _Dijkstra with extra state (k stops, fuel)_
+  - `GRA.SP.3` Bellman-Ford and SPFA — _Bellman-Ford and SPFA_
+  - `GRA.SP.4` Floyd-Warshall — _Floyd-Warshall_
+  - `GRA.SP.5` negative cycle detection — _negative cycle detection_
+  - `GRA.SP.6` shortest path counting — _shortest path counting_
+  - `GRA.SP.7` minimax / bottleneck paths (minimize the maximum edge) — _minimax / bottleneck paths (minimize the maximum edge)_
+  - `GRA.SP.8` difference constraints — _difference constraints_
+  - `GRA.SP.9` A — _A_
+  - `GRA.SP.10` Johnson — _Johnson_
+  - `GRA.SP.11` 0-1 BFS — _0-1 BFS_
+  - `GRA.SP.12` multi-criteria paths — _multi-criteria paths_
+- **GRA.MS · Minimum spanning tree** (T2)
+  - `GRA.MS.1` Kruskal + DSU — _Kruskal + DSU_
+  - `GRA.MS.2` Prim with heap — _Prim with heap_
+  - `GRA.MS.3` Boruvka — _Boruvka_
+  - `GRA.MS.4` second-best MST — _second-best MST_
+  - `GRA.MS.5` MST on implicit/complete graphs — _MST on implicit/complete graphs_
+  - `GRA.MS.6` max spanning tree and MST queries — _max spanning tree and MST queries_
+- **GRA.CN · Connectivity** (T2)
+  - `GRA.CN.1` bridges — _bridges_
+  - `GRA.CN.2` articulation points — _articulation points_
+  - `GRA.CN.3` biconnected components — _biconnected components_
+  - `GRA.CN.4` strongly connected components (Tarjan, Kosaraju) — _strongly connected components (Tarjan, Kosaraju)_
+  - `GRA.CN.5` condensation DAG — _condensation DAG_
+  - `GRA.CN.6` 2-SAT — _2-SAT_
+  - `GRA.CN.7` strong orientation — _strong orientation_
+  - `GRA.CN.8` dynamic connectivity offline — _dynamic connectivity offline_
+- **GRA.EU · Eulerian and Hamiltonian** (T2)
+  - `GRA.EU.1` Hierholzer for Euler path/circuit — _Hierholzer for Euler path/circuit_
+  - `GRA.EU.2` Euler conditions (degrees) — _Euler conditions (degrees)_
+  - `GRA.EU.3` reconstruct itinerary — _reconstruct itinerary_
+  - `GRA.EU.4` de Bruijn sequences — _de Bruijn sequences_
+  - `GRA.EU.5` Hamiltonian path via bitmask DP — _Hamiltonian path via bitmask DP_
+- **GRA.FL · Flows and matching** (T2)
+  - `GRA.FL.1` max flow (Edmonds-Karp, Dinic) — _max flow (Edmonds-Karp, Dinic)_
+  - `GRA.FL.2` min cut — _min cut_
+  - `GRA.FL.3` bipartite matching (Kuhn, Hopcroft-Karp) — _bipartite matching (Kuhn, Hopcroft-Karp)_
+  - `GRA.FL.4` assignment problem (Hungarian) — _assignment problem (Hungarian)_
+  - `GRA.FL.5` min-cost max-flow — _min-cost max-flow_
+  - `GRA.FL.6` flows with demands — _flows with demands_
+  - `GRA.FL.7` project selection and closure — _project selection and closure_
+  - `GRA.FL.8` Konig's theorem and vertex covers — _Konig's theorem and vertex covers_
+- **GRA.BP · Bipartite and coloring** (T2)
+  - `GRA.BP.1` bipartite check (BFS/DFS/DSU) — _bipartite check (BFS/DFS/DSU)_
+  - `GRA.BP.2` possible bipartition — _possible bipartition_
+  - `GRA.BP.3` odd cycle logic — _odd cycle logic_
+  - `GRA.BP.4` graph coloring heuristics — _graph coloring heuristics_
+- **GRA.TA · Tree algorithms on graphs** (T2)
+  - `GRA.TA.1` diameter and centers — _diameter and centers_
+  - `GRA.TA.2` LCA (binary lifting, Euler tour + RMQ, Tarjan offline) — _LCA (binary lifting, Euler tour + RMQ, Tarjan offline)_
+  - `GRA.TA.3` heavy-light decomposition — _heavy-light decomposition_
+  - `GRA.TA.4` centroid decomposition — _centroid decomposition_
+  - `GRA.TA.5` rerooting — _rerooting_
+  - `GRA.TA.6` small-to-large merging — _small-to-large merging_
+  - `GRA.TA.7` tree isomorphism and hashing — _tree isomorphism and hashing_
+  - `GRA.TA.8` Prufer codes — _Prufer codes_
+  - `GRA.TA.9` virtual trees — _virtual trees_
+  - `GRA.TA.10` binary lifting for k-th ancestor — _binary lifting for k-th ancestor_
+- **GRA.FG · Functional graphs** (T2)
+  - `GRA.FG.1` cycle in functional graph — _cycle in functional graph_
+  - `GRA.FG.2` k-th successor by binary lifting — _k-th successor by binary lifting_
+  - `GRA.FG.3` rho-shaped structure — _rho-shaped structure_
+- **GRA.GM · Games on graphs** (T2)
+  - `GRA.GM.1` win/lose/draw by retrograde analysis — _win/lose/draw by retrograde analysis_
+  - `GRA.GM.2` Sprague-Grundy on DAGs (see MAT.GT) — _Sprague-Grundy on DAGs (see MAT.GT)_
+- **GRA.SPC · Special structures** (T2)
+  - `GRA.SPC.1` planar graphs (cp-algorithms) — _planar graphs (cp-algorithms)_
+  - `GRA.SPC.2` grid shortest path with obstacle elimination — _grid shortest path with obstacle elimination_
+  - `GRA.SPC.3` graph on permutations — _graph on permutations_
+  - `GRA.SPC.4` cycle space and XOR basis on graphs — _cycle space and XOR basis on graphs_
+
+## MAT — Math, number theory, combinatorics, geometry, bits and games (11 patterns, 76 sub-patterns)
+
+- **MAT.NT · Number theory** (T2)
+  - `MAT.NT.1` gcd/lcm and Euclid (extended Euclid, Diophantine) — _gcd/lcm and Euclid (extended Euclid, Diophantine)_
+  - `MAT.NT.2` primes and sieves (Eratosthenes, linear, segmented) — _primes and sieves (Eratosthenes, linear, segmented)_
+  - `MAT.NT.3` primality tests and factorization (trial division, Miller-Rabin, Pollard rho) — _primality tests and factorization (trial division, Miller-Rabin, Pollard rho)_
+  - `MAT.NT.4` modular arithmetic (inverse, exponentiation, CRT, discrete log, primitive roots) — _modular arithmetic (inverse, exponentiation, CRT, discrete log, primitive roots)_
+  - `MAT.NT.5` divisors and multiplicative functions (phi, Mobius, divisor sums) — _divisors and multiplicative functions (phi, Mobius, divisor sums)_
+  - `MAT.NT.6` base conversion and digit sums — _base conversion and digit sums_
+  - `MAT.NT.7` Fibonacci and fast doubling — _Fibonacci and fast doubling_
+- **MAT.CB · Combinatorics** (T2)
+  - `MAT.CB.1` binomial coefficients mod p (factorials, Lucas) — _binomial coefficients mod p (factorials, Lucas)_
+  - `MAT.CB.2` Catalan numbers and bracket sequences — _Catalan numbers and bracket sequences_
+  - `MAT.CB.3` stars and bars — _stars and bars_
+  - `MAT.CB.4` inclusion-exclusion — _inclusion-exclusion_
+  - `MAT.CB.5` Burnside / Polya — _Burnside / Polya_
+  - `MAT.CB.6` derangements and Stirling numbers — _derangements and Stirling numbers_
+  - `MAT.CB.7` generating combinations/permutations — _generating combinations/permutations_
+  - `MAT.CB.8` pigeonhole — _pigeonhole_
+  - `MAT.CB.9` counting with symmetry — _counting with symmetry_
+- **MAT.PR · Probability and sampling** (T2)
+  - `MAT.PR.1` expectation and linearity of expectation — _expectation and linearity of expectation_
+  - `MAT.PR.2` reservoir sampling — _reservoir sampling_
+  - `MAT.PR.3` rejection sampling — _rejection sampling_
+  - `MAT.PR.4` shuffle correctness (Fisher-Yates) — _shuffle correctness (Fisher-Yates)_
+  - `MAT.PR.5` weighted random pick — _weighted random pick_
+- **MAT.GE · Geometry** (T2)
+  - `MAT.GE.1` vectors, cross/dot products, orientation — _vectors, cross/dot products, orientation_
+  - `MAT.GE.2` segment intersection — _segment intersection_
+  - `MAT.GE.3` polygon area and point in polygon — _polygon area and point in polygon_
+  - `MAT.GE.4` convex hull (Andrew, Graham) — _convex hull (Andrew, Graham)_
+  - `MAT.GE.5` rotating calipers — _rotating calipers_
+  - `MAT.GE.6` closest pair — _closest pair_
+  - `MAT.GE.7` sweep line geometry — _sweep line geometry_
+  - `MAT.GE.8` Pick's theorem and lattice points — _Pick's theorem and lattice points_
+  - `MAT.GE.9` circles and tangents — _circles and tangents_
+  - `MAT.GE.10` half-plane intersection — _half-plane intersection_
+  - `MAT.GE.11` Manhattan distance transforms — _Manhattan distance transforms_
+  - `MAT.GE.12` minimum enclosing circle — _minimum enclosing circle_
+  - `MAT.GE.13` Delaunay/Voronoi — _Delaunay/Voronoi_
+- **MAT.NM · Numerical methods and linear algebra** (T2)
+  - `MAT.NM.1` Gaussian elimination and determinants — _Gaussian elimination and determinants_
+  - `MAT.NM.2` matrix exponentiation — _matrix exponentiation_
+  - `MAT.NM.3` linear recurrences — _linear recurrences_
+  - `MAT.NM.4` FFT / NTT and polynomial operations — _FFT / NTT and polynomial operations_
+  - `MAT.NM.5` Newton's method — _Newton's method_
+  - `MAT.NM.6` Simpson integration — _Simpson integration_
+  - `MAT.NM.7` big integer arithmetic — _big integer arithmetic_
+- **MAT.BT · Bit manipulation** (T2)
+  - `MAT.BT.1` basic ops (set/clear/toggle/check, lowbit) — _basic ops (set/clear/toggle/check, lowbit)_
+  - `MAT.BT.2` XOR properties (single number, swap, parity) — _XOR properties (single number, swap, parity)_
+  - `MAT.BT.3` counting bits and popcount DP — _counting bits and popcount DP_
+  - `MAT.BT.4` submask and subset enumeration — _submask and subset enumeration_
+  - `MAT.BT.5` bitwise AND/OR range tricks — _bitwise AND/OR range tricks_
+  - `MAT.BT.6` Gray code — _Gray code_
+  - `MAT.BT.7` bitset optimization — _bitset optimization_
+  - `MAT.BT.8` XOR basis (linear basis) — _XOR basis (linear basis)_
+  - `MAT.BT.9` bitwise tries — _bitwise tries_
+  - `MAT.BT.10` bitmask as set state (see DP.BM) — _bitmask as set state (see DP.BM)_
+- **MAT.GT · Game theory** (T2)
+  - `MAT.GT.1` Nim and Nim variants — _Nim and Nim variants_
+  - `MAT.GT.2` Sprague-Grundy numbers — _Sprague-Grundy numbers_
+  - `MAT.GT.3` minimax and alpha-beta — _minimax and alpha-beta_
+  - `MAT.GT.4` parity and symmetry strategies — _parity and symmetry strategies_
+  - `MAT.GT.5` misere games — _misere games_
+  - `MAT.GT.6` games on graphs — _games on graphs_
+  - `MAT.GT.7` DP games (see DP.GM) — _DP games (see DP.GM)_
+- **MAT.SC · Scheduling theory** (T2)
+  - `MAT.SC.1` one machine ordering — _one machine ordering_
+  - `MAT.SC.2` two machines (Johnson's rule) — _two machines (Johnson's rule)_
+  - `MAT.SC.3` deadlines and durations — _deadlines and durations_
+- **MAT.EX · Expression parsing** (T2)
+  - `MAT.EX.1` shunting-yard — _shunting-yard_
+  - `MAT.EX.2` recursive descent — _recursive descent_
+  - `MAT.EX.3` calculators — _calculators_
+- **MAT.IN · Math tricks in interviews** (T2)
+  - `MAT.IN.1` digit manipulation — _digit manipulation_
+  - `MAT.IN.2` palindromic numbers — _palindromic numbers_
+  - `MAT.IN.3` happy numbers — _happy numbers_
+  - `MAT.IN.4` roman numerals — _roman numerals_
+  - `MAT.IN.5` excel columns — _excel columns_
+  - `MAT.IN.6` trailing zeros of factorial — _trailing zeros of factorial_
+  - `MAT.IN.7` reverse integer with overflow — _reverse integer with overflow_
+- **MAT.CN · Constructive and parity reasoning** (T2)
+  - `MAT.CN.1` invariants — _invariants_
+  - `MAT.CN.2` coloring arguments — _coloring arguments_
+  - `MAT.CN.3` parity — _parity_
+  - `MAT.CN.4` pigeonhole — _pigeonhole_
+  - `MAT.CN.5` extremal principle — _extremal principle_
+
+## STR — Strings (11 patterns, 46 sub-patterns)
+
+- **STR.BS · String basics and parsing** (T2)
+  - `STR.BS.1` reverse/split/join and tokenization — _reverse/split/join and tokenization_
+  - `STR.BS.2` atoi / number parsing — _atoi / number parsing_
+  - `STR.BS.3` compression and run-length — _compression and run-length_
+  - `STR.BS.4` zigzag and formatting — _zigzag and formatting_
+  - `STR.BS.5` case and character classes — _case and character classes_
+  - `STR.BS.6` big-number string arithmetic — _big-number string arithmetic_
+- **STR.PL · Palindromes** (T2)
+  - `STR.PL.1` expand around center — _expand around center_
+  - `STR.PL.2` DP table — _DP table_
+  - `STR.PL.3` Manacher's algorithm (cp-algorithms) — _Manacher's algorithm (cp-algorithms)_
+  - `STR.PL.4` palindromic tree — _palindromic tree_
+  - `STR.PL.5` palindrome pairs with trie/hash — _palindrome pairs with trie/hash_
+  - `STR.PL.6` shortest palindrome via KMP — _shortest palindrome via KMP_
+- **STR.AN · Anagram and permutation matching** (T2)
+  - `STR.AN.1` frequency compare window — _frequency compare window_
+  - `STR.AN.2` group by signature — _group by signature_
+  - `STR.AN.3` substring with concatenation — _substring with concatenation_
+- **STR.MT · Pattern matching** (T2)
+  - `STR.MT.1` KMP / prefix function — _KMP / prefix function_
+  - `STR.MT.2` Z-function — _Z-function_
+  - `STR.MT.3` Rabin-Karp — _Rabin-Karp_
+  - `STR.MT.4` Boyer-Moore — _Boyer-Moore_
+  - `STR.MT.5` Aho-Corasick for many patterns — _Aho-Corasick for many patterns_
+  - `STR.MT.6` regex/wildcard via DP (see DP.SQ) — _regex/wildcard via DP (see DP.SQ)_
+- **STR.HS · String hashing** (T2)
+  - `STR.HS.1` polynomial rolling hash — _polynomial rolling hash_
+  - `STR.HS.2` double hashing / anti-collision — _double hashing / anti-collision_
+  - `STR.HS.3` LCP via hash + binary search — _LCP via hash + binary search_
+  - `STR.HS.4` duplicate substrings — _duplicate substrings_
+  - `STR.HS.5` hashing structures (tree hashing) — _hashing structures (tree hashing)_
+- **STR.SF · Suffix structures** (T2)
+  - `STR.SF.1` suffix array and LCP array — _suffix array and LCP array_
+  - `STR.SF.2` suffix automaton — _suffix automaton_
+  - `STR.SF.3` suffix tree (Ukkonen) — _suffix tree (Ukkonen)_
+  - `STR.SF.4` distinct substring counting — _distinct substring counting_
+  - `STR.SF.5` longest repeated substring — _longest repeated substring_
+  - `STR.SF.6` Lyndon factorization and minimal rotation — _Lyndon factorization and minimal rotation_
+- **STR.SQ · Subsequence problems** (T2)
+  - `STR.SQ.1` is-subsequence — _is-subsequence_
+  - `STR.SQ.2` count distinct subsequences — _count distinct subsequences_
+  - `STR.SQ.3` LCS and edit distance (see DP.SQ) — _LCS and edit distance (see DP.SQ)_
+  - `STR.SQ.4` smallest subsequence of distinct characters — _smallest subsequence of distinct characters_
+- **STR.GR · String greedy and lexicographic** (T2)
+  - `STR.GR.1` remove k digits / duplicates — _remove k digits / duplicates_
+  - `STR.GR.2` partition labels — _partition labels_
+  - `STR.GR.3` reorganize string — _reorganize string_
+  - `STR.GR.4` custom order sorting — _custom order sorting_
+- **STR.SW · String windows** (T2)
+  - `STR.SW.1` String windows — _String windows_
+- **STR.TR · String + trie** (T2)
+  - `STR.TR.1` String + trie — _String + trie_
+- **STR.RP · Repetitions and periodicity** (T2)
+  - `STR.RP.1` repeated substring — _repeated substring_
+  - `STR.RP.2` periods and borders — _periods and borders_
+  - `STR.RP.3` finding repetitions (Main-Lorentz, cp-algorithms) — _finding repetitions (Main-Lorentz, cp-algorithms)_
+  - `STR.RP.4` string rotation checks — _string rotation checks_
+
+## QRY — Query, offline and advanced structure techniques (14 patterns, 48 sub-patterns)
+
+- **QRY.RQ · Range queries on static arrays** (T4)
+  - `QRY.RQ.1` prefix sums (see ARR.PS) — _prefix sums (see ARR.PS)_
+  - `QRY.RQ.2` sparse table for RMQ (idempotent queries) — _sparse table for RMQ (idempotent queries)_
+  - `QRY.RQ.3` min/max stack and queue — _min/max stack and queue_
+  - `QRY.RQ.4` sqrt tree — _sqrt tree_
+- **QRY.SG · Segment trees** (T4)
+  - `QRY.SG.1` point update, range query — _point update, range query_
+  - `QRY.SG.2` lazy propagation (range update) — _lazy propagation (range update)_
+  - `QRY.SG.3` iterative/bottom-up segment tree — _iterative/bottom-up segment tree_
+  - `QRY.SG.4` merge-sort tree — _merge-sort tree_
+  - `QRY.SG.5` persistent segment tree — _persistent segment tree_
+  - `QRY.SG.6` segment tree beats — _segment tree beats_
+  - `QRY.SG.7` segment tree on coordinates (compression) — _segment tree on coordinates (compression)_
+  - `QRY.SG.8` descent (find first index with property) — _descent (find first index with property)_
+- **QRY.BT · Fenwick / BIT** (T4)
+  - `QRY.BT.1` point update prefix query — _point update prefix query_
+  - `QRY.BT.2` range update point query — _range update point query_
+  - `QRY.BT.3` inversion counting — _inversion counting_
+  - `QRY.BT.4` 2D BIT — _2D BIT_
+  - `QRY.BT.5` BIT binary descent for k-th — _BIT binary descent for k-th_
+- **QRY.SQ · Sqrt decomposition and Mo's algorithm** (T4)
+  - `QRY.SQ.1` block decomposition — _block decomposition_
+  - `QRY.SQ.2` Mo's offline queries — _Mo's offline queries_
+  - `QRY.SQ.3` Mo on trees — _Mo on trees_
+  - `QRY.SQ.4` sqrt on queries — _sqrt on queries_
+- **QRY.CC · Coordinate compression** (T4)
+  - `QRY.CC.1` compress values to ranks before BIT/segment tree — _compress values to ranks before BIT/segment tree_
+- **QRY.OF · Offline processing** (T4)
+  - `QRY.OF.1` sort queries and sweep — _sort queries and sweep_
+  - `QRY.OF.2` offline DSU — _offline DSU_
+  - `QRY.OF.3` CDQ divide and conquer — _CDQ divide and conquer_
+  - `QRY.OF.4` parallel binary search — _parallel binary search_
+- **QRY.CD · CDQ and D&C on time** (T4)
+  - `QRY.CD.1` offline dynamic problems — _offline dynamic problems_
+- **QRY.PB · Parallel binary search** (T4)
+  - `QRY.PB.1` answer many monotone queries together — _answer many monotone queries together_
+- **QRY.BL · Binary lifting** (T4)
+  - `QRY.BL.1` k-th ancestor — _k-th ancestor_
+  - `QRY.BL.2` LCA — _LCA_
+  - `QRY.BL.3` jump pointers on functional graphs — _jump pointers on functional graphs_
+- **QRY.LS · Line sweep** (T4)
+  - `QRY.LS.1` events sorted by coordinate — _events sorted by coordinate_
+  - `QRY.LS.2` sweep + ordered set — _sweep + ordered set_
+  - `QRY.LS.3` sweep + segment tree (rectangle union) — _sweep + segment tree (rectangle union)_
+- **QRY.SM · Small-to-large merging and DSU on tree** (T4)
+  - `QRY.SM.1` Small-to-large merging and DSU on tree — _Small-to-large merging and DSU on tree_
+- **QRY.HD · Heavy structures** (T4)
+  - `QRY.HD.1` HLD — _HLD_
+  - `QRY.HD.2` centroid decomposition — _centroid decomposition_
+  - `QRY.HD.3` link-cut trees — _link-cut trees_
+  - `QRY.HD.4` treaps/splay (implicit keys) — _treaps/splay (implicit keys)_
+  - `QRY.HD.5` persistent structures — _persistent structures_
+  - `QRY.HD.6` wavelet trees — _wavelet trees_
+  - `QRY.HD.7` KD-trees — _KD-trees_
+- **QRY.RM · Range median / k-th / distinct counts** (T4)
+  - `QRY.RM.1` merge-sort tree — _merge-sort tree_
+  - `QRY.RM.2` persistent segment tree — _persistent segment tree_
+  - `QRY.RM.3` wavelet tree — _wavelet tree_
+- **QRY.TA · Techniques for amortization** (T4)
+  - `QRY.TA.1` amortized analysis — _amortized analysis_
+  - `QRY.TA.2` potential functions — _potential functions_
+  - `QRY.TA.3` two pointers as amortization — _two pointers as amortization_
+
+## TRK — Optional tracks (off by default) (6 patterns, 27 sub-patterns)
+
+- **TRK.SQ · SQL / Database** (T2)
+  - `TRK.SQ.1` joins — _joins_
+  - `TRK.SQ.2` group by and having — _group by and having_
+  - `TRK.SQ.3` window functions (rank — _window functions (rank_
+  - `TRK.SQ.4` lag/lead — _lag/lead_
+  - `TRK.SQ.5` running totals) — _running totals)_
+  - `TRK.SQ.6` self-joins — _self-joins_
+  - `TRK.SQ.7` anti-joins — _anti-joins_
+  - `TRK.SQ.8` recursive CTEs — _recursive CTEs_
+  - `TRK.SQ.9` pivoting — _pivoting_
+  - `TRK.SQ.10` deduplication — _deduplication_
+  - `TRK.SQ.11` gaps and islands — _gaps and islands_
+- **TRK.CC · Concurrency** (T2)
+  - `TRK.CC.1` ordering with semaphores/locks/condition variables — _ordering with semaphores/locks/condition variables_
+  - `TRK.CC.2` producer-consumer — _producer-consumer_
+  - `TRK.CC.3` bounded blocking queue — _bounded blocking queue_
+  - `TRK.CC.4` dining philosophers — _dining philosophers_
+  - `TRK.CC.5` thread-safe counters (LeetCode category concurrency) — _thread-safe counters (LeetCode category concurrency)_
+- **TRK.SH · Shell** (T2)
+  - `TRK.SH.1` grep/sed/awk one-liners — _grep/sed/awk one-liners_
+  - `TRK.SH.2` parsing files (LeetCode category shell) — _parsing files (LeetCode category shell)_
+- **TRK.JS · JavaScript** (T2)
+  - `TRK.JS.1` closures — _closures_
+  - `TRK.JS.2` promises — _promises_
+  - `TRK.JS.3` async patterns — _async patterns_
+  - `TRK.JS.4` array methods (LeetCode category javascript) — _array methods (LeetCode category javascript)_
+- **TRK.PD · Pandas** (T2)
+  - `TRK.PD.1` dataframe filtering — _dataframe filtering_
+  - `TRK.PD.2` grouping — _grouping_
+  - `TRK.PD.3` merging (LeetCode category pandas) — _merging (LeetCode category pandas)_
+- **TRK.IN · Interactive problems** (T2)
+  - `TRK.IN.1` binary search with queries, guess games, adaptive judges (LC tag interactive — _binary search with queries, guess games, adaptive judges (LC tag interactive_
+  - `TRK.IN.2` CF interactive, communication) — _CF interactive, communication)_
+

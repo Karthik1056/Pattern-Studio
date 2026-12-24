@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "stage": 1,
+      "name": "Foundations",
+      "patterns": [
+        "FND.CX",
+        "FND.BF",
+        "FND.SIM",
+        "FND.TST",
+        "FND.LNG"
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "Arrays, hashing and sorting",
+      "patterns": [
+        "ARR.AH",
+        "ARR.SO",
+        "ARR.MX",
+        "STR.BS",
+        "MAT.IN"
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "Pointers, windows and prefix sums",
+      "patterns": [
+        "ARR.TP",
+        "ARR.PS",
+        "ARR.SW",
+        "ARR.KD",
+        "ARR.CS",
+        "STR.AN"
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "Searching, stacks and recursion",
+      "patterns": [
+        "SRC.BS",
+        "ARR.ST",
+        "ARR.QD",
+        "ARR.MS",
+        "FND.PRF",
+        "SRC.BT",
+        "MAT.BT"
+      ]
+    },
+    {
+      "stage": 5,
+      "name": "Linked lists, intervals, greedy, heaps",
+      "patterns": [
+        "DS.LL",
+        "ARR.FS",
+        "SRC.IV",
+        "SRC.GR",
+        "DS.HP",
+        "DS.HS"
+      ]
+    },
+    {
+      "stage": 6,
+      "name": "Trees, tries and divide and conquer",
+      "patterns": [
+        "DS.TR",
+        "DS.BST",
+        "DS.TRIE",
+        "SRC.DC"
+      ]
+    },
+    {
+      "stage": 7,
+      "name": "Graph basics",
+      "patterns": [
+        "GRA.RP",
+        "GRA.DF",
+        "GRA.BF",
+        "GRA.TS",
+        "DS.UF",
+        "GRA.BP"
+      ]
+    },
+    {
+      "stage": 8,
+      "name": "Dynamic programming core",
+      "patterns": [
+        "DP.TD",
+        "DP.LN",
+        "DP.GD",
+        "DP.KN",
+        "DP.SQ",
+        "DP.LS",
+        "DP.ST",
+        "DP.CT",
+        "DP.PT",
+        "DP.IN",
+        "DP.TR",
+        "DP.SO"
+      ]
+    },
+    {
+      "stage": 9,
+      "name": "Intermediate graphs, strings and math",
+      "patterns": [
+        "GRA.SP",
+        "GRA.MS",
+        "STR.PL",
+        "STR.GR",
+        "STR.SQ",
+        "STR.MT",
+        "STR.RP",
+        "MAT.NT",
+        "MAT.CB",
+        "MAT.EX",
+        "MAT.PR",
+        "DS.OR",
+        "DS.SD"
+      ]
+    },
+    {
+      "stage": 10,
+      "name": "Advanced DP",
+      "patterns": [
+        "DP.BM",
+        "DP.DG",
+        "DP.CN",
+        "DP.PB",
+        "DP.GM",
+        "DP.DG2",
+        "DP.OP"
+      ]
+    },
+    {
+      "stage": 11,
+      "name": "Advanced graphs",
+      "patterns": [
+        "GRA.CN",
+        "GRA.EU",
+        "GRA.FG",
+        "GRA.TA",
+        "GRA.FL",
+        "GRA.GM",
+        "GRA.SPC"
+      ]
+    },
+    {
+      "stage": 12,
+      "name": "Range queries and offline techniques",
+      "patterns": [
+        "QRY.RQ",
+        "QRY.BT",
+        "QRY.SG",
+        "QRY.LS",
+        "QRY.SQ",
+        "QRY.OF",
+        "QRY.HD"
+      ]
+    },
+    {
+      "stage": 13,
+      "name": "Advanced strings, math and search",
+      "patterns": [
+        "SRC.TS",
+        "MAT.SC",
+        "MAT.GT",
+        "MAT.CN",
+        "SRC.BF",
+        "STR.HS",
+        "MAT.GE",
+        "MAT.NM",
+        "STR.SF"
+      ]
+    },
+    {
+      "stage": 14,
+      "name": "Optional tracks",
+      "patterns": [
+        "TRK.SQ",
+        "TRK.CC",
+        "TRK.SH",
+        "TRK.JS",
+        "TRK.PD",
+        "TRK.IN"
+      ]
+    }
+  ]
+}

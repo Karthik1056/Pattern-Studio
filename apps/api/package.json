@@ -1,0 +1,17 @@
+{
+  "name": "pattern-studio-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.18"},
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.ts",
+    "test": "node --experimental-test-isolation=none --test test/generation.test.ts test/budget.test.ts test/phase-five.test.ts",
+    "audit": "node --env-file-if-exists=.env src/audit.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}

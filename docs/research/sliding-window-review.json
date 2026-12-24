@@ -1,0 +1,527 @@
+{
+  "review_instructions": [
+    "Keep each id and parent unchanged.",
+    "Add a precise failure case or misleading cue to traps.",
+    "Use verified=false for examples recalled from memory and null when title or URL is unknown."
+  ],
+  "counts": {
+    "nodes": 11,
+    "core_tier_1_to_3": 11,
+    "nodes_missing_a_trap": 0,
+    "nodes_missing_verified_examples": 0
+  },
+  "nodes": [
+    {
+      "id": "ARR.SW.1",
+      "name": "Fixed size window",
+      "definition": "add new, drop old",
+      "parent": "ARR.SW",
+      "parent_name": "Sliding window",
+      "tier": 2,
+      "track": "core",
+      "traps": [
+        "forgetting the first window"
+      ],
+      "examples": [
+        {
+          "source": "leetcode",
+          "source_id": "438",
+          "title": null,
+          "url": null,
+          "verified": false
+        },
+        {
+          "source": "leetcode",
+          "source_id": "567",
+          "title": null,
+          "url": null,
+          "verified": false
+        },
+        {
+          "source": "leetcode",
+          "source_id": "643",
+          "title": "Maximum Average Subarray I",
+          "url": "https://leetcode.com/problems/maximum-average-subarray-i/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "1343",
+          "title": null,
+          "url": null,
+          "verified": false
+        },
+        {
+          "source": "leetcode",
+          "source_id": "1456",
+          "title": "Maximum Number of Vowels in a Substring of Given Length",
+          "url": "https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/",
+          "verified": true
+        },
+        {
+          "source": "cses",
+          "source_id": "3220",
+          "title": "Sliding Window Sum",
+          "url": "https://cses.fi/problemset/task/3220/",
+          "verified": true
+        }
+      ],
+      "missing_trap": false,
+      "missing_verified_examples": 0
+    },
+    {
+      "id": "ARR.SW.2",
+      "name": "Variable, longest valid",
+      "definition": "expand always, shrink while invalid",
+      "parent": "ARR.SW",
+      "parent_name": "Sliding window",
+      "tier": 2,
+      "track": "core",
+      "traps": [
+        "shrink with while, not if"
+      ],
+      "examples": [
+        {
+          "source": "leetcode",
+          "source_id": "3",
+          "title": "Longest Substring Without Repeating Characters",
+          "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "159",
+          "title": null,
+          "url": null,
+          "verified": false
+        },
+        {
+          "source": "leetcode",
+          "source_id": "340",
+          "title": null,
+          "url": null,
+          "verified": false
+        },
+        {
+          "source": "leetcode",
+          "source_id": "424",
+          "title": "Longest Repeating Character Replacement",
+          "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "904",
+          "title": "Fruit Into Baskets",
+          "url": "https://leetcode.com/problems/fruit-into-baskets/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "1004",
+          "title": null,
+          "url": null,
+          "verified": false
+        },
+        {
+          "source": "leetcode",
+          "source_id": "1493",
+          "title": null,
+          "url": null,
+          "verified": false
+        },
+        {
+          "source": "leetcode",
+          "source_id": "1658",
+          "title": "Minimum Operations to Reduce X to Zero",
+          "url": "https://leetcode.com/problems/minimum-operations-to-reduce-x-to-zero/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "1695",
+          "title": null,
+          "url": null,
+          "verified": false
+        },
+        {
+          "source": "leetcode",
+          "source_id": "2024",
+          "title": null,
+          "url": null,
+          "verified": false
+        }
+      ],
+      "missing_trap": false,
+      "missing_verified_examples": 0
+    },
+    {
+      "id": "ARR.SW.3",
+      "name": "Variable, shortest valid",
+      "definition": "Find the smallest window that satisfies all requirements.",
+      "parent": "ARR.SW",
+      "parent_name": "Sliding window",
+      "tier": 2,
+      "track": "core",
+      "traps": [
+        "Negative values can break monotonicity."
+      ],
+      "examples": [
+        {
+          "source": "leetcode",
+          "source_id": "76",
+          "title": "Minimum Window Substring",
+          "url": "https://leetcode.com/problems/minimum-window-substring/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "209",
+          "title": "Minimum Size Subarray Sum",
+          "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "3097",
+          "title": "Shortest Subarray With OR at Least K II",
+          "url": "https://leetcode.com/problems/shortest-subarray-with-or-at-least-k-ii/description/",
+          "verified": true
+        }
+      ],
+      "missing_trap": false,
+      "missing_verified_examples": 0
+    },
+    {
+      "id": "ARR.SW.4",
+      "name": "Counting subarrays",
+      "definition": "exactly K = atMost(K) - atMost(K-1); count windows ending at r",
+      "parent": "ARR.SW",
+      "parent_name": "Sliding window",
+      "tier": 2,
+      "track": "core",
+      "traps": [
+        "K = 0 edge case"
+      ],
+      "examples": [
+        {
+          "source": "leetcode",
+          "source_id": "713",
+          "title": "Subarray Product Less Than K",
+          "url": "https://leetcode.com/problems/subarray-product-less-than-k/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "930",
+          "title": "Binary Subarrays With Sum",
+          "url": "https://leetcode.com/problems/binary-subarrays-with-sum/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "992",
+          "title": null,
+          "url": null,
+          "verified": false
+        },
+        {
+          "source": "leetcode",
+          "source_id": "1248",
+          "title": "Count Number of Nice Subarrays",
+          "url": "https://leetcode.com/problems/count-number-of-nice-subarrays/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "1358",
+          "title": null,
+          "url": null,
+          "verified": false
+        }
+      ],
+      "missing_trap": false,
+      "missing_verified_examples": 0
+    },
+    {
+      "id": "ARR.SW.5",
+      "name": "Window with need/have counters",
+      "definition": "track how many requirements are satisfied",
+      "parent": "ARR.SW",
+      "parent_name": "Sliding window",
+      "tier": 2,
+      "track": "core",
+      "traps": [
+        "updating the satisfied count on both add and remove"
+      ],
+      "examples": [
+        {
+          "source": "leetcode",
+          "source_id": "30",
+          "title": null,
+          "url": null,
+          "verified": false
+        },
+        {
+          "source": "leetcode",
+          "source_id": "76",
+          "title": "Minimum Window Substring",
+          "url": "https://leetcode.com/problems/minimum-window-substring/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "438",
+          "title": "Find All Anagrams in a String",
+          "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "567",
+          "title": "Permutation in String",
+          "url": "https://leetcode.com/problems/permutation-in-string/",
+          "verified": true
+        }
+      ],
+      "missing_trap": false,
+      "missing_verified_examples": 0
+    },
+    {
+      "id": "ARR.SW.6",
+      "name": "Window with monotonic deque",
+      "definition": "max/min of window in O(1)",
+      "parent": "ARR.SW",
+      "parent_name": "Sliding window",
+      "tier": 2,
+      "track": "core",
+      "traps": [
+        "storing indices vs values"
+      ],
+      "examples": [
+        {
+          "source": "leetcode",
+          "source_id": "239",
+          "title": "Sliding Window Maximum",
+          "url": "https://leetcode.com/problems/sliding-window-maximum/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "1438",
+          "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+          "url": "https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "1696",
+          "title": null,
+          "url": null,
+          "verified": false
+        },
+        {
+          "source": "cses",
+          "source_id": "3221",
+          "title": "Sliding Window Minimum",
+          "url": "https://cses.fi/problemset/task/3221/",
+          "verified": true
+        }
+      ],
+      "missing_trap": false,
+      "missing_verified_examples": 0
+    },
+    {
+      "id": "ARR.SW.7",
+      "name": "Window with ordered structure",
+      "definition": "median or nearest value in window",
+      "parent": "ARR.SW",
+      "parent_name": "Sliding window",
+      "tier": 2,
+      "track": "core",
+      "traps": [
+        "lazy deletion bugs"
+      ],
+      "examples": [
+        {
+          "source": "leetcode",
+          "source_id": "220",
+          "title": "Contains Duplicate III",
+          "url": "https://leetcode.com/problems/contains-duplicate-iii/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "480",
+          "title": "Sliding Window Median",
+          "url": "https://leetcode.com/problems/sliding-window-median/",
+          "verified": true
+        },
+        {
+          "source": "cses",
+          "source_id": "1077",
+          "title": "Sliding Window Cost",
+          "url": "https://cses.fi/problemset/task/1077/",
+          "verified": true
+        }
+      ],
+      "missing_trap": false,
+      "missing_verified_examples": 0
+    },
+    {
+      "id": "ARR.SW.8",
+      "name": "Circular window",
+      "definition": "index modulo n, or double the array",
+      "parent": "ARR.SW",
+      "parent_name": "Sliding window",
+      "tier": 2,
+      "track": "core",
+      "traps": [
+        "K = n makes size ambiguous if sized from l and r"
+      ],
+      "examples": [
+        {
+          "source": "leetcode",
+          "source_id": "918",
+          "title": "Maximum Sum Circular Subarray",
+          "url": "https://leetcode.com/problems/maximum-sum-circular-subarray/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "1423",
+          "title": "Maximum Points You Can Obtain from Cards",
+          "url": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "2134",
+          "title": "Minimum Swaps to Group All 1's Together II",
+          "url": "https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together-ii/",
+          "verified": true
+        },
+        {
+          "source": "original",
+          "source_id": "ring-road-lamps",
+          "title": "Ring Road Lamps",
+          "url": null,
+          "verified": true
+        }
+      ],
+      "missing_trap": false,
+      "missing_verified_examples": 0
+    },
+    {
+      "id": "ARR.SW.9",
+      "name": "Multi-constraint window",
+      "definition": "Maintain a contiguous window subject to multiple conditions.",
+      "parent": "ARR.SW",
+      "parent_name": "Sliding window",
+      "tier": 2,
+      "track": "core",
+      "traps": [
+        "Use the correct inclusive boundary for each condition."
+      ],
+      "examples": [
+        {
+          "source": "original",
+          "source_id": "spike-control",
+          "title": "Spike Control",
+          "url": null,
+          "verified": true
+        },
+        {
+          "source": "original",
+          "source_id": "tram-sampling",
+          "title": "Tram Sampling",
+          "url": null,
+          "verified": true
+        },
+        {
+          "source": "original",
+          "source_id": "kiln-rotation",
+          "title": "Kiln Rotation",
+          "url": null,
+          "verified": true
+        }
+      ],
+      "missing_trap": false,
+      "missing_verified_examples": 0
+    },
+    {
+      "id": "ARR.SW.10",
+      "name": "Frequency-tracking fixed window",
+      "definition": "Maintain a derived frequency aggregate in a fixed-size window.",
+      "parent": "ARR.SW",
+      "parent_name": "Sliding window",
+      "tier": 2,
+      "track": "core",
+      "traps": [
+        "A frequency may leave the counted value on insertion or removal."
+      ],
+      "examples": [
+        {
+          "source": "original",
+          "source_id": "duplicate-pairs",
+          "title": "Duplicate Pairs",
+          "url": null,
+          "verified": true
+        },
+        {
+          "source": "cses",
+          "source_id": "3222",
+          "title": "Sliding Window Distinct Values",
+          "url": "https://cses.fi/problemset/task/3222/",
+          "verified": true
+        },
+        {
+          "source": "cses",
+          "source_id": "3224",
+          "title": "Sliding Window Mode",
+          "url": "https://cses.fi/problemset/task/3224/",
+          "verified": true
+        }
+      ],
+      "missing_trap": false,
+      "missing_verified_examples": 0
+    },
+    {
+      "id": "ARR.SW.T",
+      "name": "Trap: looks like a window, is not",
+      "definition": "negatives or non-monotone validity",
+      "parent": "ARR.SW",
+      "parent_name": "Sliding window",
+      "tier": 2,
+      "track": "core",
+      "traps": [
+        "assuming \"expand then shrink\" works"
+      ],
+      "examples": [
+        {
+          "source": "leetcode",
+          "source_id": "560",
+          "title": "Subarray Sum Equals K",
+          "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "862",
+          "title": "Shortest Subarray with Sum at Least K",
+          "url": "https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k/",
+          "verified": true
+        },
+        {
+          "source": "leetcode",
+          "source_id": "523",
+          "title": "Continuous Subarray Sum",
+          "url": "https://leetcode.com/problems/continuous-subarray-sum/",
+          "verified": true
+        }
+      ],
+      "missing_trap": false,
+      "missing_verified_examples": 0
+    }
+  ]
+}

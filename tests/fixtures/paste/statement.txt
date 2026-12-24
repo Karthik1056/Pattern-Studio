@@ -1,0 +1,4 @@
+TITLE: Duplicate Pairs
+SUBPATTERN: Frequency-tracking fixed window
+DESCRIPTION:
+Over all windows of K days, maximize the count of customer types appearing exactly twice.

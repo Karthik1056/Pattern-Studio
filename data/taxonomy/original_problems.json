@@ -1,0 +1,90 @@
+[
+  {
+    "id": "original:ring-road-lamps",
+    "source": "original",
+    "source_id": "ring-road-lamps",
+    "title": "Ring Road Lamps",
+    "target_subpattern_id": "ARR.SW.8",
+    "statement": "N lamps form a circle, and each lamp is on (1) or off (0). Choose exactly K consecutive lamps, wrapping if needed. Return the smallest number of off lamps in a chosen stretch. Assume 1 ≤ K ≤ N.\n\nExample: [1,0,0,1,0,1,1], K = 3 → 0."
+  },
+  {
+    "id": "original:spike-control",
+    "source": "original",
+    "source_id": "spike-control",
+    "title": "Spike Control",
+    "target_subpattern_id": "ARR.SW.9",
+    "statement": "Given non-negative load readings, a reading of at least 5 is a spike. A safe period is contiguous, contains at most one spike, and has a total load of at most 14. Return the longest safe period length, or 0 if none exists.\n\nExample: [4,1,6,2,7,3,1] → 4."
+  },
+  {
+    "id": "original:duplicate-pairs",
+    "source": "original",
+    "source_id": "duplicate-pairs",
+    "title": "Duplicate Pairs",
+    "target_subpattern_id": "ARR.SW.10",
+    "statement": "Each day has one customer type. Across all periods of exactly K days, find the maximum number of types that occur exactly twice within the period. Assume 1 ≤ K ≤ N ≤ 100000.\n\nExample: [1,2,1,2,3,3], K = 4 → 2."
+  },
+  {
+    "id": "original:hill-emergency-posts",
+    "source": "original",
+    "source_id": "hill-emergency-posts",
+    "title": "Hill Emergency Posts",
+    "target_subpattern_id": "SRC.GR.2",
+    "statement": "Height h[i] and reach d[i] describe each hill point. A climber at i needs a post within d[i] steps, in either direction. A post can only sit on a point that is no higher than its neighbors. Endpoints compare with their only neighbor. A single point is a valley. Find the minimum number of posts needed or return -1 if any climber cannot be reached.\n\nExample: h=[5,3,4,2,6,1,7], d=[1,1,1,1,1,1,1] → 3."
+  },
+  {
+    "id": "original:tram-sampling",
+    "source": "original",
+    "source_id": "tram-sampling",
+    "title": "Tram Sampling",
+    "target_subpattern_id": "ARR.SW.9",
+    "statement": "Each stop contributes a nonnegative passenger count and its district ID. A valid consecutive stretch serves at most K districts and has a total passenger count of at most B. Return the length of the longest valid stretch, or zero. Assume 1 ? K ? N ? 200000. Example: district IDs [4,4,7,9,7], passenger counts [2,2,3,1,2], K=2, B=6 ? 3 (the final three stops)."
+  },
+  {
+    "id": "original:kiln-rotation",
+    "source": "original",
+    "source_id": "kiln-rotation",
+    "title": "Kiln Rotation",
+    "target_subpattern_id": "ARR.SW.9",
+    "statement": "Each batch has a nonnegative processing cost and one of three clay grades. Find the longest consecutive run whose costs add to at most B and in which neither grade A nor grade B occurs more than its own quota. Grade C has no count quota. Assume N ? 200000. Example: grades [A,A,C,B,B], costs [3,1,1,2,1], B=5, quota A=1, quota B=1 ? 3 (the middle three batches)."
+  },
+  {
+    "id": "original:warehouse-credits",
+    "source": "original",
+    "source_id": "warehouse-credits",
+    "title": "Warehouse Credits",
+    "target_subpattern_id": "ARR.PS.1",
+    "statement": "A warehouse ledger records one signed credit adjustment each day. Answer up to 200,000 questions asking for the net change from day L through day R inclusive. The ledger does not change. For [10,0,-3,5,8], queries (2,4), (1,5), (4,4) return [2,20,5]. Days are one-based."
+  },
+  {
+    "id": "original:inspection-zones",
+    "source": "original",
+    "source_id": "inspection-zones",
+    "title": "Inspection Zones",
+    "target_subpattern_id": "ARR.PS.1",
+    "statement": "Readings sit between N+1 numbered boundary markers. Reading i sits between markers i and i+1. For each ordered pair of markers, return the total reading encountered walking from the first marker to the second. Return the negative of that total for a walk in the opposite direction. For readings [3,-5,0,4,2], walks (0,0), (1,4), (5,2) return [0,-1,-6]."
+  },
+  {
+    "id": "original:crate-pair-reservations",
+    "source": "original",
+    "source_id": "crate-pair-reservations",
+    "title": "Crate Pair Reservations",
+    "target_subpattern_id": "ARR.AH.3",
+    "statement": "Crates arrive in order with signed net weights. When a crate arrives, report how many earlier crates can pair with it to meet the target weight exactly. Earlier crates remain available for later queries. For [4,2,6,2,7] and target 8, return [0,0,1,1,0]. The first crate cannot pair with itself."
+  },
+  {
+    "id": "original:badge-directory",
+    "source": "original",
+    "source_id": "badge-directory",
+    "title": "Badge Directory",
+    "target_subpattern_id": "DS.TRIE.1",
+    "statement": "An access directory receives three operations: register a badge ID, test whether a full ID is registered, and test whether any registered ID starts with a prefix. Up to 200,000 operations arrive online. After registering dock7 and dockyard, full(dock) is false, prefix(dock) is true, and full(dock7) is true. IDs use lowercase ASCII letters and digits."
+  },
+  {
+    "id": "original:inspection-list-reversal",
+    "source": "original",
+    "source_id": "inspection-list-reversal",
+    "title": "Inspection List Reversal",
+    "target_subpattern_id": "DS.LL.1",
+    "statement": "You have a singly linked list of inspection readings. Locate the first reading at or above the alarm threshold and reverse the prefix ending with that node. Leave the remaining nodes linked in their original order, and return the resulting head. If no reading reaches the threshold, return the original list. For 2 → 4 → 7 → 1 → 9 and threshold 6, return 7 → 4 → 2 → 1 → 9. Reuse the existing nodes."
+  }
+]

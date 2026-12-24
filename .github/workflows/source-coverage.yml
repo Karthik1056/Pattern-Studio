@@ -1,0 +1,29 @@
+name: External source coverage
+
+on:
+  schedule:
+    - cron: '25 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: external-source-coverage
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Audit the live sources
+        run: node apps/api/src/audit.ts --refresh --require-fresh > coverage-report.json
+      - name: Save the audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-coverage
+          path: coverage-report.json

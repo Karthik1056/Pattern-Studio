@@ -1,0 +1,13 @@
+{
+  "T1": {
+    "name": "Generate 10 practice problems",
+    "text": "Create 10 original story-style coding problems for {{subpattern}} within {{pattern}}. Avoid copies or near-rewrites of known problems. Keep all ten problems focused on the exact subpattern and its linked canonical references. Use two introductory problems, five progressively harder variations, two boundary-case challenges, and one timed problem. Every intended solution must use this same primary subpattern; do not substitute an unrelated trap or a different algorithm. Use TITLE: on the first line and DESCRIPTION: before the statement, input, output, constraints, and exactly three checked examples. For each example, show its input, output, and a brief explanation of why that output follows from the input. Use three distinct cases that demonstrate the problem behavior, including a boundary or edge case. Do not give hints or solutions. Separate problems with a line containing only =====. After each statement include a NOTES: section with a blank return-log template containing BATCH: {{batch}}, SLOT: (1–10), RECOGNITION:, TIME:, RESULT:, HINTS:, CONFIDENCE:, LANGUAGE:, CODE:, and NOTES:. Keep that template inside a fenced text block. The app will assign a PROBLEM_ID after import."
+  },
+  "T2": {"name": "Extra test cases", "text": "Give extra test cases for this problem in a table with input, expected output and what the case checks. Include edges. No hints or code.\n\n{{statement}}"},
+  "T3": {"name": "Hint only", "text": "Give one short hint without the answer or code.\n\n{{statement}}"},
+  "T4": {"name": "Review my code", "text": "Review the solution for logic and boundary mistakes without rewriting it.\n\n{{statement}}\n\n{{code}}"},
+  "T5": {"name": "Five-question revision", "text": "Write five original medium problems covering these topics: {{list_of_subpatterns}}. Include statement, input, output, constraints and one example only. Separate problems with =====."},
+  "T6": {"name": "One practice problem", "text": "Write one original medium problem for {{subpattern}} with statement, constraints and one example. Avoid giving hints."},
+  "T7": {"name": "Trap problem", "text": "Write one original problem that looks like {{pattern}} but needs {{alternative_pattern}}. Give the statement, constraints and one example only. Keep both pattern names hidden."},
+  "T8": {"name": "Explain my approach", "text": "I solved this problem using {{my_pattern}}. Explain whether that was the best approach and what clues supported it.\n\n{{statement}}"}
+}

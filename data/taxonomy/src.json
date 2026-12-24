@@ -1,0 +1,3782 @@
+[
+  {
+    "id": "SRC",
+    "slug": "src",
+    "name": "Search, ordering and optimization paradigms",
+    "parent_id": null,
+    "kind": "domain",
+    "track": "core",
+    "active": true,
+    "definition": "Search, ordering and optimization paradigms",
+    "signals": [
+      "Search, ordering and optimization paradigms"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "legacy_name": "Search, ordering and optimization paradigms",
+    "short_title": "Search, ordering and optimization paradigms",
+    "see_also": [],
+    "summary": "Domain grouping for search, ordering and optimization paradigms.",
+    "explain_md": "Think of Search, ordering and optimization paradigms as a focused rule that replaces guesswork with structure. Domain grouping for search, ordering and optimization paradigms. Remember this rule while scanning clues: Use the numbered roadmap stages to move from easy to hard. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Avoid studying an entire domain flat; follow stage order.",
+    "key_insight": "Follow roadmap stages from easy to hard.",
+    "when_not_to_use": "Do not tackle Pro patterns before Basic and Core prerequisites.",
+    "viz": "concept",
+    "animation_level": "C"
+  },
+  {
+    "id": "SRC.BS",
+    "slug": "src-bs",
+    "name": "Binary search",
+    "parent_id": "SRC",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Binary search",
+    "signals": [
+      "Binary search",
+      "sorted or monotone structure",
+      "minimum possible maximum",
+      "maximum possible minimum",
+      "smallest x such that",
+      "k-th smallest",
+      "O(log n) requested"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Binary search",
+    "short_title": "Binary search",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1700,
+    "summary": "Halve the possible answers each step when answers are ordered no, no, yes, yes.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "explain_md": "Think of Binary search as a focused rule that replaces guesswork with structure. Halve the possible answers each step when answers are ordered no, no, yes, yes. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Binary search"
+    }
+  },
+  {
+    "id": "SRC.BS.1",
+    "slug": "src-bs-1",
+    "name": "Classic search / insert position",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Classic search / insert position",
+    "signals": [
+      "Classic search / insert position"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "mid = l + (r - l) / 2"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "35",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "704",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Classic search / insert position",
+    "short_title": "Classic search / insert position",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1721,
+    "summary": "Variant of classic search / insert position for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Classic search / insert position"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of Classic search / insert position as a focused rule that replaces guesswork with structure. Variant of classic search / insert position for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.2",
+    "slug": "src-bs-2",
+    "name": "First/last occurrence, lower/upper bound",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "First/last occurrence, lower/upper bound",
+    "signals": [
+      "First/last occurrence, lower/upper bound"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "infinite loop on l = mid"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "34",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "278",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "First/last occurrence, lower/upper bound",
+    "short_title": "First/last occurrence, lower/upper bound",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1722,
+    "summary": "Variant of first/last occurrence, lower/upper bound for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "First/last occurrence, lower/upper bound"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of First/last occurrence, lower/upper bound as a focused rule that replaces guesswork with structure. Variant of first/last occurrence, lower/upper bound for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.3",
+    "slug": "src-bs-3",
+    "name": "Rotated or modified arrays",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Rotated or modified arrays",
+    "signals": [
+      "Rotated or modified arrays"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "duplicates break the half test (81)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "33",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "81",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "153",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "154",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Rotated or modified arrays",
+    "short_title": "Rotated or modified arrays",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1723,
+    "summary": "Variant of rotated or modified arrays for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Rotated or modified arrays"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Rotated or modified arrays as a focused rule that replaces guesswork with structure. Variant of rotated or modified arrays for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.4",
+    "slug": "src-bs-4",
+    "name": "Peak / mountain",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Peak / mountain",
+    "signals": [
+      "Peak / mountain"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "comparing with the right neighbour"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "162",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "852",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Peak / mountain",
+    "short_title": "Peak / mountain",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1724,
+    "summary": "Variant of peak / mountain for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Peak / mountain"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Peak / mountain as a focused rule that replaces guesswork with structure. Variant of peak / mountain for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.5",
+    "slug": "src-bs-5",
+    "name": "Sorted 2D matrix",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sorted 2D matrix",
+    "signals": [
+      "Sorted 2D matrix"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "row/column index mapping"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "74",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "240",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Sorted 2D matrix",
+    "short_title": "Sorted 2D matrix",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1725,
+    "summary": "Variant of sorted 2d matrix for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Sorted 2D matrix"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Sorted 2D matrix as a focused rule that replaces guesswork with structure. Variant of sorted 2d matrix for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.6",
+    "slug": "src-bs-6",
+    "name": "Answer space: minimize the maximum",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Answer space: minimize the maximum",
+    "signals": [
+      "Answer space: minimize the maximum"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "feasibility check must be monotone"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "410",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "875",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1011",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1482",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1760",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Answer space: minimize the maximum",
+    "short_title": "Answer space: minimize the maximum",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1726,
+    "summary": "Variant of answer space: minimize the maximum for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Answer space: minimize the maximum"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of Answer space: minimize the maximum as a focused rule that replaces guesswork with structure. Variant of answer space: minimize the maximum for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.7",
+    "slug": "src-bs-7",
+    "name": "Answer space: maximize the minimum",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Answer space: maximize the minimum",
+    "signals": [
+      "Answer space: maximize the minimum"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "direction of the predicate"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1552",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Answer space: maximize the minimum",
+    "short_title": "Answer space: maximize the minimum",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1727,
+    "summary": "Variant of answer space: maximize the minimum for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Answer space: maximize the minimum"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Answer space: maximize the minimum as a focused rule that replaces guesswork with structure. Variant of answer space: maximize the minimum for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.8",
+    "slug": "src-bs-8",
+    "name": "Answer space: k-th smallest",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Answer space: k-th smallest",
+    "signals": [
+      "Answer space: k-th smallest"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "counting function correctness"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "378",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "668",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "719",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "786",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Answer space: k-th smallest",
+    "short_title": "Answer space: k-th smallest",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1728,
+    "summary": "Variant of answer space: k-th smallest for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Answer space: k-th smallest"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Answer space: k-th smallest as a focused rule that replaces guesswork with structure. Variant of answer space: k-th smallest for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.9",
+    "slug": "src-bs-9",
+    "name": "Real-valued search and precision",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Real-valued search and precision",
+    "signals": [
+      "Real-valued search and precision"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "fixed iterations instead of epsilon"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "69",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "774",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Real-valued search and precision",
+    "short_title": "Real-valued search and precision",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1729,
+    "summary": "Variant of real-valued search and precision for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Real-valued search and precision"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Real-valued search and precision as a focused rule that replaces guesswork with structure. Variant of real-valued search and precision for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.10",
+    "slug": "src-bs-10",
+    "name": "Binary search over a data structure",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Binary search over a data structure",
+    "signals": [
+      "Binary search over a data structure"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "version/timestamp ordering"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "528",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "981",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1146",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Binary search over a data structure",
+    "short_title": "Binary search over a data structure",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1730,
+    "summary": "Variant of binary search over a data structure for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Binary search over a data structure"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Binary search over a data structure as a focused rule that replaces guesswork with structure. Variant of binary search over a data structure for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.11",
+    "slug": "src-bs-11",
+    "name": "Partition-based (median of two arrays)",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Partition-based (median of two arrays)",
+    "signals": [
+      "Partition-based (median of two arrays)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "edge partitions at 0 and n"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "4",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Partition-based (median of two arrays)",
+    "short_title": "Partition-based (median of two arrays)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1731,
+    "summary": "Variant of partition-based (median of two arrays) for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Partition-based (median of two arrays)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Partition-based (median of two arrays) as a focused rule that replaces guesswork with structure. Variant of partition-based (median of two arrays) for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.12",
+    "slug": "src-bs-12",
+    "name": "Binary search + greedy check",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Binary search + greedy check",
+    "signals": [
+      "Binary search + greedy check"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "check function complexity"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1011",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1482",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "2187",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Binary search + greedy check",
+    "short_title": "Binary search + greedy check",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1732,
+    "summary": "Variant of binary search + greedy check for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Binary search + greedy check"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Binary search + greedy check as a focused rule that replaces guesswork with structure. Variant of binary search + greedy check for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.BS.13",
+    "slug": "src-bs-13",
+    "name": "Parallel / offline binary search",
+    "parent_id": "SRC.BS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Parallel / offline binary search",
+    "signals": [
+      "Parallel / offline binary search"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Parallel / offline binary search",
+    "short_title": "Parallel / offline binary search",
+    "see_also": [
+      "QRY.OF.4"
+    ],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 1733,
+    "summary": "Variant of parallel / offline binary search for recognizing and solving structured cases.",
+    "key_insight": "Find a yes/no test that flips only once.",
+    "when_not_to_use": "If the feasibility test flips back and forth, halving loses valid answers.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "Parallel / offline binary search"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Parallel / offline binary search as a focused rule that replaces guesswork with structure. Variant of parallel / offline binary search for recognizing and solving structured cases. Remember this rule while scanning clues: Find a yes/no test that flips only once. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the feasibility test flips back and forth, halving loses valid answers."
+  },
+  {
+    "id": "SRC.TS",
+    "slug": "src-ts",
+    "name": "Ternary search and unimodal optimization",
+    "parent_id": "SRC",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Ternary search and unimodal optimization",
+    "signals": [
+      "Ternary search and unimodal optimization"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Ternary search and unimodal optimization",
+    "short_title": "Ternary search and unimodal optimization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8600,
+    "summary": "Find the peak of a unimodal function by comparing two interior points.",
+    "key_insight": "Discard the third that cannot hold the peak.",
+    "when_not_to_use": "If the function has plateaus or multiple peaks, ternary search can fail.",
+    "viz": "number_line",
+    "explain_md": "Think of Ternary search and unimodal optimization as a focused rule that replaces guesswork with structure. Find the peak of a unimodal function by comparing two interior points. Remember this rule while scanning clues: Discard the third that cannot hold the peak. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the function has plateaus or multiple peaks, ternary search can fail.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Ternary search and unimodal optimization"
+    }
+  },
+  {
+    "id": "SRC.TS.1",
+    "slug": "src-ts-1",
+    "name": "integer ternary on a unimodal function",
+    "parent_id": "SRC.TS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "integer ternary on a unimodal function",
+    "signals": [
+      "integer ternary on a unimodal function"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "integer ternary on a unimodal function",
+    "short_title": "integer ternary on a unimodal function",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8634,
+    "summary": "Variant of integer ternary on a unimodal function for recognizing and solving structured cases.",
+    "key_insight": "Discard the third that cannot hold the peak.",
+    "when_not_to_use": "If the function has plateaus or multiple peaks, ternary search can fail.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "integer ternary on a unimodal function"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of integer ternary on a unimodal function as a focused rule that replaces guesswork with structure. Variant of integer ternary on a unimodal function for recognizing and solving structured cases. Remember this rule while scanning clues: Discard the third that cannot hold the peak. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the function has plateaus or multiple peaks, ternary search can fail."
+  },
+  {
+    "id": "SRC.TS.2",
+    "slug": "src-ts-2",
+    "name": "real-valued ternary",
+    "parent_id": "SRC.TS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "real-valued ternary",
+    "signals": [
+      "real-valued ternary"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "real-valued ternary",
+    "short_title": "real-valued ternary",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8635,
+    "summary": "Variant of real-valued ternary for recognizing and solving structured cases.",
+    "key_insight": "Discard the third that cannot hold the peak.",
+    "when_not_to_use": "If the function has plateaus or multiple peaks, ternary search can fail.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "real-valued ternary"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of real-valued ternary as a focused rule that replaces guesswork with structure. Variant of real-valued ternary for recognizing and solving structured cases. Remember this rule while scanning clues: Discard the third that cannot hold the peak. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the function has plateaus or multiple peaks, ternary search can fail."
+  },
+  {
+    "id": "SRC.TS.3",
+    "slug": "src-ts-3",
+    "name": "binary search on the discrete derivative (compare f(m) and f(m+1))",
+    "parent_id": "SRC.TS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "binary search on the discrete derivative (compare f(m) and f(m+1))",
+    "signals": [
+      "binary search on the discrete derivative (compare f(m) and f(m+1))"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "binary search on the discrete derivative (compare f(m) and f(m+1))",
+    "short_title": "binary search on the discrete derivative (compare f(m) an...",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8636,
+    "summary": "Variant of binary search on the discrete derivative (compare f(m) an... for recognizing and solving structured cases.",
+    "key_insight": "Discard the third that cannot hold the peak.",
+    "when_not_to_use": "If the function has plateaus or multiple peaks, ternary search can fail.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "binary search on the discrete derivative (compare f(m) an..."
+    },
+    "animation_level": "C",
+    "explain_md": "Think of binary search on the discrete derivative (compare f(m) an... as a focused rule that replaces guesswork with structure. Variant of binary search on the discrete derivative (compare f(m) an... for recognizing and solving structured cases. Remember this rule while scanning clues: Discard the third that cannot hold the peak. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the function has plateaus or multiple peaks, ternary search can fail."
+  },
+  {
+    "id": "SRC.TS.4",
+    "slug": "src-ts-4",
+    "name": "convex cost minimization",
+    "parent_id": "SRC.TS",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "convex cost minimization",
+    "signals": [
+      "convex cost minimization"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "convex cost minimization",
+    "short_title": "convex cost minimization",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 8637,
+    "summary": "Variant of convex cost minimization for recognizing and solving structured cases.",
+    "key_insight": "Discard the third that cannot hold the peak.",
+    "when_not_to_use": "If the function has plateaus or multiple peaks, ternary search can fail.",
+    "viz": "number_line",
+    "example_input": {
+      "note": "convex cost minimization"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of convex cost minimization as a focused rule that replaces guesswork with structure. Variant of convex cost minimization for recognizing and solving structured cases. Remember this rule while scanning clues: Discard the third that cannot hold the peak. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If the function has plateaus or multiple peaks, ternary search can fail."
+  },
+  {
+    "id": "SRC.GR",
+    "slug": "src-gr",
+    "name": "Greedy",
+    "parent_id": "SRC",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Greedy",
+    "signals": [
+      "Greedy",
+      "minimum number of",
+      "maximum number of",
+      "schedule",
+      "cover",
+      "assign",
+      "earliest/latest",
+      "sorted by a key"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Greedy",
+    "short_title": "Greedy",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2700,
+    "summary": "Take the best-looking choice now when you can prove it never hurts.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "explain_md": "Think of Greedy as a focused rule that replaces guesswork with structure. Take the best-looking choice now when you can prove it never hurts. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Greedy"
+    }
+  },
+  {
+    "id": "SRC.GR.1",
+    "slug": "src-gr-1",
+    "name": "Interval scheduling (earliest finish)",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "pick the activity that ends first",
+    "signals": [
+      "Interval scheduling (earliest finish)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "pick the activity that ends first",
+    "traps": [
+      "sorting by start instead of end"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "435",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "452",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Interval scheduling (earliest finish)",
+    "short_title": "Interval scheduling (earliest finish)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2738,
+    "summary": "Variant of interval scheduling (earliest finish) for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Interval scheduling (earliest finish)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Interval scheduling (earliest finish) as a focused rule that replaces guesswork with structure. Variant of interval scheduling (earliest finish) for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.2",
+    "slug": "src-gr-2",
+    "name": "Interval stabbing / minimum points to hit all ranges",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "sort by right end; place the point as far right as allowed",
+    "signals": [
+      "Interval stabbing / minimum points to hit all ranges"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "sort by right end; place the point as far right as allowed",
+    "traps": [
+      "forgetting restricted positions"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "452",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "original",
+        "source_id": "hill-emergency-posts",
+        "title": "Hill Emergency Posts",
+        "url": null,
+        "verified": true
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Interval stabbing / minimum points to hit all ranges",
+    "short_title": "Interval stabbing / minimum points to hit all ranges",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2739,
+    "summary": "Variant of interval stabbing / minimum points to hit all ranges for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Interval stabbing / minimum points to hit all ranges"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of Interval stabbing / minimum points to hit all ranges as a focused rule that replaces guesswork with structure. Variant of interval stabbing / minimum points to hit all ranges for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.3",
+    "slug": "src-gr-3",
+    "name": "Jump / reach / coverage",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "track farthest reachable",
+    "signals": [
+      "Jump / reach / coverage"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "track farthest reachable",
+    "traps": [
+      "confusing steps with jumps"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "45",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "55",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "134",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1024",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1326",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Jump / reach / coverage",
+    "short_title": "Jump / reach / coverage",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2740,
+    "summary": "Variant of jump / reach / coverage for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Jump / reach / coverage"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Jump / reach / coverage as a focused rule that replaces guesswork with structure. Variant of jump / reach / coverage for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.4",
+    "slug": "src-gr-4",
+    "name": "Sort by key with exchange argument",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "adjacent swap does not improve",
+    "signals": [
+      "Sort by key with exchange argument"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "adjacent swap does not improve",
+    "traps": [
+      "wrong comparator transitivity"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "179",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "406",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "455",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "881",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1029",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Sort by key with exchange argument",
+    "short_title": "Sort by key with exchange argument",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2741,
+    "summary": "Variant of sort by key with exchange argument for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Sort by key with exchange argument"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Sort by key with exchange argument as a focused rule that replaces guesswork with structure. Variant of sort by key with exchange argument for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.5",
+    "slug": "src-gr-5",
+    "name": "Greedy with a heap",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "always take the best available, revise later",
+    "signals": [
+      "Greedy with a heap"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "always take the best available, revise later",
+    "traps": [
+      "heap order (min vs max)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "502",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "621",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "767",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "871",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1353",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1642",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Greedy with a heap",
+    "short_title": "Greedy with a heap",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2742,
+    "summary": "Variant of greedy with a heap for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Greedy with a heap"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Greedy with a heap as a focused rule that replaces guesswork with structure. Variant of greedy with a heap for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.6",
+    "slug": "src-gr-6",
+    "name": "Two-pass greedy",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "left pass then right pass",
+    "signals": [
+      "Two-pass greedy"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "left pass then right pass",
+    "traps": [
+      "taking max of both passes"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "135",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Two-pass greedy",
+    "short_title": "Two-pass greedy",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2743,
+    "summary": "Variant of two-pass greedy for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Two-pass greedy"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Two-pass greedy as a focused rule that replaces guesswork with structure. Variant of two-pass greedy for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.7",
+    "slug": "src-gr-7",
+    "name": "Lexicographic greedy on strings",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "choose smallest feasible character",
+    "signals": [
+      "Lexicographic greedy on strings"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "choose smallest feasible character",
+    "traps": [
+      "needing last-occurrence tables"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "316",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "402",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "738",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "763",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1081",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Lexicographic greedy on strings",
+    "short_title": "Lexicographic greedy on strings",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2744,
+    "summary": "Variant of lexicographic greedy on strings for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Lexicographic greedy on strings"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Lexicographic greedy on strings as a focused rule that replaces guesswork with structure. Variant of lexicographic greedy on strings for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.8",
+    "slug": "src-gr-8",
+    "name": "Constructive matching",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "pair smallest with largest, etc",
+    "signals": [
+      "Constructive matching"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "pair smallest with largest, etc",
+    "traps": [
+      "tie-breaking"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "561",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "860",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1005",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1710",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Constructive matching",
+    "short_title": "Constructive matching",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2745,
+    "summary": "Variant of constructive matching for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Constructive matching"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Constructive matching as a focused rule that replaces guesswork with structure. Variant of constructive matching for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.9",
+    "slug": "src-gr-9",
+    "name": "Huffman / merge costs",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "always merge the two smallest",
+    "signals": [
+      "Huffman / merge costs"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "always merge the two smallest",
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1167",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Huffman / merge costs",
+    "short_title": "Huffman / merge costs",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2746,
+    "summary": "Variant of huffman / merge costs for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Huffman / merge costs"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Huffman / merge costs as a focused rule that replaces guesswork with structure. Variant of huffman / merge costs for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.10",
+    "slug": "src-gr-10",
+    "name": "Scheduling with deadlines/penalties",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "latest-slot or heap of durations",
+    "signals": [
+      "Scheduling with deadlines/penalties"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "latest-slot or heap of durations",
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "630",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Scheduling with deadlines/penalties",
+    "short_title": "Scheduling with deadlines/penalties",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2747,
+    "summary": "Variant of scheduling with deadlines/penalties for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Scheduling with deadlines/penalties"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Scheduling with deadlines/penalties as a focused rule that replaces guesswork with structure. Variant of scheduling with deadlines/penalties for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.11",
+    "slug": "src-gr-11",
+    "name": "Fractional knapsack",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "sort by value/weight",
+    "signals": [
+      "Fractional knapsack"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "sort by value/weight",
+    "traps": [
+      "confusing with 0/1 knapsack (DP)"
+    ],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Fractional knapsack",
+    "short_title": "Fractional knapsack",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2748,
+    "summary": "Variant of fractional knapsack for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Fractional knapsack"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Fractional knapsack as a focused rule that replaces guesswork with structure. Variant of fractional knapsack for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.12",
+    "slug": "src-gr-12",
+    "name": "Greedy on frequencies",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "most frequent first",
+    "signals": [
+      "Greedy on frequencies"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "most frequent first",
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "621",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "767",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1647",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Greedy on frequencies",
+    "short_title": "Greedy on frequencies",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2749,
+    "summary": "Variant of greedy on frequencies for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Greedy on frequencies"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Greedy on frequencies as a focused rule that replaces guesswork with structure. Variant of greedy on frequencies for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.GR.T",
+    "slug": "src-gr-t",
+    "name": "Trap: greedy fails, need DP",
+    "parent_id": "SRC.GR",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "coin change with arbitrary coins",
+    "signals": [
+      "Trap: greedy fails, need DP"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": "coin change with arbitrary coins",
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "322",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Trap: greedy fails, need DP",
+    "short_title": "Trap: greedy fails, need DP",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2750,
+    "summary": "Variant of trap: greedy fails, need dp for recognizing and solving structured cases.",
+    "key_insight": "Prove the choice is safe, or find a counterexample.",
+    "when_not_to_use": "If a tiny counterexample exists, switch to dynamic programming.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Trap: greedy fails, need DP"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Trap: greedy fails, need DP as a focused rule that replaces guesswork with structure. Variant of trap: greedy fails, need dp for recognizing and solving structured cases. Remember this rule while scanning clues: Prove the choice is safe, or find a counterexample. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If a tiny counterexample exists, switch to dynamic programming."
+  },
+  {
+    "id": "SRC.IV",
+    "slug": "src-iv",
+    "name": "Intervals",
+    "parent_id": "SRC",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Intervals",
+    "signals": [
+      "Intervals",
+      "pairs [start",
+      "end]",
+      "overlap",
+      "merge",
+      "meeting rooms",
+      "calendar",
+      "insert",
+      "coverage",
+      "skyline"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Intervals",
+    "short_title": "Intervals",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2600,
+    "summary": "Sort ranges and sweep them to merge, count overlaps or cover.",
+    "key_insight": "Sort by start to merge, by end to schedule.",
+    "when_not_to_use": "Verify whether touching endpoints count as overlapping or disjoint.",
+    "viz": "intervals",
+    "explain_md": "Think of Intervals as a focused rule that replaces guesswork with structure. Sort ranges and sweep them to merge, count overlaps or cover. Remember this rule while scanning clues: Sort by start to merge, by end to schedule. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether touching endpoints count as overlapping or disjoint.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Intervals"
+    }
+  },
+  {
+    "id": "SRC.IV.1",
+    "slug": "src-iv-1",
+    "name": "Merge overlapping",
+    "parent_id": "SRC.IV",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Merge overlapping",
+    "signals": [
+      "Merge overlapping"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "56",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Merge overlapping",
+    "short_title": "Merge overlapping",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2651,
+    "summary": "Variant of merge overlapping for recognizing and solving structured cases.",
+    "key_insight": "Sort by start to merge, by end to schedule.",
+    "when_not_to_use": "Verify whether touching endpoints count as overlapping or disjoint.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Merge overlapping"
+    },
+    "animation_level": "A",
+    "explain_md": "Think of Merge overlapping as a focused rule that replaces guesswork with structure. Variant of merge overlapping for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by start to merge, by end to schedule. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether touching endpoints count as overlapping or disjoint."
+  },
+  {
+    "id": "SRC.IV.2",
+    "slug": "src-iv-2",
+    "name": "Insert into sorted intervals",
+    "parent_id": "SRC.IV",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Insert into sorted intervals",
+    "signals": [
+      "Insert into sorted intervals"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "57",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Insert into sorted intervals",
+    "short_title": "Insert into sorted intervals",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2652,
+    "summary": "Variant of insert into sorted intervals for recognizing and solving structured cases.",
+    "key_insight": "Sort by start to merge, by end to schedule.",
+    "when_not_to_use": "Verify whether touching endpoints count as overlapping or disjoint.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Insert into sorted intervals"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Insert into sorted intervals as a focused rule that replaces guesswork with structure. Variant of insert into sorted intervals for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by start to merge, by end to schedule. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether touching endpoints count as overlapping or disjoint."
+  },
+  {
+    "id": "SRC.IV.3",
+    "slug": "src-iv-3",
+    "name": "Intersection of two interval lists",
+    "parent_id": "SRC.IV",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Intersection of two interval lists",
+    "signals": [
+      "Intersection of two interval lists"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "986",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Intersection of two interval lists",
+    "short_title": "Intersection of two interval lists",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2653,
+    "summary": "Variant of intersection of two interval lists for recognizing and solving structured cases.",
+    "key_insight": "Sort by start to merge, by end to schedule.",
+    "when_not_to_use": "Verify whether touching endpoints count as overlapping or disjoint.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Intersection of two interval lists"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Intersection of two interval lists as a focused rule that replaces guesswork with structure. Variant of intersection of two interval lists for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by start to merge, by end to schedule. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether touching endpoints count as overlapping or disjoint."
+  },
+  {
+    "id": "SRC.IV.4",
+    "slug": "src-iv-4",
+    "name": "Maximum overlap / minimum rooms (heap or sweep)",
+    "parent_id": "SRC.IV",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Maximum overlap / minimum rooms (heap or sweep)",
+    "signals": [
+      "Maximum overlap / minimum rooms (heap or sweep)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "252",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "253",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "2406",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Maximum overlap / minimum rooms (heap or sweep)",
+    "short_title": "Maximum overlap / minimum rooms (heap or sweep)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2654,
+    "summary": "Variant of maximum overlap / minimum rooms (heap or sweep) for recognizing and solving structured cases.",
+    "key_insight": "Sort by start to merge, by end to schedule.",
+    "when_not_to_use": "Verify whether touching endpoints count as overlapping or disjoint.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Maximum overlap / minimum rooms (heap or sweep)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Maximum overlap / minimum rooms (heap or sweep) as a focused rule that replaces guesswork with structure. Variant of maximum overlap / minimum rooms (heap or sweep) for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by start to merge, by end to schedule. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether touching endpoints count as overlapping or disjoint."
+  },
+  {
+    "id": "SRC.IV.5",
+    "slug": "src-iv-5",
+    "name": "Sweep line with events",
+    "parent_id": "SRC.IV",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Sweep line with events",
+    "signals": [
+      "Sweep line with events"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "218",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "731",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "732",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Sweep line with events",
+    "short_title": "Sweep line with events",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2655,
+    "summary": "Variant of sweep line with events for recognizing and solving structured cases.",
+    "key_insight": "Sort by start to merge, by end to schedule.",
+    "when_not_to_use": "Verify whether touching endpoints count as overlapping or disjoint.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Sweep line with events"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Sweep line with events as a focused rule that replaces guesswork with structure. Variant of sweep line with events for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by start to merge, by end to schedule. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether touching endpoints count as overlapping or disjoint."
+  },
+  {
+    "id": "SRC.IV.6",
+    "slug": "src-iv-6",
+    "name": "Remove minimum intervals / minimum arrows",
+    "parent_id": "SRC.IV",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Remove minimum intervals / minimum arrows",
+    "signals": [
+      "Remove minimum intervals / minimum arrows"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "435",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "452",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Remove minimum intervals / minimum arrows",
+    "short_title": "Remove minimum intervals / minimum arrows",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2656,
+    "summary": "Variant of remove minimum intervals / minimum arrows for recognizing and solving structured cases.",
+    "key_insight": "Sort by start to merge, by end to schedule.",
+    "when_not_to_use": "Verify whether touching endpoints count as overlapping or disjoint.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Remove minimum intervals / minimum arrows"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Remove minimum intervals / minimum arrows as a focused rule that replaces guesswork with structure. Variant of remove minimum intervals / minimum arrows for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by start to merge, by end to schedule. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether touching endpoints count as overlapping or disjoint."
+  },
+  {
+    "id": "SRC.IV.7",
+    "slug": "src-iv-7",
+    "name": "Cover a range with the fewest intervals",
+    "parent_id": "SRC.IV",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Cover a range with the fewest intervals",
+    "signals": [
+      "Cover a range with the fewest intervals"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1024",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1326",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Cover a range with the fewest intervals",
+    "short_title": "Cover a range with the fewest intervals",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2657,
+    "summary": "Variant of cover a range with the fewest intervals for recognizing and solving structured cases.",
+    "key_insight": "Sort by start to merge, by end to schedule.",
+    "when_not_to_use": "Verify whether touching endpoints count as overlapping or disjoint.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Cover a range with the fewest intervals"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Cover a range with the fewest intervals as a focused rule that replaces guesswork with structure. Variant of cover a range with the fewest intervals for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by start to merge, by end to schedule. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether touching endpoints count as overlapping or disjoint."
+  },
+  {
+    "id": "SRC.IV.8",
+    "slug": "src-iv-8",
+    "name": "Offline \"smallest interval containing q\"",
+    "parent_id": "SRC.IV",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Offline \"smallest interval containing q\"",
+    "signals": [
+      "Offline \"smallest interval containing q\""
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1851",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Offline \"smallest interval containing q\"",
+    "short_title": "Offline \"smallest interval containing q\"",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2658,
+    "summary": "Variant of offline \"smallest interval containing q\" for recognizing and solving structured cases.",
+    "key_insight": "Sort by start to merge, by end to schedule.",
+    "when_not_to_use": "Verify whether touching endpoints count as overlapping or disjoint.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Offline \"smallest interval containing q\""
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Offline \"smallest interval containing q\" as a focused rule that replaces guesswork with structure. Variant of offline \"smallest interval containing q\" for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by start to merge, by end to schedule. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether touching endpoints count as overlapping or disjoint."
+  },
+  {
+    "id": "SRC.IV.9",
+    "slug": "src-iv-9",
+    "name": "Interval + DP (weighted scheduling)",
+    "parent_id": "SRC.IV",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Interval + DP (weighted scheduling)",
+    "signals": [
+      "Interval + DP (weighted scheduling)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1235",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "2008",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Interval + DP (weighted scheduling)",
+    "short_title": "Interval + DP (weighted scheduling)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2659,
+    "summary": "Variant of interval + dp (weighted scheduling) for recognizing and solving structured cases.",
+    "key_insight": "Sort by start to merge, by end to schedule.",
+    "when_not_to_use": "Verify whether touching endpoints count as overlapping or disjoint.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Interval + DP (weighted scheduling)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Interval + DP (weighted scheduling) as a focused rule that replaces guesswork with structure. Variant of interval + dp (weighted scheduling) for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by start to merge, by end to schedule. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether touching endpoints count as overlapping or disjoint."
+  },
+  {
+    "id": "SRC.IV.10",
+    "slug": "src-iv-10",
+    "name": "Union length / area",
+    "parent_id": "SRC.IV",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Union length / area",
+    "signals": [
+      "Union length / area"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "850",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Union length / area",
+    "short_title": "Union length / area",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 5,
+    "path_order": 2660,
+    "summary": "Variant of union length / area for recognizing and solving structured cases.",
+    "key_insight": "Sort by start to merge, by end to schedule.",
+    "when_not_to_use": "Verify whether touching endpoints count as overlapping or disjoint.",
+    "viz": "intervals",
+    "example_input": {
+      "note": "Union length / area"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Union length / area as a focused rule that replaces guesswork with structure. Variant of union length / area for recognizing and solving structured cases. Remember this rule while scanning clues: Sort by start to merge, by end to schedule. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Verify whether touching endpoints count as overlapping or disjoint."
+  },
+  {
+    "id": "SRC.DC",
+    "slug": "src-dc",
+    "name": "Divide and conquer",
+    "parent_id": "SRC",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Divide and conquer",
+    "signals": [
+      "Divide and conquer"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Divide and conquer",
+    "short_title": "Divide and conquer",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3300,
+    "summary": "Split a problem, solve the halves, and combine the answers.",
+    "key_insight": "Halves are easier and combine cheaply.",
+    "when_not_to_use": "If subproblems overlap heavily, memoize with dynamic programming instead.",
+    "viz": "array",
+    "explain_md": "Think of Divide and conquer as a focused rule that replaces guesswork with structure. Split a problem, solve the halves, and combine the answers. Remember this rule while scanning clues: Halves are easier and combine cheaply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If subproblems overlap heavily, memoize with dynamic programming instead.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Divide and conquer"
+    }
+  },
+  {
+    "id": "SRC.DC.1",
+    "slug": "src-dc-1",
+    "name": "merge sort counting",
+    "parent_id": "SRC.DC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "merge sort counting",
+    "signals": [
+      "merge sort counting"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "315",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "493",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "merge sort counting",
+    "short_title": "merge sort counting",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3361,
+    "summary": "Variant of merge sort counting for recognizing and solving structured cases.",
+    "key_insight": "Halves are easier and combine cheaply.",
+    "when_not_to_use": "If subproblems overlap heavily, memoize with dynamic programming instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "merge sort counting"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of merge sort counting as a focused rule that replaces guesswork with structure. Variant of merge sort counting for recognizing and solving structured cases. Remember this rule while scanning clues: Halves are easier and combine cheaply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If subproblems overlap heavily, memoize with dynamic programming instead."
+  },
+  {
+    "id": "SRC.DC.2",
+    "slug": "src-dc-2",
+    "name": "partition / quickselect",
+    "parent_id": "SRC.DC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "partition / quickselect",
+    "signals": [
+      "partition / quickselect"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "215",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "partition / quickselect",
+    "short_title": "partition / quickselect",
+    "see_also": [
+      "ARR.SO.5"
+    ],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3362,
+    "summary": "Variant of partition / quickselect for recognizing and solving structured cases.",
+    "key_insight": "Halves are easier and combine cheaply.",
+    "when_not_to_use": "If subproblems overlap heavily, memoize with dynamic programming instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "partition / quickselect"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of partition / quickselect as a focused rule that replaces guesswork with structure. Variant of partition / quickselect for recognizing and solving structured cases. Remember this rule while scanning clues: Halves are easier and combine cheaply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If subproblems overlap heavily, memoize with dynamic programming instead."
+  },
+  {
+    "id": "SRC.DC.3",
+    "slug": "src-dc-3",
+    "name": "recursion on structure",
+    "parent_id": "SRC.DC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "recursion on structure",
+    "signals": [
+      "recursion on structure"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "95",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "105",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "108",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "recursion on structure",
+    "short_title": "recursion on structure",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3363,
+    "summary": "Variant of recursion on structure for recognizing and solving structured cases.",
+    "key_insight": "Halves are easier and combine cheaply.",
+    "when_not_to_use": "If subproblems overlap heavily, memoize with dynamic programming instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "recursion on structure"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of recursion on structure as a focused rule that replaces guesswork with structure. Variant of recursion on structure for recognizing and solving structured cases. Remember this rule while scanning clues: Halves are easier and combine cheaply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If subproblems overlap heavily, memoize with dynamic programming instead."
+  },
+  {
+    "id": "SRC.DC.4",
+    "slug": "src-dc-4",
+    "name": "split-and-combine arrays",
+    "parent_id": "SRC.DC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "split-and-combine arrays",
+    "signals": [
+      "split-and-combine arrays"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "53",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "split-and-combine arrays",
+    "short_title": "split-and-combine arrays",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3364,
+    "summary": "Variant of split-and-combine arrays for recognizing and solving structured cases.",
+    "key_insight": "Halves are easier and combine cheaply.",
+    "when_not_to_use": "If subproblems overlap heavily, memoize with dynamic programming instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "split-and-combine arrays"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of split-and-combine arrays as a focused rule that replaces guesswork with structure. Variant of split-and-combine arrays for recognizing and solving structured cases. Remember this rule while scanning clues: Halves are easier and combine cheaply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If subproblems overlap heavily, memoize with dynamic programming instead."
+  },
+  {
+    "id": "SRC.DC.5",
+    "slug": "src-dc-5",
+    "name": "D&C on the answer with a check",
+    "parent_id": "SRC.DC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "D&C on the answer with a check",
+    "signals": [
+      "D&C on the answer with a check"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "395",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "D&C on the answer with a check",
+    "short_title": "D&C on the answer with a check",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3365,
+    "summary": "Variant of d&c on the answer with a check for recognizing and solving structured cases.",
+    "key_insight": "Halves are easier and combine cheaply.",
+    "when_not_to_use": "If subproblems overlap heavily, memoize with dynamic programming instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "D&C on the answer with a check"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of D&C on the answer with a check as a focused rule that replaces guesswork with structure. Variant of d&c on the answer with a check for recognizing and solving structured cases. Remember this rule while scanning clues: Halves are easier and combine cheaply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If subproblems overlap heavily, memoize with dynamic programming instead."
+  },
+  {
+    "id": "SRC.DC.6",
+    "slug": "src-dc-6",
+    "name": "closest pair, skyline merge",
+    "parent_id": "SRC.DC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "closest pair, skyline merge",
+    "signals": [
+      "closest pair, skyline merge"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "218",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "closest pair, skyline merge",
+    "short_title": "closest pair, skyline merge",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3366,
+    "summary": "Variant of closest pair, skyline merge for recognizing and solving structured cases.",
+    "key_insight": "Halves are easier and combine cheaply.",
+    "when_not_to_use": "If subproblems overlap heavily, memoize with dynamic programming instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "closest pair, skyline merge"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of closest pair, skyline merge as a focused rule that replaces guesswork with structure. Variant of closest pair, skyline merge for recognizing and solving structured cases. Remember this rule while scanning clues: Halves are easier and combine cheaply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If subproblems overlap heavily, memoize with dynamic programming instead."
+  },
+  {
+    "id": "SRC.DC.7",
+    "slug": "src-dc-7",
+    "name": "FFT / Karatsuba / Strassen",
+    "parent_id": "SRC.DC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "FFT / Karatsuba / Strassen",
+    "signals": [
+      "FFT / Karatsuba / Strassen"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "FFT / Karatsuba / Strassen",
+    "short_title": "FFT / Karatsuba / Strassen",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3367,
+    "summary": "Variant of fft / karatsuba / strassen for recognizing and solving structured cases.",
+    "key_insight": "Halves are easier and combine cheaply.",
+    "when_not_to_use": "If subproblems overlap heavily, memoize with dynamic programming instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "FFT / Karatsuba / Strassen"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of FFT / Karatsuba / Strassen as a focused rule that replaces guesswork with structure. Variant of fft / karatsuba / strassen for recognizing and solving structured cases. Remember this rule while scanning clues: Halves are easier and combine cheaply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If subproblems overlap heavily, memoize with dynamic programming instead."
+  },
+  {
+    "id": "SRC.DC.8",
+    "slug": "src-dc-8",
+    "name": "D&C optimization for DP and CDQ offline",
+    "parent_id": "SRC.DC",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "D&C optimization for DP and CDQ offline",
+    "signals": [
+      "D&C optimization for DP and CDQ offline"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "D&C optimization for DP and CDQ offline",
+    "short_title": "D&C optimization for DP and CDQ offline",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 6,
+    "path_order": 3368,
+    "summary": "Variant of d&c optimization for dp and cdq offline for recognizing and solving structured cases.",
+    "key_insight": "Halves are easier and combine cheaply.",
+    "when_not_to_use": "If subproblems overlap heavily, memoize with dynamic programming instead.",
+    "viz": "array",
+    "example_input": {
+      "note": "D&C optimization for DP and CDQ offline"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of D&C optimization for DP and CDQ offline as a focused rule that replaces guesswork with structure. Variant of d&c optimization for dp and cdq offline for recognizing and solving structured cases. Remember this rule while scanning clues: Halves are easier and combine cheaply. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: If subproblems overlap heavily, memoize with dynamic programming instead."
+  },
+  {
+    "id": "SRC.BT",
+    "slug": "src-bt",
+    "name": "Backtracking",
+    "parent_id": "SRC",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Backtracking",
+    "signals": [
+      "Backtracking",
+      "all possible",
+      "generate all",
+      "count arrangements\" with small n",
+      "place",
+      "partition",
+      "word search"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "legacy_name": "Backtracking",
+    "short_title": "Backtracking",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2200,
+    "summary": "Build a solution choice by choice and undo a choice when it hits a dead end.",
+    "key_insight": "Choose, explore, un-choose.",
+    "when_not_to_use": "Exponential search breaks for large n unless pruning or DP applies.",
+    "viz": "recursion_tree",
+    "explain_md": "Think of Backtracking as a focused rule that replaces guesswork with structure. Build a solution choice by choice and undo a choice when it hits a dead end. Remember this rule while scanning clues: Choose, explore, un-choose. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Exponential search breaks for large n unless pruning or DP applies.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Backtracking"
+    }
+  },
+  {
+    "id": "SRC.BT.1",
+    "slug": "src-bt-1",
+    "name": "Subsets / power set",
+    "parent_id": "SRC.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Subsets / power set",
+    "signals": [
+      "Subsets / power set"
+    ],
+    "aliases": [
+      "generate all subset sums",
+      "sum of every subset"
+    ],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "duplicate handling (sort + skip)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "78",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "90",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Subsets / power set",
+    "short_title": "Subsets / power set",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2269,
+    "summary": "Variant of subsets / power set for recognizing and solving structured cases.",
+    "key_insight": "Choose, explore, un-choose.",
+    "when_not_to_use": "Exponential search breaks for large n unless pruning or DP applies.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "Subsets / power set"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Subsets / power set as a focused rule that replaces guesswork with structure. Variant of subsets / power set for recognizing and solving structured cases. Remember this rule while scanning clues: Choose, explore, un-choose. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Exponential search breaks for large n unless pruning or DP applies."
+  },
+  {
+    "id": "SRC.BT.2",
+    "slug": "src-bt-2",
+    "name": "Permutations",
+    "parent_id": "SRC.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Permutations",
+    "signals": [
+      "Permutations"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "used array vs swap approach"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "46",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "47",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Permutations",
+    "short_title": "Permutations",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2270,
+    "summary": "Variant of permutations for recognizing and solving structured cases.",
+    "key_insight": "Choose, explore, un-choose.",
+    "when_not_to_use": "Exponential search breaks for large n unless pruning or DP applies.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "Permutations"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Permutations as a focused rule that replaces guesswork with structure. Variant of permutations for recognizing and solving structured cases. Remember this rule while scanning clues: Choose, explore, un-choose. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Exponential search breaks for large n unless pruning or DP applies."
+  },
+  {
+    "id": "SRC.BT.3",
+    "slug": "src-bt-3",
+    "name": "Combinations and combination sum",
+    "parent_id": "SRC.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Combinations and combination sum",
+    "signals": [
+      "Combinations and combination sum"
+    ],
+    "aliases": [
+      "sum of subsets backtracking",
+      "list subsets with target sum"
+    ],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "reuse vs no reuse; start index"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "39",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "40",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "77",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "216",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Combinations and combination sum",
+    "short_title": "Combinations and combination sum",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2271,
+    "summary": "Variant of combinations and combination sum for recognizing and solving structured cases.",
+    "key_insight": "Choose, explore, un-choose.",
+    "when_not_to_use": "Exponential search breaks for large n unless pruning or DP applies.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "Combinations and combination sum"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Combinations and combination sum as a focused rule that replaces guesswork with structure. Variant of combinations and combination sum for recognizing and solving structured cases. Remember this rule while scanning clues: Choose, explore, un-choose. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Exponential search breaks for large n unless pruning or DP applies."
+  },
+  {
+    "id": "SRC.BT.4",
+    "slug": "src-bt-4",
+    "name": "Constraint satisfaction",
+    "parent_id": "SRC.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Constraint satisfaction",
+    "signals": [
+      "Constraint satisfaction"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "pruning order"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "37",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "51",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "52",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Constraint satisfaction",
+    "short_title": "Constraint satisfaction",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2272,
+    "summary": "Variant of constraint satisfaction for recognizing and solving structured cases.",
+    "key_insight": "Choose, explore, un-choose.",
+    "when_not_to_use": "Exponential search breaks for large n unless pruning or DP applies.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "Constraint satisfaction"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Constraint satisfaction as a focused rule that replaces guesswork with structure. Variant of constraint satisfaction for recognizing and solving structured cases. Remember this rule while scanning clues: Choose, explore, un-choose. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Exponential search breaks for large n unless pruning or DP applies."
+  },
+  {
+    "id": "SRC.BT.5",
+    "slug": "src-bt-5",
+    "name": "String partition / segmentation",
+    "parent_id": "SRC.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "String partition / segmentation",
+    "signals": [
+      "String partition / segmentation"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "operator precedence (282)"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "93",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "131",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "140",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "282",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "String partition / segmentation",
+    "short_title": "String partition / segmentation",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2273,
+    "summary": "Variant of string partition / segmentation for recognizing and solving structured cases.",
+    "key_insight": "Choose, explore, un-choose.",
+    "when_not_to_use": "Exponential search breaks for large n unless pruning or DP applies.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "String partition / segmentation"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of String partition / segmentation as a focused rule that replaces guesswork with structure. Variant of string partition / segmentation for recognizing and solving structured cases. Remember this rule while scanning clues: Choose, explore, un-choose. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Exponential search breaks for large n unless pruning or DP applies."
+  },
+  {
+    "id": "SRC.BT.6",
+    "slug": "src-bt-6",
+    "name": "Grid path search",
+    "parent_id": "SRC.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Grid path search",
+    "signals": [
+      "Grid path search"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "restoring visited state"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "79",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "212",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "980",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Grid path search",
+    "short_title": "Grid path search",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2274,
+    "summary": "Variant of grid path search for recognizing and solving structured cases.",
+    "key_insight": "Choose, explore, un-choose.",
+    "when_not_to_use": "Exponential search breaks for large n unless pruning or DP applies.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "Grid path search"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Grid path search as a focused rule that replaces guesswork with structure. Variant of grid path search for recognizing and solving structured cases. Remember this rule while scanning clues: Choose, explore, un-choose. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Exponential search breaks for large n unless pruning or DP applies."
+  },
+  {
+    "id": "SRC.BT.7",
+    "slug": "src-bt-7",
+    "name": "Generate valid structures",
+    "parent_id": "SRC.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Generate valid structures",
+    "signals": [
+      "Generate valid structures"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "pruning with counters"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "17",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "22",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "301",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "784",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Generate valid structures",
+    "short_title": "Generate valid structures",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2275,
+    "summary": "Variant of generate valid structures for recognizing and solving structured cases.",
+    "key_insight": "Choose, explore, un-choose.",
+    "when_not_to_use": "Exponential search breaks for large n unless pruning or DP applies.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "Generate valid structures"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Generate valid structures as a focused rule that replaces guesswork with structure. Variant of generate valid structures for recognizing and solving structured cases. Remember this rule while scanning clues: Choose, explore, un-choose. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Exponential search breaks for large n unless pruning or DP applies."
+  },
+  {
+    "id": "SRC.BT.8",
+    "slug": "src-bt-8",
+    "name": "Partition into k groups",
+    "parent_id": "SRC.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Partition into k groups",
+    "signals": [
+      "Partition into k groups"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [
+      "symmetry pruning; alternative is bitmask DP"
+    ],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "473",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "698",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1723",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Partition into k groups",
+    "short_title": "Partition into k groups",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2276,
+    "summary": "Variant of partition into k groups for recognizing and solving structured cases.",
+    "key_insight": "Choose, explore, un-choose.",
+    "when_not_to_use": "Exponential search breaks for large n unless pruning or DP applies.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "Partition into k groups"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Partition into k groups as a focused rule that replaces guesswork with structure. Variant of partition into k groups for recognizing and solving structured cases. Remember this rule while scanning clues: Choose, explore, un-choose. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Exponential search breaks for large n unless pruning or DP applies."
+  },
+  {
+    "id": "SRC.BT.9",
+    "slug": "src-bt-9",
+    "name": "Pruning toolbox",
+    "parent_id": "SRC.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Pruning toolbox",
+    "signals": [
+      "Pruning toolbox"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Pruning toolbox",
+    "short_title": "Pruning toolbox",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2277,
+    "summary": "Variant of pruning toolbox for recognizing and solving structured cases.",
+    "key_insight": "Choose, explore, un-choose.",
+    "when_not_to_use": "Exponential search breaks for large n unless pruning or DP applies.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "Pruning toolbox"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Pruning toolbox as a focused rule that replaces guesswork with structure. Variant of pruning toolbox for recognizing and solving structured cases. Remember this rule while scanning clues: Choose, explore, un-choose. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Exponential search breaks for large n unless pruning or DP applies."
+  },
+  {
+    "id": "SRC.BT.10",
+    "slug": "src-bt-10",
+    "name": "Backtracking with memo (bridge to DP)",
+    "parent_id": "SRC.BT",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Backtracking with memo (bridge to DP)",
+    "signals": [
+      "Backtracking with memo (bridge to DP)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "139",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "140",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Backtracking with memo (bridge to DP)",
+    "short_title": "Backtracking with memo (bridge to DP)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 4,
+    "path_order": 2278,
+    "summary": "Variant of backtracking with memo (bridge to dp) for recognizing and solving structured cases.",
+    "key_insight": "Choose, explore, un-choose.",
+    "when_not_to_use": "Exponential search breaks for large n unless pruning or DP applies.",
+    "viz": "recursion_tree",
+    "example_input": {
+      "note": "Backtracking with memo (bridge to DP)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Backtracking with memo (bridge to DP) as a focused rule that replaces guesswork with structure. Variant of backtracking with memo (bridge to dp) for recognizing and solving structured cases. Remember this rule while scanning clues: Choose, explore, un-choose. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Exponential search breaks for large n unless pruning or DP applies."
+  },
+  {
+    "id": "SRC.BF",
+    "slug": "src-bf",
+    "name": "Enumeration, search and construction beyond the basics",
+    "parent_id": "SRC",
+    "kind": "pattern",
+    "track": "core",
+    "active": true,
+    "definition": "Enumeration, search and construction beyond the basics",
+    "signals": [
+      "Enumeration, search and construction beyond the basics"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 2,
+    "knowledge_kind": "technique",
+    "legacy_name": "Enumeration, search and construction beyond the basics",
+    "short_title": "Enumeration, search and construction beyond the basics",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9000,
+    "summary": "Search a huge space smartly with halves, bit masks or direct construction.",
+    "key_insight": "Shrink the space before enumerating.",
+    "when_not_to_use": "Check n limits carefully; meet-in-the-middle still explodes past about n = 40.",
+    "viz": "bits",
+    "explain_md": "Think of Enumeration, search and construction beyond the basics as a focused rule that replaces guesswork with structure. Search a huge space smartly with halves, bit masks or direct construction. Remember this rule while scanning clues: Shrink the space before enumerating. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check n limits carefully; meet-in-the-middle still explodes past about n = 40.",
+    "animation_level": "B",
+    "example_input": {
+      "note": "Enumeration, search and construction beyond the basics"
+    }
+  },
+  {
+    "id": "SRC.BF.1",
+    "slug": "src-bf-1",
+    "name": "Meet in the middle",
+    "parent_id": "SRC.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Meet in the middle",
+    "signals": [
+      "Meet in the middle"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "805",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1755",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Meet in the middle",
+    "short_title": "Meet in the middle",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9079,
+    "summary": "Variant of meet in the middle for recognizing and solving structured cases.",
+    "key_insight": "Shrink the space before enumerating.",
+    "when_not_to_use": "Check n limits carefully; meet-in-the-middle still explodes past about n = 40.",
+    "viz": "bits",
+    "example_input": {
+      "note": "Meet in the middle"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Meet in the middle as a focused rule that replaces guesswork with structure. Variant of meet in the middle for recognizing and solving structured cases. Remember this rule while scanning clues: Shrink the space before enumerating. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check n limits carefully; meet-in-the-middle still explodes past about n = 40."
+  },
+  {
+    "id": "SRC.BF.2",
+    "slug": "src-bf-2",
+    "name": "Bitmask enumeration for n <= 20",
+    "parent_id": "SRC.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Bitmask enumeration for n <= 20",
+    "signals": [
+      "Bitmask enumeration for n <= 20"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "78",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "1125",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Bitmask enumeration for n <= 20",
+    "short_title": "Bitmask enumeration for n <= 20",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9080,
+    "summary": "Variant of bitmask enumeration for n <= 20 for recognizing and solving structured cases.",
+    "key_insight": "Shrink the space before enumerating.",
+    "when_not_to_use": "Check n limits carefully; meet-in-the-middle still explodes past about n = 40.",
+    "viz": "bits",
+    "example_input": {
+      "note": "Bitmask enumeration for n <= 20"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Bitmask enumeration for n <= 20 as a focused rule that replaces guesswork with structure. Variant of bitmask enumeration for n <= 20 for recognizing and solving structured cases. Remember this rule while scanning clues: Shrink the space before enumerating. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check n limits carefully; meet-in-the-middle still explodes past about n = 40."
+  },
+  {
+    "id": "SRC.BF.3",
+    "slug": "src-bf-3",
+    "name": "Enumerate one variable, solve the rest",
+    "parent_id": "SRC.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Enumerate one variable, solve the rest",
+    "signals": [
+      "Enumerate one variable, solve the rest"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "1",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "454",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Enumerate one variable, solve the rest",
+    "short_title": "Enumerate one variable, solve the rest",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9081,
+    "summary": "Variant of enumerate one variable, solve the rest for recognizing and solving structured cases.",
+    "key_insight": "Shrink the space before enumerating.",
+    "when_not_to_use": "Check n limits carefully; meet-in-the-middle still explodes past about n = 40.",
+    "viz": "bits",
+    "example_input": {
+      "note": "Enumerate one variable, solve the rest"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Enumerate one variable, solve the rest as a focused rule that replaces guesswork with structure. Variant of enumerate one variable, solve the rest for recognizing and solving structured cases. Remember this rule while scanning clues: Shrink the space before enumerating. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check n limits carefully; meet-in-the-middle still explodes past about n = 40."
+  },
+  {
+    "id": "SRC.BF.4",
+    "slug": "src-bf-4",
+    "name": "Randomization (random pivot, random base hash, random sampling)",
+    "parent_id": "SRC.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Randomization (random pivot, random base hash, random sampling)",
+    "signals": [
+      "Randomization (random pivot, random base hash, random sampling)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "384",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "398",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "528",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Randomization (random pivot, random base hash, random sampling)",
+    "short_title": "Randomization (random pivot, random base hash, random sam...",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9082,
+    "summary": "Variant of randomization (random pivot, random base hash, random sam... for recognizing and solving structured cases.",
+    "key_insight": "Shrink the space before enumerating.",
+    "when_not_to_use": "Check n limits carefully; meet-in-the-middle still explodes past about n = 40.",
+    "viz": "bits",
+    "example_input": {
+      "note": "Randomization (random pivot, random base hash, random sam..."
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Randomization (random pivot, random base hash, random sam... as a focused rule that replaces guesswork with structure. Variant of randomization (random pivot, random base hash, random sam... for recognizing and solving structured cases. Remember this rule while scanning clues: Shrink the space before enumerating. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check n limits carefully; meet-in-the-middle still explodes past about n = 40."
+  },
+  {
+    "id": "SRC.BF.5",
+    "slug": "src-bf-5",
+    "name": "Heuristic search (hill climbing, simulated annealing)",
+    "parent_id": "SRC.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Heuristic search (hill climbing, simulated annealing)",
+    "signals": [
+      "Heuristic search (hill climbing, simulated annealing)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Heuristic search (hill climbing, simulated annealing)",
+    "short_title": "Heuristic search (hill climbing, simulated annealing)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9083,
+    "summary": "Variant of heuristic search (hill climbing, simulated annealing) for recognizing and solving structured cases.",
+    "key_insight": "Shrink the space before enumerating.",
+    "when_not_to_use": "Check n limits carefully; meet-in-the-middle still explodes past about n = 40.",
+    "viz": "bits",
+    "example_input": {
+      "note": "Heuristic search (hill climbing, simulated annealing)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Heuristic search (hill climbing, simulated annealing) as a focused rule that replaces guesswork with structure. Variant of heuristic search (hill climbing, simulated annealing) for recognizing and solving structured cases. Remember this rule while scanning clues: Shrink the space before enumerating. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check n limits carefully; meet-in-the-middle still explodes past about n = 40."
+  },
+  {
+    "id": "SRC.BF.6",
+    "slug": "src-bf-6",
+    "name": "Informed search (A, IDA)",
+    "parent_id": "SRC.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Informed search (A, IDA)",
+    "signals": [
+      "Informed search (A, IDA)"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "773",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Informed search (A, IDA)",
+    "short_title": "Informed search (A*, IDA*)",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9084,
+    "summary": "Variant of informed search (a*, ida*) for recognizing and solving structured cases.",
+    "key_insight": "Shrink the space before enumerating.",
+    "when_not_to_use": "Check n limits carefully; meet-in-the-middle still explodes past about n = 40.",
+    "viz": "bits",
+    "example_input": {
+      "note": "Informed search (A*, IDA*)"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Informed search (A*, IDA*) as a focused rule that replaces guesswork with structure. Variant of informed search (a*, ida*) for recognizing and solving structured cases. Remember this rule while scanning clues: Shrink the space before enumerating. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check n limits carefully; meet-in-the-middle still explodes past about n = 40."
+  },
+  {
+    "id": "SRC.BF.7",
+    "slug": "src-bf-7",
+    "name": "Constructive algorithms",
+    "parent_id": "SRC.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Constructive algorithms",
+    "signals": [
+      "Constructive algorithms"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "667",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "932",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Constructive algorithms",
+    "short_title": "Constructive algorithms",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9085,
+    "summary": "Variant of constructive algorithms for recognizing and solving structured cases.",
+    "key_insight": "Shrink the space before enumerating.",
+    "when_not_to_use": "Check n limits carefully; meet-in-the-middle still explodes past about n = 40.",
+    "viz": "bits",
+    "example_input": {
+      "note": "Constructive algorithms"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Constructive algorithms as a focused rule that replaces guesswork with structure. Variant of constructive algorithms for recognizing and solving structured cases. Remember this rule while scanning clues: Shrink the space before enumerating. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check n limits carefully; meet-in-the-middle still explodes past about n = 40."
+  },
+  {
+    "id": "SRC.BF.8",
+    "slug": "src-bf-8",
+    "name": "Brainteasers and ad-hoc",
+    "parent_id": "SRC.BF",
+    "kind": "subpattern",
+    "track": "core",
+    "active": true,
+    "definition": "Brainteasers and ad-hoc",
+    "signals": [
+      "Brainteasers and ad-hoc"
+    ],
+    "aliases": [],
+    "prerequisites": [],
+    "tier": 3,
+    "knowledge_kind": "technique",
+    "brute_force": null,
+    "optimization": null,
+    "traps": [],
+    "canonical": [
+      {
+        "source": "leetcode",
+        "source_id": "292",
+        "title": null,
+        "url": null,
+        "verified": false
+      },
+      {
+        "source": "leetcode",
+        "source_id": "319",
+        "title": null,
+        "url": null,
+        "verified": false
+      }
+    ],
+    "canonical_gap": "Fewer than three verified examples in the approved research sample.",
+    "legacy_name": "Brainteasers and ad-hoc",
+    "short_title": "Brainteasers and ad-hoc",
+    "see_also": [],
+    "level_label": "core",
+    "stage": 13,
+    "path_order": 9086,
+    "summary": "Variant of brainteasers and ad-hoc for recognizing and solving structured cases.",
+    "key_insight": "Shrink the space before enumerating.",
+    "when_not_to_use": "Check n limits carefully; meet-in-the-middle still explodes past about n = 40.",
+    "viz": "bits",
+    "example_input": {
+      "note": "Brainteasers and ad-hoc"
+    },
+    "animation_level": "C",
+    "explain_md": "Think of Brainteasers and ad-hoc as a focused rule that replaces guesswork with structure. Variant of brainteasers and ad-hoc for recognizing and solving structured cases. Remember this rule while scanning clues: Shrink the space before enumerating. Using this pattern cuts repeated brute-force checks down to a direct pass or table update. Watch out: Check n limits carefully; meet-in-the-middle still explodes past about n = 40."
+  }
+]
